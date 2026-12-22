@@ -13,11 +13,11 @@ Plataforma independente de preparação para a seleção de Recenseador do 12º 
 - Matemática: 15 questões.
 - Conhecimentos Técnicos: 30 questões.
 
-**Fonte primária:** [Edital nº 03/2026 no FTP oficial do IBGE](https://ftp.ibge.gov.br/edital/PSS_Censo_Agro/2026_03/EDITAL_03_2026_PSS_RECENSEADOR_IBGE.pdf).
+**Fontes oficiais:** [Edital nº 03/2026](https://ftp.ibge.gov.br/edital/PSS_Censo_Agro/2026_03/EDITAL_03_2026_PSS_RECENSEADOR_IBGE.pdf) e [apostila técnica do 12º Censo](https://ftp.ibge.gov.br/edital/PSS_Censo_Agro/2026_02/Edital_2_2026_AC_ACQ_Apostila_de_Estudo_dos_conhecimentos_tecnicos.pdf), ambos no FTP oficial do IBGE.
 
 ## Recursos
 
-- Banco com **117 questões autorais** distribuídas nas três disciplinas.
+- Banco com **139 questões autorais** distribuídas nas três disciplinas.
 - Simulado completo no quantitativo do edital.
 - Treino rápido, prova surpresa e treino por matéria.
 - Questões embaralhadas para gerar novas combinações.
@@ -38,6 +38,6 @@ O repositório contém um workflow em `.github/workflows/deploy.yml` para public
 
 ## Importante
 
-As questões do banco são **autorais e não oficiais**; servem para treino e revisão, não reproduzem questões da Cesgranrio. As questões técnicas autorais não substituem a leitura integral da apostila indicada no Anexo III. O conteúdo programático deve seguir o edital e eventuais retificações. Confira o edital e eventuais retificações nos canais oficiais.
+As questões do banco são **autorais e não oficiais**; servem para treino e revisão, não reproduzem questões da Cesgranrio. As questões técnicas autorais foram ampliadas com base na apostila oficial disponibilizada pelo IBGE, mas não substituem sua leitura integral. O conteúdo programático deve seguir o edital e eventuais retificações. Confira o edital e eventuais retificações nos canais oficiais.
 
 O histórico de desempenho é armazenado apenas no `localStorage` do navegador: não sincroniza entre aparelhos e pode ser apagado ao limpar os dados do navegador.
