@@ -13,12 +13,13 @@ Plataforma independente de preparação para a seleção de Recenseador do 12º 
 - Matemática: 15 questões.
 - Conhecimentos Técnicos: 30 questões.
 
-**Fontes oficiais:** [Edital nº 03/2026](https://ftp.ibge.gov.br/edital/PSS_Censo_Agro/2026_03/EDITAL_03_2026_PSS_RECENSEADOR_IBGE.pdf) e [apostila técnica do 12º Censo](https://ftp.ibge.gov.br/edital/PSS_Censo_Agro/2026_02/Edital_2_2026_AC_ACQ_Apostila_de_Estudo_dos_conhecimentos_tecnicos.pdf), ambos no FTP oficial do IBGE.
+**Fontes oficiais:** [Edital nº 03/2026](https://ftp.ibge.gov.br/edital/PSS_Censo_Agro/2026_03/EDITAL_03_2026_PSS_RECENSEADOR_IBGE.pdf) e [apostila técnica do 12º Censo](https://ftp.ibge.gov.br/edital/PSS_Censo_Agro/2026_02/Edital_2_2026_AC_ACQ_Apostila_de_Estudo_dos_conhecimentos_tecnicos.pdf), ambos no FTP oficial do IBGE. Como referência histórica de estilo, também é disponibilizada a [prova de Recenseador IBGE/Cesgranrio de 2010](https://arquivos.qconcursos.com/prova/arquivo_prova/2770/cesgranrio-2010-ibge-recenseador-prova.pdf); ela tinha 50 questões, quatro alternativas e disciplinas diferentes, portanto não deve ser confundida com o formato do edital atual.
 
 ## Recursos
 
 - Banco com **139 questões autorais** distribuídas nas três disciplinas.
 - Simulado completo no quantitativo do edital.
+- Desafio diário de 20 questões (5 de Português, 5 de Matemática e 10 Técnicas), com seleção estável por dia e sequência de dias concluídos.
 - Treino rápido, prova surpresa e treino por matéria.
 - Questões embaralhadas para gerar novas combinações.
 - Resultado por disciplina e verificação dos critérios mínimos do edital no simulado completo (18 pontos no total e ao menos 1 ponto em cada disciplina).
