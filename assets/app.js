@@ -421,6 +421,22 @@ function lessonFor(q){
  if(subject===M) return "Identifique os dados, o que o enunciado pede e a operação adequada. Organize as unidades, resolva passo a passo e confira se o resultado é coerente com a situação.";
  return "A resposta deve seguir os conceitos e procedimentos oficiais do Censo. Diferencie a definição técnica de opiniões ou práticas improvisadas e priorize o registro fiel, a segurança e as orientações da operação.";
 }
+function officialSourceFor(q){
+ if(q.subject!==T)return "";
+ const t=(q.topic||"").toLowerCase();
+ let pages="6–66";
+ if(/finalidade|abrangência|universo|objetivos|unidade de investigação|censo e amostra|dados agregados|periodicidade|referência|tipos de atividade|agricultura familiar/.test(t))pages="6–10";
+ else if(/estrutura|organização|posto censitário|área de trabalho|recenseador|supervisão|conduta|sigilo|entrevista/.test(t))pages="11–19";
+ else if(/instrumentos|dispositivo|lista prévia|questionário/.test(t))pages="20–22";
+ else if(/cartografia|mapa|escala|orientação|imagem de satélite|descritivo|cobertura/.test(t))pages="23–31";
+ else if(/setor censitário|divisão político|geocódigo|área de interesse operacional|situação de campo/.test(t))pages="32–42";
+ else if(/endereço|identificação|componentes/.test(t))pages="43–47";
+ else if(/coordenada|latitude|longitude|sirgas|referência geodésica/.test(t))pages="48–50";
+ else if(/estabelecimento|subsistência|não recenseável|lavoura|aquicultura|unidades recenseáveis|data de referência|período de referência/.test(t))pages="51–56";
+ else if(/produtor sem área/.test(t))pages="57–58";
+ else if(/boitel|atividade industrial|áreas não contínuas|sede|sucessão|partilha|litígio|estabelecimento sem produção|situações especiais/.test(t))pages="59–66";
+ return "Fonte oficial de estudo: IBGE/ENCE, Conhecimentos básicos para o 12º Censo Agropecuário, Florestal e Aquícola, p. "+pages+".";
+}
 function tipFor(q){
  const t=(q.topic||"").toLowerCase();
  if(/verbo/.test(t)) return "Dica: procure a palavra que indica o que alguém faz, como está ou o que acontece; depois observe o tempo verbal.";
@@ -458,6 +474,7 @@ function renderQuestion(){
    <div class="lesson-part"><b>2. Aplicando à questão</b><p>${q.why}</p></div>
    <div class="lesson-part"><b>3. Por que esta é a alternativa correta?</b><p>A alternativa <b>${"ABCDE"[q.answer]}</b> — “${q.opts[q.answer]}” — é a única que atende ao comando considerando o conceito acima e os dados apresentados.</p></div>
    <div class="lesson-part"><b>4. Dica para a prova</b><p>${tipFor(q)}</p></div>
+   ${officialSourceFor(q)?`<div class="lesson-part"><b>Material de referência</b><p>${officialSourceFor(q)}</p></div>`:""}
    <div class="lesson-part lesson-options"><b>Confira as alternativas</b><p>${q.opts.map((o,i)=>`<span class="${i===q.answer?"is-correct":i===selected?"is-selected":""}"><b>${"ABCDE"[i]}.</b> ${o} ${i===q.answer?"✓ Gabarito":i===selected?"← sua escolha":""}</span>`).join("")}</p></div>`;
  };
  $("options").querySelectorAll("input").forEach(el=>el.addEventListener("change",e=>{
@@ -489,6 +506,7 @@ function showReview(){
   <p><b>1. Conceito:</b> ${lessonFor(q)}</p>
   <p><b>2. Aplicação e justificativa:</b> ${q.why}</p>
   <p><b>3. Dica:</b> ${tipFor(q)}</p>
+  ${officialSourceFor(q)?`<p><b>Material oficial:</b> ${officialSourceFor(q)}</p>`:""}
  </div>`).join("");
  $("questionText").textContent="Correção comentada — explicações completas";
  $("options").innerHTML=html;
