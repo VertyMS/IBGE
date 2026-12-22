@@ -340,14 +340,74 @@ function saveHistory(item){const h=loadHistory();h.unshift(item);localStorage.se
 function renderHistory(){const h=loadHistory();$("doneCount").textContent=h.length;$("bestScore").textContent=h.length?Math.max(...h.map(x=>x.percent))+"%":"—";$("history").innerHTML=h.length?h.map(x=>`<div class="history-row"><div><b>${x.name}</b><small>${x.date} · ${x.correct}/${x.total} acertos</small></div><strong>${x.percent}%</strong></div>`).join(""):'<div class="empty-state">Você ainda não concluiu nenhum simulado. Seu histórico aparecerá aqui.</div>'}
 function updateCounts(){$("bankCount").textContent=bank.length;[P,M,T].forEach(s=>{$("count"+s).textContent=bank.filter(q=>q.subject===s).length})}
 function begin(kind,sub=null){clearInterval(timer);mode=kind;subjectFilter=sub;finished=false;let pool=sub?bank.filter(q=>q.subject===sub):bank;let count=kind==="full"?60:kind==="quick"?20:kind==="surprise"?30:Math.min(15,pool.length);if(kind==="full"){const p=shuffle(pool.filter(q=>q.subject===P)).slice(0,15),m=shuffle(pool.filter(q=>q.subject===M)).slice(0,15),t=shuffle(pool.filter(q=>q.subject===T)).slice(0,30);test=[...p,...m,...t];}else test=shuffle(pool).slice(0,Math.min(count,pool.length));answers=Array(test.length).fill(null);index=0;seconds=kind==="full"?14400:kind==="quick"?2400:kind==="surprise"?3600:test.length*90;$("finishQuiz").textContent="Finalizar e corrigir";$("nextQuestion").disabled=false;$("quizLabel").textContent=sub?sub.toUpperCase():kind==="full"?"SIMULADO COMPLETO":kind==="quick"?"TREINO RÁPIDO":"PROVA SURPRESA";$("timer").textContent=fmt(seconds);$("finishQuiz").classList.remove("hidden");$("quiz").classList.remove("hidden");document.querySelectorAll("main>section:not(#quiz)").forEach(e=>e.classList.add("quiz-muted"));$("quiz").scrollIntoView({behavior:"smooth"});renderQuestion();timer=setInterval(()=>{seconds--; $("timer").textContent=fmt(seconds);if(seconds<=0)finish()},1000)}
+function lessonFor(q){
+ const t=(q.topic||"").toLowerCase(), subject=q.subject;
+ const lessons=[
+  [/verbo|voz verbal|vozes verbais/,"Verbo é a palavra que expressa ação, estado, fenômeno ou ocorrência. Pode variar em pessoa, número, tempo e modo. Para identificá-lo, pergunte o que o sujeito faz, como está ou o que acontece. Na análise verbal, observe também a terminação e o contexto da frase."],
+  [/classe de palavras/,"As classes gramaticais agrupam palavras conforme sua função. Substantivo nomeia seres e ideias; adjetivo caracteriza; verbo expressa ação ou estado; advérbio modifica verbo, adjetivo ou outro advérbio; pronome acompanha ou substitui nomes; preposição liga termos."],
+  [/concordância nominal/,"Concordância nominal é a harmonia de gênero e número entre o substantivo e as palavras que o acompanham. Identifique o núcleo do grupo nominal e confira se artigos, adjetivos e expressões concordam com ele."],
+  [/concordância/,"Concordância verbal é a relação entre o verbo e seu sujeito: em regra, o verbo acompanha a pessoa e o número do núcleo do sujeito. Localize primeiro o sujeito; depois ajuste o verbo. Atenção a verbos impessoais, como haver no sentido de existir e fazer indicando tempo."],
+  [/regência/,"Regência estuda a relação entre um termo e seu complemento, especialmente a preposição exigida por verbos e nomes. Descubra o sentido em que o verbo foi usado e verifique qual preposição a norma-padrão exige nesse sentido."],
+  [/pronome/,"Pronome é a palavra que acompanha ou substitui um nome e ajuda a indicar pessoas, posse, localização ou relações no texto. Para classificar sua função, observe a quem retoma e o papel que exerce na oração."],
+  [/pontuação/,"A pontuação organiza a estrutura e o sentido do texto. A vírgula pode separar itens de uma enumeração, isolar vocativo ou adjunto deslocado e marcar certas orações; em regra, não separa sujeito de verbo nem verbo de seu complemento."],
+  [/acentuação/,"A acentuação gráfica segue regras relacionadas à posição da sílaba tônica e à terminação da palavra. Separe mentalmente as sílabas, identifique a sílaba mais forte e classifique a palavra como oxítona, paroxítona ou proparoxítona."],
+  [/ortografia/,"Ortografia é o conjunto de convenções que determina a escrita correta das palavras. A pronúncia nem sempre permite decidir a grafia; observe famílias de palavras, terminações e formas consagradas pela norma-padrão."],
+  [/coesão/,"Coesão é a ligação entre palavras, frases e parágrafos. Conectivos expressam relações como causa, consequência, oposição, condição, explicação e conclusão. Para escolher um, leia as duas partes e identifique a relação lógica entre elas."],
+  [/interpretação|semântica|vocabulário|homônimos|sequência textual|reescrita|tipologia/,"Interpretação exige distinguir o que o texto afirma daquilo que o leitor apenas supõe. Localize as pistas, observe conectivos e contexto e escolha a alternativa que preserva o sentido, sem acrescentar informação não apresentada."],
+  [/porcentagem/,"Porcentagem representa uma razão com denominador 100. Para calcular p% de um valor, transforme p% em p/100 e multiplique pelo total. Para aumento, some a parcela ao valor inicial; para desconto, subtraia-a."],
+  [/regra de três|proporção/,"Regra de três resolve situações em que duas grandezas mantêm uma relação proporcional. Organize os valores correspondentes; verifique se a relação é direta (crescem ou diminuem juntas) ou inversa (uma cresce enquanto a outra diminui) antes de calcular."],
+  [/razão|frações|números racionais/,"Razão é uma comparação entre grandezas por meio de uma divisão. Escreva as quantidades na mesma ordem solicitada e simplifique a fração dividindo numerador e denominador pelo mesmo fator. Em frações de uma quantidade, multiplique a fração pelo total."],
+  [/equação/,"Uma equação é uma igualdade que contém uma incógnita. Resolver significa encontrar o valor que mantém a igualdade verdadeira. Faça a mesma operação nos dois membros e, ao final, substitua o valor encontrado para conferir."],
+  [/média/,"A média aritmética é a soma dos valores dividida pela quantidade de valores. Some todos os dados e só depois divida pelo número de observações; não confunda média com mediana ou valor mais frequente."],
+  [/inteiros|números inteiros/,"Números inteiros incluem positivos, negativos e zero. Na reta numérica, valores à direita são maiores. Ao somar ou subtrair, observe os sinais: subtrair um número equivale a somar seu oposto."],
+  [/múltiplos|divisores/,"Múltiplo é o resultado de multiplicar um número por um inteiro; divisor é um número que divide outro sem deixar resto. Para encontrar o maior divisor comum, liste ou fatorize os números e compare os fatores comuns."],
+  [/medidas|sistema métrico|medidas de massa/,"Conversão de medidas depende da unidade. No sistema métrico, cada mudança de prefixo corresponde a uma potência de dez. Quilômetro equivale a 1.000 metros; quilograma, a 1.000 gramas. Escreva a unidade final para evitar confusão."],
+  [/área/,"Área mede a superfície de uma figura e é expressa em unidades quadradas. Retângulo: base × altura. Triângulo: base × altura ÷ 2. Confira se todas as medidas estão na mesma unidade antes de calcular."],
+  [/perímetro/,"Perímetro é o comprimento total do contorno de uma figura. Some todos os lados; no quadrado, como os quatro lados são iguais, basta multiplicar a medida do lado por quatro. A unidade é linear, não quadrada."],
+  [/volume/,"Volume mede o espaço ocupado por um sólido e é expresso em unidades cúbicas. Em um bloco retangular, multiplique comprimento, largura e altura. Converta as medidas para a mesma unidade antes da multiplicação."],
+  [/escala|cartografia/,"Escala cartográfica relaciona uma distância representada no mapa à distância real. Na escala 1:n, uma unidade no mapa corresponde a n unidades no terreno. Mantenha a mesma unidade durante a multiplicação e só depois converta."],
+  [/tempo/,"Em cálculos de horário, some horas e minutos separadamente. Como 60 minutos formam uma hora, faça o transporte quando os minutos alcançarem 60. Confira se o resultado atravessa meio-dia ou meia-noite."],
+  [/divisão proporcional/,"Na divisão proporcional, some os termos da razão para descobrir o total de partes. Divida o montante por esse total e multiplique o valor de cada parte pelo peso de cada participante."],
+  [/decimal/,"Na adição e subtração de números decimais, alinhe as vírgulas e complete com zeros quando necessário. Na multiplicação, conte as casas decimais dos fatores para posicionar a vírgula no produto."],
+  [/gráfico|tabela/,"Tabelas e gráficos organizam dados. Leia título, legenda, unidades e período antes de calcular. Para total, some os valores; para diferença, subtraia; para variação percentual, divida a mudança pelo valor inicial e multiplique por 100."],
+  [/operações/,"A ordem das operações evita resultados diferentes: primeiro resolva parênteses; depois potências e raízes, quando houver; em seguida multiplicações e divisões, da esquerda para a direita; por último adições e subtrações."],
+  [/finalidade|abrangência|universo|unidade de investigação|objetivos|uso dos dados|censo e amostra|dados agregados|finalidade do levantamento/,"O Censo Agropecuário, Florestal e Aquícola é uma operação estatística que reúne informações sobre estabelecimentos e atividades abrangidos pelos conceitos oficiais. Seus resultados permitem conhecer a estrutura do setor e apoiar estudos e políticas públicas; não têm finalidade de fiscalização tributária individual."],
+  [/recenseador|entrevista|conduta|neutralidade|responsabilidade|abordagem|situação de campo|procedimento operacional|segurança/,"O trabalho do recenseador exige identificação, respeito, neutralidade e fidelidade ao que o informante declara. Dúvidas, recusas, inconsistências e riscos devem ser tratados conforme os manuais e comunicados à supervisão; nunca se deve inventar ou alterar respostas."],
+  [/sigilo|confidencialidade/,"O sigilo estatístico protege as informações individualizadas fornecidas ao IBGE. Os dados são utilizados para fins estatísticos e divulgados de forma que não exponha respostas identificáveis de pessoas ou estabelecimentos."],
+  [/setor censitário|área de trabalho|posto censitário|estrutura censitária|organização/,"A estrutura territorial e operacional divide o trabalho em áreas e unidades de gerenciamento. É importante distinguir município, setor censitário, área de trabalho e posto censitário: cada termo representa um recorte ou estrutura com função própria no planejamento da coleta."],
+  [/coordenada|latitude|longitude|sirgas|referência geodésica/,"Coordenadas geográficas localizam um ponto na superfície terrestre. Latitude indica posição ao norte ou sul do Equador; longitude indica leste ou oeste de Greenwich. SIRGAS 2000 é o referencial geodésico oficial utilizado no Brasil."],
+  [/endereço|identificação|componentes do endereço/,"A identificação de endereço reúne elementos que permitem localizar uma unidade, como logradouro ou localidade, número, complemento, referência e, quando aplicável, coordenadas. O complemento detalha a localização, mas não substitui os demais componentes."],
+  [/povos|comunidades tradicionais|acesso a pct|áreas de interesse operacional/,"O trabalho em territórios de povos e comunidades tradicionais requer respeito aos protocolos e às formas de organização comunitária. O acesso deve seguir as orientações da operação e considerar o diálogo com lideranças ou organizações representativas."],
+  [/estabelecimento|produtor sem área|áreas não contínuas|sede|não recenseável|subsistência|lavoura|aquicultura|boitel|atividade industrial/,"Os conceitos de estabelecimento e produtor seguem critérios técnicos do Censo, não apenas propriedade formal, tamanho ou localização rural/urbana. Considere a atividade, a administração, os recursos e as regras específicas do manual antes de classificar uma unidade."],
+  [/imagem|mapa municipal|descritivo|lista prévia|dispositivo|instrumento|transmissão|supervisão|consistência|qualidade|atualização cadastral|cobertura/,"Os mapas, listas, dispositivos e sistemas apoiam a localização, a coleta, a conferência e a transmissão das informações. São instrumentos auxiliares: o recenseador deve seguir o procedimento oficial, verificar inconsistências e não substituir a entrevista por suposições."]
+ ];
+ for(const [re,lesson] of lessons) if(re.test(t)) return lesson;
+ if(subject===P) return "Analise a função da palavra ou a relação entre as partes da frase. A norma-padrão e o contexto determinam a resposta; não escolha apenas pela aparência isolada da palavra.";
+ if(subject===M) return "Identifique os dados, o que o enunciado pede e a operação adequada. Organize as unidades, resolva passo a passo e confira se o resultado é coerente com a situação.";
+ return "A resposta deve seguir os conceitos e procedimentos oficiais do Censo. Diferencie a definição técnica de opiniões ou práticas improvisadas e priorize o registro fiel, a segurança e as orientações da operação.";
+}
+function tipFor(q){
+ const t=(q.topic||"").toLowerCase();
+ if(/verbo/.test(t)) return "Dica: procure a palavra que indica o que alguém faz, como está ou o que acontece; depois observe o tempo verbal.";
+ if(/porcentagem/.test(t)) return "Dica: transforme a porcentagem em decimal ou fração sobre 100 antes de multiplicar.";
+ if(/regra de três|proporção/.test(t)) return "Dica: antes de montar a conta, decida se as grandezas são diretamente ou inversamente proporcionais.";
+ if(/área|perímetro|volume/.test(t)) return "Dica: diferencie superfície (unidade²), contorno (unidade) e espaço ocupado (unidade³).";
+ if(/escala|cartografia/.test(t)) return "Dica: converta mapa e terreno para a mesma unidade antes de comparar as distâncias.";
+ if(/coordenada|latitude|longitude/.test(t)) return "Dica: latitude lembra Equador (N/S); longitude lembra Greenwich (L/O).";
+ if(/interpretação|semântica|coesão|vocabulário/.test(t)) return "Dica: volte ao trecho que sustenta a resposta e descarte alternativas que exageram ou acrescentam informação.";
+ if(/concordância/.test(t)) return "Dica: encontre primeiro o núcleo do sujeito ou do substantivo; a concordância depende dele.";
+ if(/regência|crase/.test(t)) return "Dica: verifique a preposição exigida pelo termo e, em seguida, se há artigo feminino para ocorrer crase.";
+ if(/sigilo/.test(t)) return "Dica: dado individual protegido não deve ser compartilhado; divulgação estatística não é exposição de respostas identificáveis.";
+ return "Dica: sublinhe o comando da questão, identifique o conceito cobrado e confira se a alternativa responde exatamente ao que foi pedido.";
+}
 function renderQuestion(){
  const q=test[index];
- $("qCounter").textContent=`Questão ${index+1} de ${test.length}`;
+ $("qCounter").textContent=\`Questão \${index+1} de \${test.length}\`;
  $("qSubject").textContent=q.subject;
  $("questionNumber").textContent="QUESTÃO "+String(index+1).padStart(2,"0")+" · "+q.topic.toUpperCase();
  $("questionText").textContent=q.text;
  $("progressBar").style.width=((index+1)/test.length*100)+"%";
- $("options").innerHTML=q.opts.map((o,i)=>`<label class="option ${answers[index]===i?"selected":""}"><input type="radio" name="answer" value="${i}" ${answers[index]===i?"checked":""}><span><b>${"ABCDE"[i]}.</b> ${o}</span></label>`).join("");
+ $("options").innerHTML=q.opts.map((o,i)=>\`<label class="option \${answers[index]===i?"selected":""}"><input type="radio" name="answer" value="\${i}" \${answers[index]===i?"checked":""}><span><b>\${"ABCDE"[i]}.</b> \${o}</span></label>\`).join("");
  const showFeedback=()=>{
   const selected=answers[index];
   if(selected===null){$("explanation").classList.add("hidden");return}
@@ -357,7 +417,13 @@ function renderQuestion(){
    el.classList.toggle("wrong",i===selected&&!correct);
   });
   $("explanation").classList.remove("hidden");
-  $("explanation").innerHTML=`<strong>${correct?"✓ Resposta correta!":"✕ Não foi dessa vez."}</strong><br><b>Gabarito: ${"ABCDE"[q.answer]}.</b> ${q.opts[q.answer]}<br><br><b>Entenda:</b> ${q.why}`;
+  $("explanation").innerHTML=\`
+   <div class="lesson-heading">\${correct?"✓ Resposta correta!":"✕ Vamos aprender com o erro."}</div>
+   <div class="lesson-part"><b>1. Entenda o conceito</b><p>\${lessonFor(q)}</p></div>
+   <div class="lesson-part"><b>2. Aplicando à questão</b><p>\${q.why}</p></div>
+   <div class="lesson-part"><b>3. Por que esta é a alternativa correta?</b><p>A alternativa <b>\${"ABCDE"[q.answer]}</b> — “\${q.opts[q.answer]}” — é a única que atende ao comando considerando o conceito acima e os dados apresentados.</p></div>
+   <div class="lesson-part"><b>4. Dica para a prova</b><p>\${tipFor(q)}</p></div>
+   <div class="lesson-part lesson-options"><b>Confira as alternativas</b><p>\${q.opts.map((o,i)=>\`<span class="\${i===q.answer?"is-correct":i===selected?"is-selected":""}"><b>\${"ABCDE"[i]}.</b> \${o} \${i===q.answer?"✓ Gabarito":i===selected?"← sua escolha":""}</span>\`).join("")}</p></div>\`;
  };
  $("options").querySelectorAll("input").forEach(el=>el.addEventListener("change",e=>{
   answers[index]=Number(e.target.value);
@@ -367,7 +433,7 @@ function renderQuestion(){
  }));
  $("prevQuestion").disabled=index===0;
  $("nextQuestion").textContent=index===test.length-1?"Revisar respostas":"Próxima →";
- $("questionDots").innerHTML=test.map((_,i)=>`<button class="dot ${answers[i]!==null?"answered":""} ${i===index?"active":""}" data-i="${i}">${i+1}</button>`).join("");
+ $("questionDots").innerHTML=test.map((_,i)=>\`<button class="dot \${answers[i]!==null?"answered":""} \${i===index?"active":""}" data-i="\${i}">\${i+1}</button>\`).join("");
  $("questionDots").querySelectorAll("button").forEach(b=>b.onclick=()=>{index=Number(b.dataset.i);renderQuestion()});
  $("explanation").classList.add("hidden");
  if(answers[index]!==null)showFeedback();
@@ -375,7 +441,7 @@ function renderQuestion(){
  $("nextQuestion").onclick=()=>{
   if(answers[index]===null&&!confirm("Você ainda não respondeu esta questão. Deseja avançar mesmo assim?"))return;
   if(index<test.length-1){index++;renderQuestion()}
-  else{const unanswered=answers.filter(x=>x===null).length;if(unanswered&&!confirm(`Você deixou ${unanswered} questão(ões) em branco. Deseja finalizar mesmo assim?`))return;finish()}
+  else{const unanswered=answers.filter(x=>x===null).length;if(unanswered&&!confirm(\`Você deixou \${unanswered} questão(ões) em branco. Deseja finalizar mesmo assim?\`))return;finish()}
  };
  $("finishQuiz").onclick=()=>{if(confirm("Deseja finalizar e corrigir sua prova?"))finish()};
 }
