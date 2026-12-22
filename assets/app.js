@@ -528,7 +528,7 @@ function renderQuestion(){
    <div class="lesson-part"><b>3. Por que esta é a alternativa correta?</b><p>A alternativa <b>${"ABCDE"[q.answer]}</b> — “${q.opts[q.answer]}” — é a única que atende ao comando considerando o conceito acima e os dados apresentados.</p></div>
    <div class="lesson-part"><b>4. Dica para a prova</b><p>${tipFor(q)}</p></div>
    ${officialSourceFor(q)?`<div class="lesson-part"><b>Material de referência</b><p>${officialSourceFor(q)}</p></div>`:""}
-   <div class="lesson-part lesson-options"><b>Análise das cinco alternativas</b><p>\${q.opts.map((o,i)=>\`<span class="\${i===q.answer?"is-correct":i===selected?"is-selected":""}"><b>\${"ABCDE"[i]}.</b> \${o} \${i===q.answer?"✓ Gabarito":i===selected?"← sua escolha":""}<small>\${alternativeReason(q,i)}</small></span>\`).join("")}</p></div>\`;
+   <div class="lesson-part lesson-options"><b>Análise das cinco alternativas</b><p>${q.opts.map((o,i)=>`<span class="${i===q.answer?"is-correct":i===selected?"is-selected":""}"><b>${"ABCDE"[i]}.</b> ${o} ${i===q.answer?"✓ Gabarito":i===selected?"← sua escolha":""}<small>${alternativeReason(q,i)}</small></span>`).join("")}</p></div>`;
  };
  $("options").querySelectorAll("input").forEach(el=>el.addEventListener("change",e=>{
   answers[index]=Number(e.target.value);
@@ -558,10 +558,10 @@ function showReview(){
   <b>Gabarito:</b> ${"ABCDE"[q.answer]}. ${q.opts[q.answer]}</p>
   <p><b>1. Conceito:</b> ${lessonFor(q)}</p>
   <p><b>2. Aplicação e justificativa:</b> ${q.why}</p>
-  <p><b>3. Dica:</b> \${tipFor(q)}</p>
+  <p><b>3. Dica:</b> ${tipFor(q)}</p>
   <p><b>4. Análise das alternativas:</b></p>
-  <ul>\${q.opts.map((o,j)=>\`<li><b>\${"ABCDE"[j]}.</b> \${o} — \${alternativeReason(q,j)}</li>\`).join("")}</ul>
-  \${officialSourceFor(q)?\`<p><b>Material oficial:</b> \${officialSourceFor(q)}</p>\`:""}
+  <ul>${q.opts.map((o,j)=>`<li><b>${"ABCDE"[j]}.</b> ${o} — ${alternativeReason(q,j)}</li>`).join("")}</ul>
+  ${officialSourceFor(q)?`<p><b>Material oficial:</b> ${officialSourceFor(q)}</p>`:""}
  </div>`).join("");
  $("questionText").textContent="Correção comentada — explicações completas";
  $("options").innerHTML=html;
