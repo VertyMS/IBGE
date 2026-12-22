@@ -340,7 +340,45 @@ function saveHistory(item){const h=loadHistory();h.unshift(item);localStorage.se
 function renderHistory(){const h=loadHistory();$("doneCount").textContent=h.length;$("bestScore").textContent=h.length?Math.max(...h.map(x=>x.percent))+"%":"—";$("history").innerHTML=h.length?h.map(x=>`<div class="history-row"><div><b>${x.name}</b><small>${x.date} · ${x.correct}/${x.total} acertos</small></div><strong>${x.percent}%</strong></div>`).join(""):'<div class="empty-state">Você ainda não concluiu nenhum simulado. Seu histórico aparecerá aqui.</div>'}
 function updateCounts(){$("bankCount").textContent=bank.length;[P,M,T].forEach(s=>{$("count"+s).textContent=bank.filter(q=>q.subject===s).length})}
 function begin(kind,sub=null){clearInterval(timer);mode=kind;subjectFilter=sub;finished=false;let pool=sub?bank.filter(q=>q.subject===sub):bank;let count=kind==="full"?60:kind==="quick"?20:kind==="surprise"?30:Math.min(15,pool.length);if(kind==="full"){const p=shuffle(pool.filter(q=>q.subject===P)).slice(0,15),m=shuffle(pool.filter(q=>q.subject===M)).slice(0,15),t=shuffle(pool.filter(q=>q.subject===T)).slice(0,30);test=[...p,...m,...t];}else test=shuffle(pool).slice(0,Math.min(count,pool.length));answers=Array(test.length).fill(null);index=0;seconds=kind==="full"?14400:kind==="quick"?2400:kind==="surprise"?3600:test.length*90;$("finishQuiz").textContent="Finalizar e corrigir";$("nextQuestion").disabled=false;$("quizLabel").textContent=sub?sub.toUpperCase():kind==="full"?"SIMULADO COMPLETO":kind==="quick"?"TREINO RÁPIDO":"PROVA SURPRESA";$("timer").textContent=fmt(seconds);$("finishQuiz").classList.remove("hidden");$("quiz").classList.remove("hidden");document.querySelectorAll("main>section:not(#quiz)").forEach(e=>e.classList.add("quiz-muted"));$("quiz").scrollIntoView({behavior:"smooth"});renderQuestion();timer=setInterval(()=>{seconds--; $("timer").textContent=fmt(seconds);if(seconds<=0)finish()},1000)}
-function renderQuestion(){const q=test[index];$("qCounter").textContent=`Questão ${index+1} de ${test.length}`;$("qSubject").textContent=q.subject;$("questionNumber").textContent="QUESTÃO "+String(index+1).padStart(2,"0")+" · "+q.topic.toUpperCase();$("questionText").textContent=q.text;$("progressBar").style.width=((index+1)/test.length*100)+"%";$("options").innerHTML=q.opts.map((o,i)=>`<label class="option ${answers[index]===i?"selected":""}"><input type="radio" name="answer" value="${i}" ${answers[index]===i?"checked":""}><span><b>${"ABCDE"[i]}.</b> ${o}</span></label>`).join("");$("options").querySelectorAll("input").forEach(el=>el.addEventListener("change",e=>{answers[index]=Number(e.target.value);renderQuestion()}));$("prevQuestion").disabled=index===0;$("nextQuestion").textContent=index===test.length-1?"Revisar respostas":"Próxima →";$("questionDots").innerHTML=test.map((_,i)=>`<button class="dot ${answers[i]!==null?"answered":""} ${i===index?"active":""}" data-i="${i}">${i+1}</button>`).join("");$("questionDots").querySelectorAll("button").forEach(b=>b.onclick=()=>{index=Number(b.dataset.i);renderQuestion()});$("explanation").classList.add("hidden");$("prevQuestion").onclick=()=>{if(index>0){index--;renderQuestion()}};$("nextQuestion").onclick=()=>{if(index<test.length-1){index++;renderQuestion()}else{const unanswered=answers.filter(x=>x===null).length;if(unanswered&&!confirm(`Você deixou ${unanswered} questão(ões) em branco. Deseja finalizar mesmo assim?`))return;finish()}};$("finishQuiz").onclick=()=>{if(confirm("Deseja finalizar e corrigir sua prova?"))finish()}}
+function renderQuestion(){
+ const q=test[index];
+ $("qCounter").textContent=`Questão ${index+1} de ${test.length}`;
+ $("qSubject").textContent=q.subject;
+ $("questionNumber").textContent="QUESTÃO "+String(index+1).padStart(2,"0")+" · "+q.topic.toUpperCase();
+ $("questionText").textContent=q.text;
+ $("progressBar").style.width=((index+1)/test.length*100)+"%";
+ $("options").innerHTML=q.opts.map((o,i)=>`<label class="option ${answers[index]===i?"selected":""}"><input type="radio" name="answer" value="${i}" ${answers[index]===i?"checked":""}><span><b>${"ABCDE"[i]}.</b> ${o}</span></label>`).join("");
+ const showFeedback=()=>{
+  const selected=answers[index];
+  if(selected===null){$("explanation").classList.add("hidden");return}
+  const correct=selected===q.answer;
+  $("options").querySelectorAll(".option").forEach((el,i)=>{
+   el.classList.toggle("correct",i===q.answer);
+   el.classList.toggle("wrong",i===selected&&!correct);
+  });
+  $("explanation").classList.remove("hidden");
+  $("explanation").innerHTML=`<strong>${correct?"✓ Resposta correta!":"✕ Não foi dessa vez."}</strong><br><b>Gabarito: ${"ABCDE"[q.answer]}.</b> ${q.opts[q.answer]}<br><br><b>Entenda:</b> ${q.why}`;
+ };
+ $("options").querySelectorAll("input").forEach(el=>el.addEventListener("change",e=>{
+  answers[index]=Number(e.target.value);
+  $("options").querySelectorAll(".option").forEach((node,i)=>node.classList.toggle("selected",i===answers[index]));
+  $("questionDots").querySelectorAll(".dot")[index]?.classList.add("answered");
+  showFeedback();
+ }));
+ $("prevQuestion").disabled=index===0;
+ $("nextQuestion").textContent=index===test.length-1?"Revisar respostas":"Próxima →";
+ $("questionDots").innerHTML=test.map((_,i)=>`<button class="dot ${answers[i]!==null?"answered":""} ${i===index?"active":""}" data-i="${i}">${i+1}</button>`).join("");
+ $("questionDots").querySelectorAll("button").forEach(b=>b.onclick=()=>{index=Number(b.dataset.i);renderQuestion()});
+ $("explanation").classList.add("hidden");
+ if(answers[index]!==null)showFeedback();
+ $("prevQuestion").onclick=()=>{if(index>0){index--;renderQuestion()}};
+ $("nextQuestion").onclick=()=>{
+  if(answers[index]===null&&!confirm("Você ainda não respondeu esta questão. Deseja avançar mesmo assim?"))return;
+  if(index<test.length-1){index++;renderQuestion()}
+  else{const unanswered=answers.filter(x=>x===null).length;if(unanswered&&!confirm(`Você deixou ${unanswered} questão(ões) em branco. Deseja finalizar mesmo assim?`))return;finish()}
+ };
+ $("finishQuiz").onclick=()=>{if(confirm("Deseja finalizar e corrigir sua prova?"))finish()};
+}
 function finish(){if(finished)return;finished=true;clearInterval(timer);const correct=test.filter((q,i)=>answers[i]===q.answer).length,percent=Math.round(correct/test.length*100),name=subjectFilter||({full:"Simulado completo",quick:"Treino rápido",surprise:"Prova surpresa",daily:"Desafio diário",mistakes:"Revisão de erros"}[mode]||"Treino por matéria"),scores=[P,M,T].map(subject=>({subject,correct:test.filter((q,i)=>q.subject===subject&&answers[i]===q.answer).length,total:test.filter(q=>q.subject===subject).length})),officialPass=mode==="full"&&correct>=18&&scores.every(x=>x.correct>=1);updateMistakes();saveHistory({name,correct,total:test.length,percent,date:new Date().toLocaleString("pt-BR"),...(mode==="daily"?{dailyDate:localDayKey()}:{} )});if(mode==="daily")dailyStats();$("quizLabel").textContent="RESULTADO";$("timer").textContent="FINALIZADO";$("qCounter").textContent=correct+" de "+test.length+" acertos";$("qSubject").textContent=percent+"% de aproveitamento";$("progressBar").style.width="100%";$("questionNumber").textContent="SIMULADO CONCLUÍDO";$("questionText").innerHTML=`<div class="result-score">${percent}%</div><p>Você acertou ${correct} de ${test.length} questões.</p>${mode==="full"?`<p><b>Resultado pelos critérios mínimos do edital:</b> ${officialPass?"atingidos":"ainda não atingidos"} — mínimo de 18 pontos no total e pelo menos 1 ponto em cada disciplina.</p>`:""}${mode==="full"||mode==="daily"?`<p>${scores.map(x=>`${x.subject}: ${x.correct}/${x.total}`).join(" · ")}</p>`:""}<p>${percent>=80?"Excelente desempenho! Continue revisando para consolidar o conteúdo.":percent>=60?"Bom caminho! Revise os assuntos em que teve dificuldade.":"Use a correção comentada para identificar o que precisa reforçar."}</p>`;$("options").innerHTML="";$("explanation").classList.add("hidden");$("questionDots").innerHTML="";$("prevQuestion").disabled=true;$("nextQuestion").textContent="Refazer";$("nextQuestion").disabled=false;$("nextQuestion").onclick=()=>begin(mode,subjectFilter);$("finishQuiz").textContent="Ver correção comentada";$("finishQuiz").onclick=showReview;$("finishQuiz").classList.remove("hidden");}
 function showReview(){const html=test.map((q,i)=>`<div class="result-review"><h4>${i+1}. ${answers[i]===q.answer?"✓ Acertou":"✕ Errou ou deixou em branco"} — ${q.topic}</h4><p><b>Sua resposta:</b> ${answers[i]===null?"Em branco": "ABCDE"[answers[i]]+". "+q.opts[answers[i]]}<br><b>Gabarito:</b> ${"ABCDE"[q.answer]}. ${q.opts[q.answer]}<br><b>Comentário:</b> ${q.why}</p></div>`).join("");$("questionText").textContent="Correção comentada";$("options").innerHTML=html;$("finishQuiz").classList.add("hidden");$("nextQuestion").textContent="Voltar ao início";$("nextQuestion").onclick=()=>{ $("quiz").classList.add("hidden");window.scrollTo({top:0,behavior:"smooth"})}}
 $("prevQuestion").onclick=()=>{if(index>0){index--;renderQuestion()}};
