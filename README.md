@@ -1,18 +1,43 @@
 # IBGE Aprovação
 
-Plataforma independente de estudos para o processo seletivo de Recenseador do 12º Censo Agropecuário, Florestal e Aquícola.
+Plataforma independente de preparação para a seleção de Recenseador do 12º Censo Agropecuário, Florestal e Aquícola.
+
+## Informações oficiais da seleção
+
+- Edital: nº 03/2026.
+- Banca organizadora: Fundação Cesgranrio.
+- Prova objetiva: 31 de janeiro de 2027, das 13h às 17h (horário de Brasília).
+- Duração: 4 horas.
+- Estrutura: 60 questões de múltipla escolha, com cinco alternativas.
+- Língua Portuguesa: 15 questões.
+- Matemática: 15 questões.
+- Conhecimentos Técnicos: 30 questões.
+
+**Fonte primária:** [Edital nº 03/2026 no FTP oficial do IBGE](https://ftp.ibge.gov.br/edital/PSS_Censo_Agro/2026_03/EDITAL_03_2026_PSS_RECENSEADOR_IBGE.pdf).
 
 ## Recursos
-- Banco inicial com questões autorais em Português, Matemática e Conhecimentos Técnicos.
-- Simulado completo (15 Português, 15 Matemática, 30 Técnicas).
+
+- Banco de questões autorais distribuídas nas três disciplinas.
+- Simulado completo no quantitativo do edital.
 - Treino rápido, prova surpresa e treino por matéria.
-- Cronômetro, navegação entre questões, correção comentada e histórico local.
-- Layout responsivo para celular e computador.
+- Questões embaralhadas para gerar novas combinações.
+- Cronômetro, navegação, correção comentada e histórico local.
+- Interface responsiva para celular e computador.
+- Sem cadastro: o histórico fica salvo no navegador do próprio dispositivo.
 
-## Publicação
-O repositório inclui workflow para publicar pelo GitHub Pages usando GitHub Actions. No GitHub, abra **Settings → Pages** e selecione **GitHub Actions** em *Build and deployment*. Depois de salvar, o workflow executará a cada atualização da branch main.
+## Publicação pelo GitHub Pages
 
-Se o repositório for privado, confirme se o plano da conta permite GitHub Pages para repositórios privados. Não altere a visibilidade do repositório sem avaliar essa configuração.
+O repositório contém um workflow em `.github/workflows/deploy.yml` para publicar pelo GitHub Actions.
+
+1. Abra **Settings → Pages**.
+2. Em **Build and deployment**, selecione **GitHub Actions**.
+3. Confirme que o workflow `Deploy IBGE Aprovação to GitHub Pages` executou com sucesso na aba **Actions**.
+4. O endereço público será exibido em **Settings → Pages** e no resumo da execução do workflow.
+
+**Visibilidade do repositório:** ele está privado no momento. No GitHub Free, a publicação do Pages exige que o repositório seja público. Para tornar o site acessível a qualquer pessoa, altere a visibilidade em **Settings → General → Danger Zone → Change repository visibility → Public**. Essa alteração não é necessária para continuar editando o projeto, mas é necessária para hospedar pelo Pages no plano gratuito. Não coloque dados pessoais, senhas ou arquivos privados neste repositório se optar por torná-lo público.
 
 ## Importante
-Questões autorais de treino, não oficiais. O conteúdo técnico deve ser estudado junto da apostila oficial e das retificações do edital. O histórico fica salvo no armazenamento local do navegador e não sincroniza entre dispositivos.
+
+As questões do banco são **autorais e não oficiais**; servem para treino e revisão, não reproduzem questões da Cesgranrio. O conteúdo programático deve seguir o Anexo III do edital e o material técnico indicado nele. Confira o edital e eventuais retificações nos canais oficiais.
+
+O histórico de desempenho é armazenado apenas no `localStorage` do navegador: não sincroniza entre aparelhos e pode ser apagado ao limpar os dados do navegador.
