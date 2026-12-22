@@ -35,9 +35,9 @@ O repositório contém um workflow em `.github/workflows/deploy.yml` para public
 1. Abra **Settings → Pages**.
 2. Em **Build and deployment**, selecione **GitHub Actions**.
 3. Confirme que o workflow `Deploy IBGE Aprovação to GitHub Pages` executou com sucesso na aba **Actions**.
-4. O endereço público será exibido em **Settings → Pages** e no resumo da execução do workflow.
+4. O endereço esperado do site é [https://vertyms.github.io/IBGE/](https://vertyms.github.io/IBGE/). Confirme em **Settings → Pages** se a publicação foi concluída e se esse é o endereço exibido.
 
-**Visibilidade do repositório:** ele está privado no momento. No GitHub Free, a publicação do Pages exige que o repositório seja público. Para tornar o site acessível a qualquer pessoa, altere a visibilidade em **Settings → General → Danger Zone → Change repository visibility → Public**. Essa alteração não é necessária para continuar editando o projeto, mas é necessária para hospedar pelo Pages no plano gratuito. Não coloque dados pessoais, senhas ou arquivos privados neste repositório se optar por torná-lo público.
+O repositório está público para permitir a publicação gratuita pelo GitHub Pages. Não armazene senhas, tokens, dados pessoais ou arquivos privados nele.
 
 ## Importante
 
