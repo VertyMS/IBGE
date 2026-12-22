@@ -254,7 +254,7 @@ const fmt=s=>String(Math.floor(s/3600)).padStart(2,"0")+":"+String(Math.floor(s%
 ["Perímetro","Um terreno retangular mede 28 m por 17 m. Quantos metros de cerca são necessários para contorná-lo uma vez?",["45 m","56 m","73 m","90 m","476 m"],3,"Perímetro = 2 × (28 + 17) = 90 m."],
 ["Volume","Um reservatório em forma de paralelepípedo mede 2,5 m × 2 m × 1,2 m. Seu volume é:",["4,8 m³","5,0 m³","5,7 m³","6,0 m³","7,2 m³"],3,"Volume = 2,5 × 2 × 1,2 = 6 m³."],
 ["Escala","Em uma planta, 3 cm representam 750 m no terreno. Nessa escala, 5 cm representam:",["900 m","1.000 m","1.125 m","1.250 m","1.500 m"],3,"Cada centímetro representa 250 m; 5 × 250 = 1.250 m."],
-["Operações","Calcule: 48 − 6 × (5 + 2) ÷ 3.",["14","28","34","42","98"],1,"Primeiro parênteses: 7; depois 6 × 7 ÷ 3 = 14; por fim 48 − 14 = 34. Alternativa C."],
+["Operações","Calcule: 48 − 6 × (5 + 2) ÷ 3.",["14","28","34","42","98"],2,"Primeiro parênteses: 7; depois 6 × 7 ÷ 3 = 14; por fim 48 − 14 = 34. Alternativa C."],
 ["Tabela","Uma equipe registrou 26, 31, 29 e 34 entrevistas em quatro dias. Em quantas entrevistas o total superou 100?",["10","15","18","20","25"],2,"26 + 31 + 29 + 34 = 120; excedeu 100 em 20. Alternativa D."]
 ].forEach(q=>add(M,...q));
 
