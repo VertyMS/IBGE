@@ -199,11 +199,11 @@ function localDayKey(){const d=new Date();return d.getFullYear()+"-"+String(d.ge
 function dateSeed(key){return [...key].reduce((n,c)=>Math.imul(n^c.charCodeAt(0),16777619)>>>0,2166136261)}
 function dailySet(){
  const key=localDayKey(),seed=dateSeed(key);
- return [
+ return seededShuffle([
   ...seededShuffle(bank.filter(q=>q.subject===P),seed).slice(0,5),
   ...seededShuffle(bank.filter(q=>q.subject===M),seed^0x9e3779b9).slice(0,5),
   ...seededShuffle(bank.filter(q=>q.subject===T),seed^0x85ebca6b).slice(0,10)
- ];
+ ],seed^0xc2b2ae35);
 }
 function loadMistakes(){try{return JSON.parse(localStorage.getItem("ibgeAprovMistakes")||"[]")}catch{return[]}}
 function updateMistakes(){
