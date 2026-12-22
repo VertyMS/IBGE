@@ -6,7 +6,7 @@ Plataforma independente de preparação para a seleção de Recenseador do 12º 
 
 - Edital: nº 03/2026.
 - Banca organizadora: Fundação Cesgranrio.
-- Prova objetiva: 31 de janeiro de 2027, das 13h às 17h (horário de Brasília).
+- Data prevista da prova: 31 de janeiro de 2027, das 13h às 17h (horário de Brasília).
 - Duração: 4 horas.
 - Estrutura: 60 questões de múltipla escolha, com cinco alternativas.
 - Língua Portuguesa: 15 questões.
@@ -38,6 +38,6 @@ O repositório contém um workflow em `.github/workflows/deploy.yml` para public
 
 ## Importante
 
-As questões do banco são **autorais e não oficiais**; servem para treino e revisão, não reproduzem questões da Cesgranrio. O conteúdo programático deve seguir o Anexo III do edital e o material técnico indicado nele. Confira o edital e eventuais retificações nos canais oficiais.
+As questões do banco são **autorais e não oficiais**; servem para treino e revisão, não reproduzem questões da Cesgranrio. As questões técnicas autorais não substituem a leitura integral da apostila indicada no Anexo III. O conteúdo programático deve seguir o edital e eventuais retificações. Confira o edital e eventuais retificações nos canais oficiais.
 
 O histórico de desempenho é armazenado apenas no `localStorage` do navegador: não sincroniza entre aparelhos e pode ser apagado ao limpar os dados do navegador.
