@@ -11,3 +11,5 @@
 .source-links b{font-size:14px;color:#17243a}
 .source-links span{font-size:12px;line-height:1.5;color:#64748b}
 @media(max-width:760px){.source-links{grid-template-columns:1fr}.daily-card{grid-column:1/-1}}
+
+.performance-actions{display:flex;align-items:center;gap:16px;flex-wrap:wrap}.performance-actions .secondary:disabled{opacity:.45;cursor:not-allowed}
