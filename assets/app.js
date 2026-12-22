@@ -474,6 +474,22 @@ function officialSourceFor(q){
  else if(/boitel|atividade industrial|áreas não contínuas|sede|sucessão|partilha|litígio|estabelecimento sem produção|situações especiais/.test(t))pages="59–66";
  return "Fonte oficial de estudo: IBGE/ENCE, Conhecimentos básicos para o 12º Censo Agropecuário, Florestal e Aquícola, p. "+pages+".";
 }
+function alternativeReason(q,i){
+ const option=q.opts[i], topic=(q.topic||"").toLowerCase();
+ if(i===q.answer)return "Gabarito: "+q.why;
+ if(q.subject===M)return "Este valor não corresponde ao resultado do procedimento matemático. Refaça a operação indicada e confira a unidade. Resolução: "+q.why;
+ if(q.subject===P){
+  if(/pontuação/.test(topic))return "A pontuação não respeita a estrutura sintática da frase; a vírgula pode separar termos que devem permanecer ligados ou deixar de marcar um termo deslocado.";
+  if(/concordância/.test(topic))return "A forma não estabelece a concordância exigida entre o núcleo do sujeito ou do substantivo e o termo relacionado.";
+  if(/regência|crase/.test(topic))return "A construção não atende à preposição exigida pela regência ou à combinação necessária para ocorrer crase.";
+  if(/ortografia|acentuação/.test(topic))return "A grafia ou o acento apresentado não segue a convenção ortográfica vigente.";
+  if(/pronomes/.test(topic))return "A classificação ou o emprego do pronome não corresponde à função sintática que ele exerce na frase.";
+  if(/verbos|voz verbal/.test(topic))return "A forma verbal não corresponde ao tempo, modo ou transformação de voz pedidos no enunciado.";
+  if(/homônimos|vocabulário|significação|semântica/.test(topic))return "A alternativa confunde a relação de sentido ou a forma das palavras; não corresponde ao conceito solicitado.";
+  return "A alternativa altera, restringe ou acrescenta uma informação que não é sustentada pelo enunciado ou não preserva a relação lógica solicitada.";
+ }
+ return "A opção “"+option+"” contraria a definição ou o procedimento oficial descrito na resolução: "+q.why;
+}
 function tipFor(q){
  const t=(q.topic||"").toLowerCase();
  if(/verbo/.test(t)) return "Dica: procure a palavra que indica o que alguém faz, como está ou o que acontece; depois observe o tempo verbal.";
@@ -512,7 +528,7 @@ function renderQuestion(){
    <div class="lesson-part"><b>3. Por que esta é a alternativa correta?</b><p>A alternativa <b>${"ABCDE"[q.answer]}</b> — “${q.opts[q.answer]}” — é a única que atende ao comando considerando o conceito acima e os dados apresentados.</p></div>
    <div class="lesson-part"><b>4. Dica para a prova</b><p>${tipFor(q)}</p></div>
    ${officialSourceFor(q)?`<div class="lesson-part"><b>Material de referência</b><p>${officialSourceFor(q)}</p></div>`:""}
-   <div class="lesson-part lesson-options"><b>Confira as alternativas</b><p>${q.opts.map((o,i)=>`<span class="${i===q.answer?"is-correct":i===selected?"is-selected":""}"><b>${"ABCDE"[i]}.</b> ${o} ${i===q.answer?"✓ Gabarito":i===selected?"← sua escolha":""}</span>`).join("")}</p></div>`;
+   <div class="lesson-part lesson-options"><b>Análise das cinco alternativas</b><p>\${q.opts.map((o,i)=>\`<span class="\${i===q.answer?"is-correct":i===selected?"is-selected":""}"><b>\${"ABCDE"[i]}.</b> \${o} \${i===q.answer?"✓ Gabarito":i===selected?"← sua escolha":""}<small>\${alternativeReason(q,i)}</small></span>\`).join("")}</p></div>\`;
  };
  $("options").querySelectorAll("input").forEach(el=>el.addEventListener("change",e=>{
   answers[index]=Number(e.target.value);
