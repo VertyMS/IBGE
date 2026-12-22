@@ -17,11 +17,11 @@ Plataforma independente de preparação para a seleção de Recenseador do 12º 
 
 ## Recursos
 
-- Banco com **151 questões autorais**: 35 de Português, 40 de Matemática e 76 de Conhecimentos Técnicos.
+- Banco com **171 questões autorais**: 40 de Português, 45 de Matemática e 86 de Conhecimentos Técnicos.
 - Simulado completo no quantitativo do edital.
 - Desafio diário de 20 questões (5 de Português, 5 de Matemática e 10 Técnicas), com seleção estável por dia e sequência de dias concluídos.
 - Caderno automático de erros: questões erradas ou deixadas em branco são guardadas para revisão; ao acertá-las na revisão, saem da lista.
-- Treino rápido, prova surpresa e treino por matéria.
+- Treino rápido, prova surpresa, treino por matéria e revisão automática dos erros.
 - Questões embaralhadas para gerar novas combinações.
 - Resultado por disciplina e verificação dos critérios mínimos do edital no simulado completo (18 pontos no total e ao menos 1 ponto em cada disciplina).
 - Cronômetro, navegação, correção comentada e histórico local.
