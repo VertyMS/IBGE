@@ -344,7 +344,7 @@ function lessonFor(q){
  const t=(q.topic||"").toLowerCase(), subject=q.subject;
  if(subject===M){
   if(/porcentagem/.test(t))return "Porcentagem significa uma parte de cada 100. Para calcular p% de um valor, transforme p% em p/100 e multiplique pelo total. Se houver aumento, some o acréscimo ao valor inicial; se houver desconto, subtraia. Exemplo: 15% de 240 = 15/100 × 240 = 36.";
-  if(/regra de três|proporção|divisão proporcional/.test(t))return "Razão é uma comparação por divisão; proporção é a igualdade entre razões. Na regra de três, organize grandezas correspondentes e decida se variam no mesmo sentido (direta) ou em sentidos opostos (inversa). Em divisão proporcional, some as partes da razão e distribua o total conforme cada parte.";
+  if(/razão|regra de três|proporção|divisão proporcional/.test(t))return "Razão é uma comparação por divisão; proporção é a igualdade entre razões. Na regra de três, organize grandezas correspondentes e decida se variam no mesmo sentido (direta) ou em sentidos opostos (inversa). Em divisão proporcional, some as partes da razão e distribua o total conforme cada parte.";
   if(/equação/.test(t))return "Uma equação do 1º grau tem incógnita elevada à potência 1. Resolver significa encontrar o valor que torna a igualdade verdadeira. Faça a mesma operação nos dois lados: primeiro isole o termo com x e depois divida pelo coeficiente.";
   if(/fração|números racionais/.test(t))return "Uma fração representa partes iguais de um todo. Para somar frações com denominadores diferentes, encontre um denominador comum, transforme as frações em equivalentes e some os numeradores. Para calcular uma fração de uma quantidade, divida pelo denominador e multiplique pelo numerador.";
   if(/média/.test(t))return "A média aritmética é a soma dos valores dividida pela quantidade de valores. Some todas as observações e só depois divida pelo número de dias, equipes ou registros considerados.";
@@ -456,7 +456,7 @@ function lessonFor(q){
 function officialSourceFor(q){
  if(q.subject!==T)return "";
  const question=(q.text||"").toLowerCase();
- if(/uniforme|crachá|documento de identificação|não resposta|recusa|ausência do informante|crítica automática|transmitir regularmente|confidencialidade|sigilo das informações|supervisão apontar|cobertura integral/.test(question))return "Fonte normativa: Edital nº 03/2026, subitem 3.5 (atribuições do Recenseador).";
+ if(/uniforme|crachá|documento de identificação|não resposta|recusa|ausência do informante|crítica automática|transmitir regularmente|confidencialidade|sigilo das informações|supervisão apontar|cobertura integral|dispositivo móvel de coleta|dmc/.test(question))return "Fonte normativa: Edital nº 03/2026, subitem 3.5 (atribuições do Recenseador); para detalhes do DMC, apostila IBGE/ENCE, p. 21–22.";
  if(question.includes("edital nº 03/2026")||question.includes("item 1.2 do edital")||question.includes("conforme o edital")||question.includes("de acordo com o edital"))return "Fonte normativa: Edital nº 03/2026, item 1.2, p. 1.";
  const t=(q.topic||"").toLowerCase();
  let pages="6–66";
