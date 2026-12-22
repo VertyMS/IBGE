@@ -264,7 +264,7 @@ document.querySelectorAll(".subject-card").forEach(b=>b.onclick=()=>begin("subje
 document.querySelector(".start-full").onclick=()=>begin("full");
 document.querySelector(".start-quick").onclick=()=>begin("quick");
 document.querySelector(".start-surprise").onclick=()=>begin("surprise");
-$("clearHistory").onclick=()=>{if(confirm("Apagar todo o histórico salvo neste dispositivo?")){localStorage.removeItem("ibgeAprovHistory");renderHistory()}};
+$("clearHistory").onclick=()=>{if(confirm("Apagar todo o histórico salvo neste dispositivo?")){localStorage.removeItem("ibgeAprovHistory");renderHistory();dailyStats()}};
 $("menuBtn").onclick=()=>document.querySelector(".topbar nav").classList.toggle("open");
 updateCounts();renderHistory();dailyStats();renderMistakes();$("timer").textContent=fmt(14400);
 
