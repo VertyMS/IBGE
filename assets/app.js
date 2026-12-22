@@ -402,12 +402,12 @@ function tipFor(q){
 }
 function renderQuestion(){
  const q=test[index];
- $("qCounter").textContent=\`Questão \${index+1} de \${test.length}\`;
+ $("qCounter").textContent=`Questão ${index+1} de ${test.length}`;
  $("qSubject").textContent=q.subject;
  $("questionNumber").textContent="QUESTÃO "+String(index+1).padStart(2,"0")+" · "+q.topic.toUpperCase();
  $("questionText").textContent=q.text;
  $("progressBar").style.width=((index+1)/test.length*100)+"%";
- $("options").innerHTML=q.opts.map((o,i)=>\`<label class="option \${answers[index]===i?"selected":""}"><input type="radio" name="answer" value="\${i}" \${answers[index]===i?"checked":""}><span><b>\${"ABCDE"[i]}.</b> \${o}</span></label>\`).join("");
+ $("options").innerHTML=q.opts.map((o,i)=>`<label class="option ${answers[index]===i?"selected":""}"><input type="radio" name="answer" value="${i}" ${answers[index]===i?"checked":""}><span><b>${"ABCDE"[i]}.</b> ${o}</span></label>`).join("");
  const showFeedback=()=>{
   const selected=answers[index];
   if(selected===null){$("explanation").classList.add("hidden");return}
@@ -417,13 +417,13 @@ function renderQuestion(){
    el.classList.toggle("wrong",i===selected&&!correct);
   });
   $("explanation").classList.remove("hidden");
-  $("explanation").innerHTML=\`
-   <div class="lesson-heading">\${correct?"✓ Resposta correta!":"✕ Vamos aprender com o erro."}</div>
-   <div class="lesson-part"><b>1. Entenda o conceito</b><p>\${lessonFor(q)}</p></div>
-   <div class="lesson-part"><b>2. Aplicando à questão</b><p>\${q.why}</p></div>
-   <div class="lesson-part"><b>3. Por que esta é a alternativa correta?</b><p>A alternativa <b>\${"ABCDE"[q.answer]}</b> — “\${q.opts[q.answer]}” — é a única que atende ao comando considerando o conceito acima e os dados apresentados.</p></div>
-   <div class="lesson-part"><b>4. Dica para a prova</b><p>\${tipFor(q)}</p></div>
-   <div class="lesson-part lesson-options"><b>Confira as alternativas</b><p>\${q.opts.map((o,i)=>\`<span class="\${i===q.answer?"is-correct":i===selected?"is-selected":""}"><b>\${"ABCDE"[i]}.</b> \${o} \${i===q.answer?"✓ Gabarito":i===selected?"← sua escolha":""}</span>\`).join("")}</p></div>\`;
+  $("explanation").innerHTML=`
+   <div class="lesson-heading">${correct?"✓ Resposta correta!":"✕ Vamos aprender com o erro."}</div>
+   <div class="lesson-part"><b>1. Entenda o conceito</b><p>${lessonFor(q)}</p></div>
+   <div class="lesson-part"><b>2. Aplicando à questão</b><p>${q.why}</p></div>
+   <div class="lesson-part"><b>3. Por que esta é a alternativa correta?</b><p>A alternativa <b>${"ABCDE"[q.answer]}</b> — “${q.opts[q.answer]}” — é a única que atende ao comando considerando o conceito acima e os dados apresentados.</p></div>
+   <div class="lesson-part"><b>4. Dica para a prova</b><p>${tipFor(q)}</p></div>
+   <div class="lesson-part lesson-options"><b>Confira as alternativas</b><p>${q.opts.map((o,i)=>`<span class="${i===q.answer?"is-correct":i===selected?"is-selected":""}"><b>${"ABCDE"[i]}.</b> ${o} ${i===q.answer?"✓ Gabarito":i===selected?"← sua escolha":""}</span>`).join("")}</p></div>`;
  };
  $("options").querySelectorAll("input").forEach(el=>el.addEventListener("change",e=>{
   answers[index]=Number(e.target.value);
@@ -433,7 +433,7 @@ function renderQuestion(){
  }));
  $("prevQuestion").disabled=index===0;
  $("nextQuestion").textContent=index===test.length-1?"Revisar respostas":"Próxima →";
- $("questionDots").innerHTML=test.map((_,i)=>\`<button class="dot \${answers[i]!==null?"answered":""} \${i===index?"active":""}" data-i="\${i}">\${i+1}</button>\`).join("");
+ $("questionDots").innerHTML=test.map((_,i)=>`<button class="dot ${answers[i]!==null?"answered":""} ${i===index?"active":""}" data-i="${i}">${i+1}</button>`).join("");
  $("questionDots").querySelectorAll("button").forEach(b=>b.onclick=()=>{index=Number(b.dataset.i);renderQuestion()});
  $("explanation").classList.add("hidden");
  if(answers[index]!==null)showFeedback();
@@ -441,7 +441,7 @@ function renderQuestion(){
  $("nextQuestion").onclick=()=>{
   if(answers[index]===null&&!confirm("Você ainda não respondeu esta questão. Deseja avançar mesmo assim?"))return;
   if(index<test.length-1){index++;renderQuestion()}
-  else{const unanswered=answers.filter(x=>x===null).length;if(unanswered&&!confirm(\`Você deixou \${unanswered} questão(ões) em branco. Deseja finalizar mesmo assim?\`))return;finish()}
+  else{const unanswered=answers.filter(x=>x===null).length;if(unanswered&&!confirm(`Você deixou ${unanswered} questão(ões) em branco. Deseja finalizar mesmo assim?`))return;finish()}
  };
  $("finishQuiz").onclick=()=>{if(confirm("Deseja finalizar e corrigir sua prova?"))finish()};
 }
