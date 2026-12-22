@@ -558,8 +558,10 @@ function showReview(){
   <b>Gabarito:</b> ${"ABCDE"[q.answer]}. ${q.opts[q.answer]}</p>
   <p><b>1. Conceito:</b> ${lessonFor(q)}</p>
   <p><b>2. Aplicação e justificativa:</b> ${q.why}</p>
-  <p><b>3. Dica:</b> ${tipFor(q)}</p>
-  ${officialSourceFor(q)?`<p><b>Material oficial:</b> ${officialSourceFor(q)}</p>`:""}
+  <p><b>3. Dica:</b> \${tipFor(q)}</p>
+  <p><b>4. Análise das alternativas:</b></p>
+  <ul>\${q.opts.map((o,j)=>\`<li><b>\${"ABCDE"[j]}.</b> \${o} — \${alternativeReason(q,j)}</li>\`).join("")}</ul>
+  \${officialSourceFor(q)?\`<p><b>Material oficial:</b> \${officialSourceFor(q)}</p>\`:""}
  </div>`).join("");
  $("questionText").textContent="Correção comentada — explicações completas";
  $("options").innerHTML=html;
