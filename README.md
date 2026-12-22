@@ -17,7 +17,7 @@ Plataforma independente de preparação para a seleção de Recenseador do 12º 
 
 ## Recursos
 
-- Banco de questões autorais distribuídas nas três disciplinas.
+- Banco com **117 questões autorais** distribuídas nas três disciplinas.
 - Simulado completo no quantitativo do edital.
 - Treino rápido, prova surpresa e treino por matéria.
 - Questões embaralhadas para gerar novas combinações.
