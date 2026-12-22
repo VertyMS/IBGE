@@ -479,7 +479,7 @@ function officialSourceFor(q){
 function alternativeReason(q,i){
  const option=q.opts[i], topic=(q.topic||"").toLowerCase();
  if(i===q.answer)return "Gabarito: "+q.why;
- if(q.subject===M)return "Este valor não corresponde ao resultado do procedimento matemático. Refaça a operação indicada e confira a unidade. Resolução: "+q.why;
+ if(q.subject===M)return "A opção apresenta "+option+", mas o resultado correto é "+q.opts[q.answer]+". Refaça a operação indicada e confira a unidade. Resolução: "+q.why;
  if(q.subject===P){
   if(/pontuação/.test(topic))return "A pontuação não respeita a estrutura sintática da frase; a vírgula pode separar termos que devem permanecer ligados ou deixar de marcar um termo deslocado.";
   if(/concordância/.test(topic))return "A forma não estabelece a concordância exigida entre o núcleo do sujeito ou do substantivo e o termo relacionado.";
