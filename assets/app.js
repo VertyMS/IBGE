@@ -447,14 +447,14 @@ function renderQuestion(){
 }
 function finish(){if(finished)return;finished=true;clearInterval(timer);const correct=test.filter((q,i)=>answers[i]===q.answer).length,percent=Math.round(correct/test.length*100),name=subjectFilter||({full:"Simulado completo",quick:"Treino rápido",surprise:"Prova surpresa",daily:"Desafio diário",mistakes:"Revisão de erros"}[mode]||"Treino por matéria"),scores=[P,M,T].map(subject=>({subject,correct:test.filter((q,i)=>q.subject===subject&&answers[i]===q.answer).length,total:test.filter(q=>q.subject===subject).length})),officialPass=mode==="full"&&correct>=18&&scores.every(x=>x.correct>=1);updateMistakes();saveHistory({name,correct,total:test.length,percent,date:new Date().toLocaleString("pt-BR"),...(mode==="daily"?{dailyDate:localDayKey()}:{} )});if(mode==="daily")dailyStats();$("quizLabel").textContent="RESULTADO";$("timer").textContent="FINALIZADO";$("qCounter").textContent=correct+" de "+test.length+" acertos";$("qSubject").textContent=percent+"% de aproveitamento";$("progressBar").style.width="100%";$("questionNumber").textContent="SIMULADO CONCLUÍDO";$("questionText").innerHTML=`<div class="result-score">${percent}%</div><p>Você acertou ${correct} de ${test.length} questões.</p>${mode==="full"?`<p><b>Resultado pelos critérios mínimos do edital:</b> ${officialPass?"atingidos":"ainda não atingidos"} — mínimo de 18 pontos no total e pelo menos 1 ponto em cada disciplina.</p>`:""}${mode==="full"||mode==="daily"?`<p>${scores.map(x=>`${x.subject}: ${x.correct}/${x.total}`).join(" · ")}</p>`:""}<p>${percent>=80?"Excelente desempenho! Continue revisando para consolidar o conteúdo.":percent>=60?"Bom caminho! Revise os assuntos em que teve dificuldade.":"Use a correção comentada para identificar o que precisa reforçar."}</p>`;$("options").innerHTML="";$("explanation").classList.add("hidden");$("questionDots").innerHTML="";$("prevQuestion").disabled=true;$("nextQuestion").textContent="Refazer";$("nextQuestion").disabled=false;$("nextQuestion").onclick=()=>begin(mode,subjectFilter);$("finishQuiz").textContent="Ver correção comentada";$("finishQuiz").onclick=showReview;$("finishQuiz").classList.remove("hidden");}
 function showReview(){
- const html=test.map((q,i)=>\`<div class="result-review">
-  <h4>\${i+1}. \${answers[i]===q.answer?"✓ Acertou":"✕ Errou ou deixou em branco"} — \${q.topic}</h4>
-  <p><b>Sua resposta:</b> \${answers[i]===null?"Em branco":"ABCDE"[answers[i]]+". "+q.opts[answers[i]]}<br>
-  <b>Gabarito:</b> \${"ABCDE"[q.answer]}. \${q.opts[q.answer]}</p>
-  <p><b>1. Conceito:</b> \${lessonFor(q)}</p>
-  <p><b>2. Aplicação e justificativa:</b> \${q.why}</p>
-  <p><b>3. Dica:</b> \${tipFor(q)}</p>
- </div>\`).join("");
+ const html=test.map((q,i)=>`<div class="result-review">
+  <h4>${i+1}. ${answers[i]===q.answer?"✓ Acertou":"✕ Errou ou deixou em branco"} — ${q.topic}</h4>
+  <p><b>Sua resposta:</b> ${answers[i]===null?"Em branco":"ABCDE"[answers[i]]+". "+q.opts[answers[i]]}<br>
+  <b>Gabarito:</b> ${"ABCDE"[q.answer]}. ${q.opts[q.answer]}</p>
+  <p><b>1. Conceito:</b> ${lessonFor(q)}</p>
+  <p><b>2. Aplicação e justificativa:</b> ${q.why}</p>
+  <p><b>3. Dica:</b> ${tipFor(q)}</p>
+ </div>`).join("");
  $("questionText").textContent="Correção comentada — explicações completas";
  $("options").innerHTML=html;
  $("finishQuiz").classList.add("hidden");
