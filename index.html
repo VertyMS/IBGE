@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101b2d">
+  <title>IBGE Aprovação</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./"><span class="brand-mark">I</span> IBGE <b>Aprovação</b></a>
+    <span class="tag">ÁREA DE ESTUDOS</span>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">SUA PREPARAÇÃO COMEÇA AQUI</span>
+        <h1>Estude com foco.<br><em>Chegue preparado.</em></h1>
+        <p>Um espaço para organizar seus estudos, praticar questões e acompanhar sua evolução rumo ao processo seletivo do IBGE.</p>
+        <button id="startBtn" class="primary">Começar simulado <span>→</span></button>
+        <small>Questões demonstrativas — não oficiais.</small>
+      </div>
+      <div class="hero-panel">
+        <div class="panel-top"><span>PAINEL DE ESTUDOS</span><span class="live-dot"></span></div>
+        <div class="panel-number">01<span>/</span>03</div>
+        <div class="panel-title">Construa sua<br>aprovação.</div>
+        <div class="panel-line"><span></span></div>
+        <div class="panel-foot"><span>PRATICAR</span><span>REVISAR</span><span>EVOLUIR</span></div>
+      </div>
+    </section>
+    <section class="features">
+      <article><span class="feature-icon">◷</span><h2>Simulados</h2><p>Treine com tempo marcado e veja seu resultado ao finalizar.</p></article>
+      <article><span class="feature-icon">✓</span><h2>Correção automática</h2><p>Confira seus acertos e leia comentários explicativos.</p></article>
+      <article><span class="feature-icon">↗</span><h2>Evolução</h2><p>Acompanhe seu desempenho nesta sessão de estudos.</p></article>
+    </section>
+    <section id="quiz" class="quiz-section hidden">
+      <div class="section-heading"><div><span class="eyebrow">TREINO DEMONSTRATIVO</span><h2>Simulado rápido</h2></div><div class="timer" id="timer">10:00</div></div>
+      <div class="quiz-meta"><span id="progress">Questão 1 de 5</span><span>5 questões · múltipla escolha</span></div>
+      <div class="progress-track"><span id="progressBar"></span></div>
+      <div id="questionArea"></div>
+      <div class="quiz-actions"><button id="prevBtn" class="secondary">Anterior</button><button id="nextBtn" class="primary">Próxima <span>→</span></button></div>
+      <div id="result" class="result hidden"></div>
+    </section>
+  </main>
+  <footer><span>IBGE Aprovação</span><span>Projeto independente de estudos. Não possui vínculo oficial com o IBGE.</span></footer>
+  <script src="assets/app.js"></script>
+</body>
+</html>
