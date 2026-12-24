@@ -35,3 +35,12 @@
 .legend{grid-template-columns:1fr 1fr;gap:7px 10px}
 .legend>span{display:flex;align-items:center;gap:6px}
 .legend-dot{display:inline-block;width:9px;height:9px;border-radius:3px;flex:0 0 9px}
+
+/* Gráfico acumulado por matéria e prova prática adaptativa */
+.subject-chart{margin-top:20px;padding:18px;background:#f7f9fd;border:1px solid var(--line);border-radius:11px}
+.subject-chart h4{font-size:14px;margin:0 0 5px}
+.chart-subject{margin:15px 0}
+.chart-subject>div:first-child{display:flex;justify-content:space-between;gap:12px;font-size:12px}
+.chart-subject small{font-size:10px;color:var(--muted)}
+.chart-track{height:10px;background:#e7ecf4;border-radius:8px;overflow:hidden;margin:7px 0 5px}
+.chart-track i{display:block;height:100%;background:var(--blue);border-radius:8px;min-width:0}
