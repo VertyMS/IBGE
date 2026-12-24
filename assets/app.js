@@ -454,7 +454,7 @@ function begin(kind,sub=null){clearInterval(timer);mode=kind;subjectFilter=sub;f
  }
  const [np,nm,nr,nt]=quotas;
  const pools=[P,M,R,T].map((subject,i)=>shuffle(bank.filter(q=>q.subject===subject)).slice(0,quotas[i]));
- test=shuffle(pools.flat());
+ test=pools.flat();
 }else test=shuffle(pool).slice(0,Math.min(count,pool.length));answers=Array(test.length).fill(null);index=0;seconds=kind==="full"?14400:kind==="practice"?18000:kind==="quick"?2400:kind==="surprise"?3600:test.length*90;$("finishQuiz").textContent="Finalizar e corrigir";$("nextQuestion").disabled=false;$("quizLabel").textContent=sub?sub.toUpperCase():kind==="practice"?"PRÁTICA · 4 ÁREAS":kind==="full"?"SIMULADO COMPLETO":kind==="quick"?"TREINO RÁPIDO":"PROVA SURPRESA";$("timer").textContent=fmt(seconds);$("finishQuiz").classList.remove("hidden");$("quiz").classList.remove("hidden");document.querySelectorAll("main>section:not(#quiz)").forEach(e=>e.classList.add("quiz-muted"));$("quiz").scrollIntoView({behavior:"smooth"});renderQuestion();timer=setInterval(()=>{seconds--; $("timer").textContent=fmt(seconds);if(seconds<=0)finish()},1000)}
 function lessonFor(q){
  const t=(q.topic||"").toLowerCase(), subject=q.subject;
