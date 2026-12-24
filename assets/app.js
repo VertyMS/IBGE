@@ -439,7 +439,7 @@ function updateCounts(){$("bankCount").textContent=bank.length;[P,M,T,R].forEach
 function begin(kind,sub=null){clearInterval(timer);mode=kind;subjectFilter=sub;finished=false;let pool=sub?bank.filter(q=>q.subject===sub):bank;let count=kind==="full"?60:kind==="practice"?175:kind==="quick"?20:kind==="surprise"?30:sub===R?25:Math.min(15,pool.length);if(kind==="full"){const p=shuffle(pool.filter(q=>q.subject===P)).slice(0,15),m=shuffle(pool.filter(q=>q.subject===M)).slice(0,15),t=shuffle(pool.filter(q=>q.subject===T)).slice(0,30);test=[...p,...m,...t];}else if(kind==="practice"){
  const all=loadHistory().flatMap(x=>x.items||[]);
  const stats=[P,M,R,T].map(subject=>{const a=all.filter(x=>x.subject===subject);return {subject,n:a.length,p:a.length?Math.round(a.filter(x=>x.correct).length/a.length*100):50}});
- const base=[40,40,25,70],minimum=[30,30,20,55],quotas=base.map((n,i)=>{const s=stats[i],performance=s.n>=5?s.p:50;return Math.max(minimum[i],Math.min(n+8,n+Math.round((50-performance)/5)))});
+ const base=[40,40,25,70],minimum=[30,30,20,55],average=stats.reduce((sum,s)=>sum+(s.n>=5?s.p:50),0)/4,quotas=base.map((n,i)=>{const s=stats[i],performance=s.n>=5?s.p:50;return Math.max(minimum[i],Math.min(n+8,n+Math.round((average-performance)/5)))});
  const bankSizes=[P,M,R,T].map(subject=>bank.filter(q=>q.subject===subject).length);
  quotas.forEach((n,i)=>quotas[i]=Math.min(n,bankSizes[i]));
  while(quotas.reduce((a,b)=>a+b,0)<175){
