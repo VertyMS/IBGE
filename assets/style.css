@@ -23,3 +23,15 @@
 .weekly-compare{font-size:12px;color:var(--muted);margin:12px 0 18px}.weekly-days{display:grid;grid-template-columns:repeat(7,1fr);gap:10px;min-height:125px;padding:12px 0;border-bottom:1px solid var(--line)}.weekly-day{display:flex;flex-direction:column;align-items:center;gap:5px;font-size:10px}.weekly-bar-wrap{height:64px;width:100%;max-width:42px;background:#edf1f8;border-radius:6px;display:flex;align-items:end;overflow:hidden}.weekly-bar-wrap i{display:block;width:100%;background:var(--blue);border-radius:6px}.weekly-day b{font-size:10px}.weekly-day span,.weekly-day small{color:var(--muted)}
 .weekly-columns{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:22px}.weekly-columns h4,.weekly-subtitle{font-size:14px;margin:0 0 5px}.weekly-hint{margin:0 0 12px;line-height:1.5}.topic-row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);font-size:11px}.topic-row small{display:block;color:var(--muted);margin-top:4px}.topic-row strong{font-size:15px;white-space:nowrap}.weekly-empty{font-size:11px;color:var(--muted);line-height:1.6;padding:10px 0}.weekly-subtitle{margin-top:24px}.weekly-subjects{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:12px}.subject-performance>div:first-child{display:flex;justify-content:space-between;font-size:11px}.subject-performance small{font-size:10px;color:var(--muted)}.subject-track{height:6px;background:#edf1f8;border-radius:8px;margin:7px 0}.subject-track i{display:block;height:100%;background:var(--blue);border-radius:8px}.weekly-footnote{line-height:1.6;margin:18px 0 0}.history-heading{font-size:16px;margin:25px 0 12px}
 @media(max-width:600px){.weekly-report{padding:15px}.weekly-kpis{grid-template-columns:repeat(2,1fr)}.weekly-columns,.weekly-subjects{grid-template-columns:1fr}.weekly-days{gap:4px}.weekly-day{font-size:9px}}
+
+/* Identificação das matérias na navegação da prova */
+.dot{font-weight:800;transition:filter .15s,transform .15s}
+.dot-math{--dot-color:#dc4545;--dot-bg:#fff0f0;color:#b72d2d;background:var(--dot-bg);border-color:#e9a0a0}
+.dot-portuguese{--dot-color:#3478d4;--dot-bg:#edf5ff;color:#205eae;background:var(--dot-bg);border-color:#9fc3f0}
+.dot-logic{--dot-color:#e98224;--dot-bg:#fff3e7;color:#b95d0b;background:var(--dot-bg);border-color:#f0bd8e}
+.dot-technical{--dot-color:#c99a00;--dot-bg:#fff9dc;color:#856500;background:var(--dot-bg);border-color:#e6d17a}
+.dot.answered{background:var(--dot-color);border-color:var(--dot-color);color:#fff}
+.dot.active{outline:2px solid var(--dot-color);outline-offset:2px;filter:saturate(1.2);transform:translateY(-1px)}
+.legend{grid-template-columns:1fr 1fr;gap:7px 10px}
+.legend>span{display:flex;align-items:center;gap:6px}
+.legend-dot{display:inline-block;width:9px;height:9px;border-radius:3px;flex:0 0 9px}
