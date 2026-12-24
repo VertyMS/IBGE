@@ -349,12 +349,33 @@ function seededShuffle(items,seed){
 }
 function localDayKey(){const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
 function dateSeed(key){return [...key].reduce((n,c)=>Math.imul(n^c.charCodeAt(0),16777619)>>>0,2166136261)}
+// Desafio Diário: amostra proporcional ao edital (15 Português, 15 Matemática, 30 Técnicos).
+// Prioriza conteúdos centrais do Anexo III e da apostila oficial, sem excluir os demais tópicos.
+const dailyPriority=q=>{
+ const t=(q.topic||"").toLowerCase();
+ if(q.subject===P)return /interpreta|compreens|pontua|concord|regên|pronome|classe|verbo|ortograf|acentua|significa|coes|sequência|reescrita/.test(t)?3:1;
+ if(q.subject===M)return /porcent|regra de três|razão|propor|medidas|tabela|gráfico|escala|mapa|área|perímetro|volume|equação|racion|operaç|divisão proporcional|múltipl|divisor/.test(t)?3:1;
+ if(q.subject===T)return /finalidade|objetivo|abrang|unidade de investigação|estabelecimento|produtor|setor censitário|recenseador|conduta|sigilo|qualidade|instrument|cartografia|escala|orientação|coordenad|imagem|entrevista|neutralidade|transmissão|não resposta|supervisão|cobertura|unidades recenseáveis|lavoura|aquicultura|pecuária|florest|agricultura familiar|período de referência|data de referência|mapa municipal|descritivo|áreas não contínuas|sede/.test(t)?4:1;
+ return 1;
+};
+const weightedDailySample=(subject,count)=>{
+ const pool=bank.filter(q=>q.subject===subject),selected=[];
+ while(pool.length&&selected.length<count){
+  const total=pool.reduce((n,q)=>n+dailyPriority(q),0);
+  let pick=Math.random()*total,index=0;
+  for(;index<pool.length-1;index++){pick-=dailyPriority(pool[index]);if(pick<0)break}
+  selected.push(pool.splice(index,1)[0]);
+ }
+ return selected;
+};
 function dailySet(){
- return [
-  ...shuffle(bank.filter(q=>q.subject===P)).slice(0,5),
-  ...shuffle(bank.filter(q=>q.subject===M)).slice(0,5),
-  ...shuffle(bank.filter(q=>q.subject===T)).slice(0,10)
+ const selected=[
+  ...weightedDailySample(P,5),
+  ...weightedDailySample(M,5),
+  ...weightedDailySample(T,10)
  ];
+ if(selected.length!==20||selected.filter(q=>q.subject===P).length!==5||selected.filter(q=>q.subject===M).length!==5||selected.filter(q=>q.subject===T).length!==10)throw new Error("O Desafio Diário deve seguir a proporção do edital: 5 Português, 5 Matemática e 10 Conhecimentos Técnicos.");
+ return selected;
 }
 function loadMistakes(){try{return JSON.parse(localStorage.getItem("ibgeAprovMistakes")||"[]")}catch{return[]}}
 function updateMistakes(){
