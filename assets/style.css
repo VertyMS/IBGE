@@ -86,3 +86,25 @@ body{background:#0b1220;color:#e5eaf3}
 .lesson-options .is-selected:not(.is-correct){border-left-color:#e07878}
 .dot-logic{--dot-color:#45c58b;--dot-bg:#153b30;color:#a4ebc8;background:var(--dot-bg);border-color:#347e61}
 .dot-logic.answered{background:#1c6548;color:#e0fff0;border-color:#45c58b}
+
+
+/* Ajustes finais de contraste do tema escuro e estados por matéria */
+.hero-card{background:#121e30!important;border:1px solid #2a3a50;color:#e5eaf3}
+.hero-card-top,.hero-card-foot{color:#9eacc2}
+.hero-card p,.hero-card .hero-big span{color:#a0acc0}
+.hero-card .hero-big{color:#f1f5fc}
+.hero-card .mini-bars i{background:#29436b}
+.subject-chart{background:#121e30;border-color:#2a3a50;color:#e5eaf3}
+.chart-track{background:#26364e}
+.chart-subject small{color:#a0acc0}
+.weekly-day{color:#cbd5e3}
+.dot{background:#142136;color:#d2dbea;border-color:#33445d}
+.dot-math{--dot-color:#ef6868;--dot-bg:#351f29;color:#ffb2b2;background:var(--dot-bg);border-color:#8c4650}
+.dot-portuguese{--dot-color:#65a5ff;--dot-bg:#1b2e4b;color:#b8d5ff;background:var(--dot-bg);border-color:#42699d}
+.dot-logic{--dot-color:#45c58b;--dot-bg:#173b30;color:#a4ebc8;background:var(--dot-bg);border-color:#347e61}
+.dot-technical{--dot-color:#e5bd4e;--dot-bg:#3b321b;color:#f5dfa0;background:var(--dot-bg);border-color:#8c7434}
+.dot-math.answered{background:#b83e4b;border-color:#ef6868;color:#fff}
+.dot-portuguese.answered{background:#2865b2;border-color:#65a5ff;color:#fff}
+.dot-logic.answered{background:#1c8059;border-color:#45c58b;color:#fff}
+.dot-technical.answered{background:#8d701e;border-color:#e5bd4e;color:#fff}
+.dot.active{outline:2px solid var(--dot-color);outline-offset:2px;filter:brightness(1.12);transform:translateY(-1px)}
