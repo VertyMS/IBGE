@@ -546,6 +546,7 @@ function tipFor(q){
  if(/sigilo/.test(t)) return "Dica: dado individual protegido não deve ser compartilhado; divulgação estatística não é exposição de respostas identificáveis.";
  return "Dica: sublinhe o comando da questão, identifique o conceito cobrado e confira se a alternativa responde exatamente ao que foi pedido.";
 }
+function subjectDotClass(subject){return subject==="Matemática"?"dot-math":subject==="Português"?"dot-portuguese":subject==="Raciocínio Lógico"?"dot-logic":"dot-technical"}
 function renderQuestion(){
  const q=test[index];
  $("qCounter").textContent=`Questão ${index+1} de ${test.length}`;
@@ -580,7 +581,7 @@ function renderQuestion(){
  }));
  $("prevQuestion").disabled=index===0;
  $("nextQuestion").textContent=index===test.length-1?"Revisar respostas":"Próxima →";
- $("questionDots").innerHTML=test.map((_,i)=>`<button class="dot ${answers[i]!==null?"answered":""} ${i===index?"active":""}" data-i="${i}">${i+1}</button>`).join("");
+ $("questionDots").innerHTML=test.map((q,i)=>`<button class="dot ${subjectDotClass(q.subject)} ${answers[i]!==null?"answered":""} ${i===index?"active":""}" data-i="${i}" title="${q.subject} · Questão ${i+1}" aria-label="${q.subject}, questão ${i+1}">${i+1}</button>`).join("");
  $("questionDots").querySelectorAll("button").forEach(b=>b.onclick=()=>{index=Number(b.dataset.i);renderQuestion()});
  $("explanation").classList.add("hidden");
  if(answers[index]!==null)showFeedback();
