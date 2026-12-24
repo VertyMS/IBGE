@@ -28,7 +28,7 @@
 .dot{font-weight:800;transition:filter .15s,transform .15s}
 .dot-math{--dot-color:#dc4545;--dot-bg:#fff0f0;color:#b72d2d;background:var(--dot-bg);border-color:#e9a0a0}
 .dot-portuguese{--dot-color:#3478d4;--dot-bg:#edf5ff;color:#205eae;background:var(--dot-bg);border-color:#9fc3f0}
-.dot-logic{--dot-color:#e98224;--dot-bg:#fff3e7;color:#b95d0b;background:var(--dot-bg);border-color:#f0bd8e}
+.dot-logic{--dot-color:#16865b;--dot-bg:#e8f6ef;color:#126b49;background:var(--dot-bg);border-color:#9bd3b7}
 .dot-technical{--dot-color:#c99a00;--dot-bg:#fff9dc;color:#856500;background:var(--dot-bg);border-color:#e6d17a}
 .dot.answered{background:var(--dot-color);border-color:var(--dot-color);color:#fff}
 .dot.active{outline:2px solid var(--dot-color);outline-offset:2px;filter:saturate(1.2);transform:translateY(-1px)}
