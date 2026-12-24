@@ -233,6 +233,7 @@ const R="Raciocínio Lógico";
 const $=id=>document.getElementById(id);
 let test=[],answers=[],index=0,seconds=0,timer=null,mode="full",subjectFilter=null,finished=false;
 const shuffle=a=>{const b=[...a];for(let i=b.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]]}return b};
+const orderBySubject=items=>{const order=new Map([[P,0],[M,1],[R,2],[T,3]]);return [...items].sort((a,b)=>(order.get(a.subject)??99)-(order.get(b.subject)??99))};
 const fmt=s=>String(Math.floor(s/3600)).padStart(2,"0")+":"+String(Math.floor(s%3600/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0");
 
 // Desafio diário — conjunto fixo por data local para permitir acompanhamento consistente.
@@ -264,8 +265,8 @@ const fmt=s=>String(Math.floor(s/3600)).padStart(2,"0")+":"+String(Math.floor(s%
 
 [
 ["Interpretação de tabela","Uma tabela registra 24 estabelecimentos visitados no setor A, 36 no setor B e 30 no setor C. Quantos estabelecimentos foram visitados ao todo?",["80","84","90","94","96"],2,"Somando os três setores: 24 + 36 + 30 = 90."],
-["Porcentagem","Considerando os dados da questão anterior, qual percentual do total corresponde ao setor B?",["30%","35%","40%","45%","50%"],2,"36 ÷ 90 = 0,4, equivalente a 40%."],
-["Razão","Com base nos mesmos dados, a razão entre o número de estabelecimentos do setor B e do setor A, na forma simplificada, é:",["2:3","3:2","4:3","5:4","3:4"],1,"36:24 pode ser simplificada dividindo ambos por 12, resultando em 3:2."],
+["Porcentagem","Em uma tabela, os setores A, B e C registram, respectivamente, 24, 36 e 30 estabelecimentos visitados. Qual percentual do total corresponde ao setor B?",["30%","35%","40%","45%","50%"],2,"O total é 24 + 36 + 30 = 90. O setor B representa 36 ÷ 90 = 0,4, equivalente a 40%."],
+["Razão","Em uma tabela, o setor A registra 24 estabelecimentos e o setor B registra 36. Qual é a razão entre o número de estabelecimentos do setor B e do setor A, na forma simplificada?",["2:3","3:2","4:3","5:4","3:4"],1,"A razão B:A é 36:24. Dividindo ambos os termos por 12, resulta em 3:2."],
 ["Escala cartográfica","Em um mapa na escala 1:25.000, uma estrada mede 4,8 cm. Qual é a distância real aproximada?",["120 m","480 m","1.000 m","1.200 m","12.000 m"],3,"1 cm representa 25.000 cm, ou 250 m. Logo, 4,8 × 250 = 1.200 m."],
 ["Regra de três","Três equipes, trabalhando 8 horas cada, visitam juntas 120 estabelecimentos. Mantida a mesma produtividade, quantos estabelecimentos quatro equipes visitarão em 6 horas?",["90","100","110","120","150"],3,"O total de equipe-horas permanece 3 × 8 = 24 e 4 × 6 = 24; portanto, a produção permanece em 120 estabelecimentos."]
 ].forEach(q=>add(M,...q));
@@ -349,11 +350,11 @@ function localDayKey(){const d=new Date();return d.getFullYear()+"-"+String(d.ge
 function dateSeed(key){return [...key].reduce((n,c)=>Math.imul(n^c.charCodeAt(0),16777619)>>>0,2166136261)}
 function dailySet(){
  const key=localDayKey(),seed=dateSeed(key);
- return seededShuffle([
+ return [
   ...seededShuffle(bank.filter(q=>q.subject===P),seed).slice(0,5),
   ...seededShuffle(bank.filter(q=>q.subject===M),seed^0x9e3779b9).slice(0,5),
   ...seededShuffle(bank.filter(q=>q.subject===T),seed^0x85ebca6b).slice(0,10)
- ],seed^0xc2b2ae35);
+ ];
 }
 function loadMistakes(){try{return JSON.parse(localStorage.getItem("ibgeAprovMistakes")||"[]")}catch{return[]}}
 function updateMistakes(){
@@ -370,7 +371,7 @@ function beginMistakes(){
  const pool=loadMistakes();
  if(!pool.length){alert("Você ainda não tem questões erradas para revisar. Faça um simulado primeiro.");return}
  clearInterval(timer);mode="mistakes";subjectFilter=null;finished=false;
- test=shuffle(pool).slice(0,Math.min(20,pool.length));answers=Array(test.length).fill(null);index=0;seconds=test.length*90;
+ test=orderBySubject(shuffle(pool).slice(0,Math.min(20,pool.length)));answers=Array(test.length).fill(null);index=0;seconds=test.length*90;
  $("quizLabel").textContent="REVISÃO DE ERROS";$("timer").textContent=fmt(seconds);
  $("finishQuiz").textContent=kind==="full"?"Entregar cartão-resposta":"Finalizar e corrigir";$("finishQuiz").classList.remove("hidden");$("nextQuestion").disabled=false;$("quiz").classList.remove("hidden");
  document.querySelectorAll("main>section:not(#quiz)").forEach(e=>e.classList.add("quiz-muted"));
@@ -455,7 +456,7 @@ function begin(kind,sub=null){clearInterval(timer);mode=kind;subjectFilter=sub;f
  const [np,nm,nr,nt]=quotas;
  const pools=[P,M,R,T].map((subject,i)=>shuffle(bank.filter(q=>q.subject===subject)).slice(0,quotas[i]));
  test=[...pools[0],...pools[1],...pools[2],...pools[3]];
-}else test=shuffle(pool).slice(0,Math.min(count,pool.length));if(kind==="practice"){const order=new Map([[P,0],[M,1],[R,2],[T,3]]);test.sort((a,b)=>(order.get(a.subject)??99)-(order.get(b.subject)??99));if(test.length!==175)throw new Error("A Prática deve conter exatamente 175 questões.");if(test.some((q,i)=>!order.has(q.subject)||(i>0&&order.get(test[i-1].subject)>order.get(q.subject))))throw new Error("A ordem das matérias na Prática está incorreta.");}answers=Array(test.length).fill(null);index=0;seconds=kind==="full"?14400:kind==="practice"?21600:kind==="quick"?2400:kind==="surprise"?3600:test.length*90;$("finishQuiz").textContent="Finalizar e corrigir";$("nextQuestion").disabled=false;$("quizLabel").textContent=sub?sub.toUpperCase():kind==="practice"?"PRÁTICA · 4 ÁREAS":kind==="full"?"SIMULADO":kind==="quick"?"TREINO RÁPIDO":"PROVA SURPRESA";$("timer").textContent=fmt(seconds);$("finishQuiz").classList.remove("hidden");$("quiz").classList.remove("hidden");document.querySelectorAll("main>section:not(#quiz)").forEach(e=>e.classList.add("quiz-muted"));$("quiz").scrollIntoView({behavior:"smooth"});renderQuestion();timer=setInterval(()=>{seconds--; $("timer").textContent=fmt(seconds);if(seconds<=0)finish()},1000)}
+}else test=orderBySubject(shuffle(pool).slice(0,Math.min(count,pool.length)));if(kind==="practice"){const order=new Map([[P,0],[M,1],[R,2],[T,3]]);test.sort((a,b)=>(order.get(a.subject)??99)-(order.get(b.subject)??99));if(test.length!==175)throw new Error("A Prática deve conter exatamente 175 questões.");if(test.some((q,i)=>!order.has(q.subject)||(i>0&&order.get(test[i-1].subject)>order.get(q.subject))))throw new Error("A ordem das matérias na Prática está incorreta.");}answers=Array(test.length).fill(null);index=0;seconds=kind==="full"?14400:kind==="practice"?21600:kind==="quick"?2400:kind==="surprise"?3600:test.length*90;$("finishQuiz").textContent="Finalizar e corrigir";$("nextQuestion").disabled=false;$("quizLabel").textContent=sub?sub.toUpperCase():kind==="practice"?"PRÁTICA · 4 ÁREAS":kind==="full"?"SIMULADO":kind==="quick"?"TREINO RÁPIDO":"PROVA SURPRESA";$("timer").textContent=fmt(seconds);$("finishQuiz").classList.remove("hidden");$("quiz").classList.remove("hidden");document.querySelectorAll("main>section:not(#quiz)").forEach(e=>e.classList.add("quiz-muted"));$("quiz").scrollIntoView({behavior:"smooth"});renderQuestion();timer=setInterval(()=>{seconds--; $("timer").textContent=fmt(seconds);if(seconds<=0)finish()},1000)}
 function lessonFor(q){
  const t=(q.topic||"").toLowerCase(), subject=q.subject;
  if(subject===M){
