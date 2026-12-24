@@ -617,7 +617,8 @@ $("nextQuestion").onclick=()=>{if(index<test.length-1){index++;renderQuestion()}
 $("finishQuiz").onclick=()=>{if(confirm("Deseja finalizar e corrigir sua prova?"))finish()};
 $("exitQuiz").onclick=()=>{if(confirm("Sair agora? O progresso desta tentativa será perdido.")){clearInterval(timer);$("quiz").classList.add("hidden");window.scrollTo({top:0,behavior:"smooth"})}};
 document.querySelectorAll(".subject-card").forEach(b=>b.onclick=()=>begin("subject",b.dataset.subject));
-document.querySelector(".start-full").onclick=()=>begin("full");\ndocument.querySelector(".start-practice").onclick=()=>begin("practice");
+document.querySelector(".start-full").onclick=()=>begin("full");
+document.querySelector(".start-practice").onclick=()=>begin("practice");
 document.querySelector(".start-quick").onclick=()=>begin("quick");
 document.querySelector(".start-surprise").onclick=()=>begin("surprise");
 $("clearHistory").onclick=()=>{if(confirm("Apagar todo o histórico salvo neste dispositivo?")){localStorage.removeItem("ibgeAprovHistory");renderHistory();dailyStats()}};
