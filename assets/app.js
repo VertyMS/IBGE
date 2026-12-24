@@ -5,8 +5,8 @@
 ["Proposições","A negação de “Algum questionário está incompleto” é:",["Todos estão incompletos.","Nenhum questionário está incompleto.","Alguns estão completos.","Pelo menos um está completo.","A maioria está incompleta."],1,"A negação de “algum” (existe pelo menos um) é “nenhum”."],
 ["Contagem","Uma equipe deve escolher um líder e um substituto entre 6 pessoas distintas. Quantas escolhas ordenadas são possíveis?",["12","15","20","30","36"],3,"Há 6 opções para líder e 5 para substituto: 6 × 5 = 30."],
 ["Ordem e posição","Marta está antes de Nilo, e Otávio está depois de Nilo. Qual ordem é compatível com as informações?",["Otávio, Marta, Nilo","Nilo, Marta, Otávio","Marta, Nilo, Otávio","Marta, Otávio, Nilo","Nilo, Otávio, Marta"],2,"As condições exigem Marta antes de Nilo e Nilo antes de Otávio: Marta, Nilo, Otávio."],
-["Problemas de idade","Daqui a 4 anos, Lucas terá 20 anos. Quantos anos ele tem hoje?",["14","15","16","17","18"],3,"Se daqui a 4 anos terá 20, hoje tem 20 − 4 = 16. Resposta correta: alternativa C."],
-["Calendário","Se 1º de um mês cai numa quinta-feira, em que dia da semana cairá o dia 22?",["quinta-feira","sexta-feira","sábado","domingo","segunda-feira"],1,"Do dia 1 ao dia 22 decorrem 21 dias, exatamente três semanas; portanto também será quinta-feira."],
+["Problemas de idade","Daqui a 4 anos, Lucas terá 20 anos. Quantos anos ele tem hoje?",["14","15","16","17","18"],2,"Se daqui a 4 anos terá 20, hoje tem 20 − 4 = 16. Resposta correta: alternativa C."],
+["Calendário","Se 1º de um mês cai numa quinta-feira, em que dia da semana cairá o dia 22?",["quinta-feira","sexta-feira","sábado","domingo","segunda-feira"],0,"Do dia 1 ao dia 22 decorrem 21 dias, exatamente três semanas; portanto também será quinta-feira."],
 ["Raciocínio quantitativo","Uma sequência de relatórios é numerada 2, 6, 12, 20, 30. Qual é o próximo número?",["36","40","42","44","48"],2,"Os incrementos são +4, +6, +8 e +10; o próximo é +12. 30 + 12 = 42."]
 ].forEach(q=>add(R,...q));
 // Raciocínio Lógico — bloco complementar, fora da composição oficial do simulado.
@@ -326,7 +326,7 @@ function updateCounts(){$("bankCount").textContent=bank.length;[P,M,T,R].forEach
 function begin(kind,sub=null){clearInterval(timer);mode=kind;subjectFilter=sub;finished=false;let pool=sub?bank.filter(q=>q.subject===sub):bank;let count=kind==="full"?60:kind==="practice"?175:kind==="quick"?20:kind==="surprise"?30:sub===R?25:Math.min(15,pool.length);if(kind==="full"){const p=shuffle(pool.filter(q=>q.subject===P)).slice(0,15),m=shuffle(pool.filter(q=>q.subject===M)).slice(0,15),t=shuffle(pool.filter(q=>q.subject===T)).slice(0,30);test=[...p,...m,...t];}else if(kind==="practice"){
  const all=loadHistory().flatMap(x=>x.items||[]);
  const stats=[P,M,R,T].map(subject=>{const a=all.filter(x=>x.subject===subject);return {subject,n:a.length,p:a.length?Math.round(a.filter(x=>x.correct).length/a.length*100):50}});
- const base=[40,40,25,70],minimum=[30,30,20,55],quotas=base.map((n,i)=>{const s=stats[i],performance=s.n>=5?s.p:50;return Math.max(minimum[i],Math.min(n+8,n+Math.round((50-performance)/5)))});
+ const base=[40,40,25,70],minimum=[30,30,20,55],average=stats.reduce((sum,s)=>sum+(s.n>=5?s.p:50),0)/4,quotas=base.map((n,i)=>{const s=stats[i],performance=s.n>=5?s.p:50;return Math.max(minimum[i],Math.min(n+8,n+Math.round((average-performance)/5)))});
  const bankSizes=[P,M,R,T].map(subject=>bank.filter(q=>q.subject===subject).length);
  quotas.forEach((n,i)=>quotas[i]=Math.min(n,bankSizes[i]));
  while(quotas.reduce((a,b)=>a+b,0)<175){
