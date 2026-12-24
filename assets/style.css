@@ -108,3 +108,5 @@ body{background:#0b1220;color:#e5eaf3}
 .dot-logic.answered{background:#1c8059;border-color:#45c58b;color:#fff}
 .dot-technical.answered{background:#8d701e;border-color:#e5bd4e;color:#fff}
 .dot.active{outline:2px solid var(--dot-color);outline-offset:2px;filter:brightness(1.12);transform:translateY(-1px)}
+
+.quiz-clock{display:flex;align-items:center;gap:14px}.pause-practice{border:1px solid var(--line);background:var(--surface-2,#1b2a40);color:var(--text);border-radius:8px;padding:8px 12px;font:inherit;font-size:12px;font-weight:750;cursor:pointer}.pause-practice:hover{border-color:var(--blue);filter:brightness(1.12)}.pause-practice.hidden{display:none}@media(max-width:600px){.quiz-clock{gap:7px}.pause-practice{padding:7px 9px;font-size:11px}}
