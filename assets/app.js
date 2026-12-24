@@ -234,6 +234,7 @@ const $=id=>document.getElementById(id);
 let test=[],answers=[],index=0,seconds=0,timer=null,mode="full",subjectFilter=null,finished=false;
 const shuffle=a=>{const b=[...a];for(let i=b.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]]}return b};
 const orderBySubject=items=>{const order=new Map([[P,0],[M,1],[R,2],[T,3]]);return [...items].sort((a,b)=>(order.get(a.subject)??99)-(order.get(b.subject)??99))};
+const randomizeQuestionOptions=items=>items.map(q=>{if(!Array.isArray(q.opts)||q.opts.length<2||!Number.isInteger(q.answer)||q.answer<0||q.answer>=q.opts.length)return {...q};const options=shuffle(q.opts.map((text,originalIndex)=>({text,originalIndex})));return {...q,opts:options.map(x=>x.text),answer:options.findIndex(x=>x.originalIndex===q.answer)}});
 const fmt=s=>String(Math.floor(s/3600)).padStart(2,"0")+":"+String(Math.floor(s%3600/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0");
 
 // Desafio diário — conjunto fixo por data local para permitir acompanhamento consistente.
@@ -349,11 +350,10 @@ function seededShuffle(items,seed){
 function localDayKey(){const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
 function dateSeed(key){return [...key].reduce((n,c)=>Math.imul(n^c.charCodeAt(0),16777619)>>>0,2166136261)}
 function dailySet(){
- const key=localDayKey(),seed=dateSeed(key);
  return [
-  ...seededShuffle(bank.filter(q=>q.subject===P),seed).slice(0,5),
-  ...seededShuffle(bank.filter(q=>q.subject===M),seed^0x9e3779b9).slice(0,5),
-  ...seededShuffle(bank.filter(q=>q.subject===T),seed^0x85ebca6b).slice(0,10)
+  ...shuffle(bank.filter(q=>q.subject===P)).slice(0,5),
+  ...shuffle(bank.filter(q=>q.subject===M)).slice(0,5),
+  ...shuffle(bank.filter(q=>q.subject===T)).slice(0,10)
  ];
 }
 function loadMistakes(){try{return JSON.parse(localStorage.getItem("ibgeAprovMistakes")||"[]")}catch{return[]}}
@@ -371,9 +371,9 @@ function beginMistakes(){
  const pool=loadMistakes();
  if(!pool.length){alert("Você ainda não tem questões erradas para revisar. Faça um simulado primeiro.");return}
  clearInterval(timer);mode="mistakes";subjectFilter=null;finished=false;
- test=orderBySubject(shuffle(pool).slice(0,Math.min(20,pool.length)));answers=Array(test.length).fill(null);index=0;seconds=test.length*90;
+ test=randomizeQuestionOptions(orderBySubject(shuffle(pool).slice(0,Math.min(20,pool.length))));answers=Array(test.length).fill(null);index=0;seconds=test.length*90;
  $("quizLabel").textContent="REVISÃO DE ERROS";$("timer").textContent=fmt(seconds);
- $("finishQuiz").textContent=kind==="full"?"Entregar cartão-resposta":"Finalizar e corrigir";$("finishQuiz").classList.remove("hidden");$("nextQuestion").disabled=false;$("quiz").classList.remove("hidden");
+ $("finishQuiz").textContent="Finalizar e corrigir";$("finishQuiz").classList.remove("hidden");$("nextQuestion").disabled=false;$("quiz").classList.remove("hidden");
  document.querySelectorAll("main>section:not(#quiz)").forEach(e=>e.classList.add("quiz-muted"));
  $("quiz").scrollIntoView({behavior:"smooth"});renderQuestion();
  timer=setInterval(()=>{seconds--;$("timer").textContent=fmt(seconds);if(seconds<=0)finish()},1000);
@@ -391,7 +391,7 @@ function dailyStats(){
 }
 function beginDaily(){
  clearInterval(timer);mode="daily";subjectFilter=null;finished=false;
- test=dailySet();answers=Array(test.length).fill(null);index=0;seconds=25*60;
+ test=randomizeQuestionOptions(dailySet());answers=Array(test.length).fill(null);index=0;seconds=25*60;
  $("quizLabel").textContent="DESAFIO DIÁRIO · "+localDayKey();
  $("timer").textContent=fmt(seconds);$("finishQuiz").textContent="Finalizar e corrigir";$("finishQuiz").classList.remove("hidden");$("nextQuestion").disabled=false;$("quiz").classList.remove("hidden");
  document.querySelectorAll("main>section:not(#quiz)").forEach(e=>e.classList.add("quiz-muted"));
@@ -456,7 +456,7 @@ function begin(kind,sub=null){clearInterval(timer);mode=kind;subjectFilter=sub;f
  const [np,nm,nr,nt]=quotas;
  const pools=[P,M,R,T].map((subject,i)=>shuffle(bank.filter(q=>q.subject===subject)).slice(0,quotas[i]));
  test=[...pools[0],...pools[1],...pools[2],...pools[3]];
-}else test=orderBySubject(shuffle(pool).slice(0,Math.min(count,pool.length)));if(kind==="practice"){const order=new Map([[P,0],[M,1],[R,2],[T,3]]);test.sort((a,b)=>(order.get(a.subject)??99)-(order.get(b.subject)??99));if(test.length!==175)throw new Error("A Prática deve conter exatamente 175 questões.");if(test.some((q,i)=>!order.has(q.subject)||(i>0&&order.get(test[i-1].subject)>order.get(q.subject))))throw new Error("A ordem das matérias na Prática está incorreta.");}answers=Array(test.length).fill(null);index=0;seconds=kind==="full"?14400:kind==="practice"?21600:kind==="quick"?2400:kind==="surprise"?3600:test.length*90;$("finishQuiz").textContent="Finalizar e corrigir";$("nextQuestion").disabled=false;$("quizLabel").textContent=sub?sub.toUpperCase():kind==="practice"?"PRÁTICA · 4 ÁREAS":kind==="full"?"SIMULADO":kind==="quick"?"TREINO RÁPIDO":"PROVA SURPRESA";$("timer").textContent=fmt(seconds);$("finishQuiz").classList.remove("hidden");$("quiz").classList.remove("hidden");document.querySelectorAll("main>section:not(#quiz)").forEach(e=>e.classList.add("quiz-muted"));$("quiz").scrollIntoView({behavior:"smooth"});renderQuestion();timer=setInterval(()=>{seconds--; $("timer").textContent=fmt(seconds);if(seconds<=0)finish()},1000)}
+}else test=orderBySubject(shuffle(pool).slice(0,Math.min(count,pool.length)));if(kind==="practice"){const order=new Map([[P,0],[M,1],[R,2],[T,3]]);test.sort((a,b)=>(order.get(a.subject)??99)-(order.get(b.subject)??99));if(test.length!==175)throw new Error("A Prática deve conter exatamente 175 questões.");if(test.some((q,i)=>!order.has(q.subject)||(i>0&&order.get(test[i-1].subject)>order.get(q.subject))))throw new Error("A ordem das matérias na Prática está incorreta.");}test=randomizeQuestionOptions(test);answers=Array(test.length).fill(null);index=0;seconds=kind==="full"?14400:kind==="practice"?21600:kind==="quick"?2400:kind==="surprise"?3600:test.length*90;$("finishQuiz").textContent="Finalizar e corrigir";$("nextQuestion").disabled=false;$("quizLabel").textContent=sub?sub.toUpperCase():kind==="practice"?"PRÁTICA · 4 ÁREAS":kind==="full"?"SIMULADO":kind==="quick"?"TREINO RÁPIDO":"PROVA SURPRESA";$("timer").textContent=fmt(seconds);$("finishQuiz").classList.remove("hidden");$("quiz").classList.remove("hidden");document.querySelectorAll("main>section:not(#quiz)").forEach(e=>e.classList.add("quiz-muted"));$("quiz").scrollIntoView({behavior:"smooth"});renderQuestion();timer=setInterval(()=>{seconds--; $("timer").textContent=fmt(seconds);if(seconds<=0)finish()},1000)}
 function lessonFor(q){
  const t=(q.topic||"").toLowerCase(), subject=q.subject;
  if(subject===M){
