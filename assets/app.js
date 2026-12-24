@@ -358,21 +358,42 @@ const dailyPriority=q=>{
  if(q.subject===T)return /finalidade|objetivo|abrang|unidade de investigação|estabelecimento|produtor|setor censitário|recenseador|conduta|sigilo|qualidade|instrument|cartografia|escala|orientação|coordenad|imagem|entrevista|neutralidade|transmissão|não resposta|supervisão|cobertura|unidades recenseáveis|lavoura|aquicultura|pecuária|florest|agricultura familiar|período de referência|data de referência|mapa municipal|descritivo|áreas não contínuas|sede/.test(t)?4:1;
  return 1;
 };
-const weightedDailySample=(subject,count)=>{
+// Usa o histórico que alimenta o gráfico de desempenho. Questões erradas e em branco
+// aumentam a prioridade do respectivo assunto; acertos consistentes reduzem a prioridade.
+const dailyTopicPerformance=()=>{
+ const stats=new Map();
+ loadHistory().flatMap(x=>x.items||[]).forEach(item=>{
+  if(!item.subject||!item.topic)return;
+  const key=item.subject+"|||"+item.topic;
+  const v=stats.get(key)||{attempts:0,errors:0};
+  v.attempts++;if(!item.correct)v.errors++;
+  stats.set(key,v);
+ });
+ return stats;
+};
+const weightedDailySample=(subject,count,performance)=>{
  const pool=bank.filter(q=>q.subject===subject),selected=[];
+ const weight=q=>{
+  const base=dailyPriority(q),v=performance.get(q.subject+"|||"+q.topic);
+  if(!v||v.attempts<2)return base;
+  const errorRate=v.errors/v.attempts;
+  // Faixa moderada: preserva variedade e edital, mas direciona o treino às lacunas.
+  return base*(0.65+errorRate*2.7);
+ };
  while(pool.length&&selected.length<count){
-  const total=pool.reduce((n,q)=>n+dailyPriority(q),0);
+  const weights=pool.map(weight),total=weights.reduce((a,b)=>a+b,0);
   let pick=Math.random()*total,index=0;
-  for(;index<pool.length-1;index++){pick-=dailyPriority(pool[index]);if(pick<0)break}
+  for(;index<pool.length-1;index++){pick-=weights[index];if(pick<0)break}
   selected.push(pool.splice(index,1)[0]);
  }
  return selected;
 };
 function dailySet(){
+ const performance=dailyTopicPerformance();
  const selected=[
-  ...weightedDailySample(P,5),
-  ...weightedDailySample(M,5),
-  ...weightedDailySample(T,10)
+  ...weightedDailySample(P,5,performance),
+  ...weightedDailySample(M,5,performance),
+  ...weightedDailySample(T,10,performance)
  ];
  if(selected.length!==20||selected.filter(q=>q.subject===P).length!==5||selected.filter(q=>q.subject===M).length!==5||selected.filter(q=>q.subject===T).length!==10)throw new Error("O Desafio Diário deve seguir a proporção do edital: 5 Português, 5 Matemática e 10 Conhecimentos Técnicos.");
  return selected;
