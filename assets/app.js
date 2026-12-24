@@ -638,7 +638,7 @@ function renderQuestion(){
  $("questionNumber").textContent="QUESTÃO "+String(index+1).padStart(2,"0")+" · "+q.topic.toUpperCase();
  $("questionText").textContent=q.text;
  $("progressBar").style.width=((index+1)/test.length*100)+"%";
- $("options").innerHTML=q.opts.map((o,i)=>`<label class="option ${answers[index]===i?"selected":""}"><input type="radio" name="answer" value="${i}" ${answers[index]===i?"checked":""} ${mode==="full"&&answers[index]!==null?"disabled":""}><span><b>${"ABCDE"[i]}.</b> ${o}</span></label>`).join("");
+ $("options").innerHTML=q.opts.map((o,i)=>`<label class="option ${answers[index]===i?"selected":""}"><input type="radio" name="answer" value="${i}" ${answers[index]===i?"checked":""} ${answers[index]!==null?"disabled":""}><span><b>${"ABCDE"[i]}.</b> ${o}</span></label>`).join("");
  const showFeedback=()=>{
   const selected=answers[index];
   if(selected===null){$("explanation").classList.add("hidden");return}
@@ -658,9 +658,9 @@ function renderQuestion(){
    <div class="lesson-part lesson-options"><b>Análise das cinco alternativas</b><p>${q.opts.map((o,i)=>`<span class="${i===q.answer?"is-correct":i===selected?"is-selected":""}"><b>${"ABCDE"[i]}.</b> ${o} ${i===q.answer?"✓ Gabarito":i===selected?"← sua escolha":""}<small>${alternativeReason(q,i)}</small></span>`).join("")}</p></div>`;
  };
  $("options").querySelectorAll("input").forEach(el=>el.addEventListener("change",e=>{
-  if(mode==="full"&&answers[index]!==null)return;
+  if(answers[index]!==null)return;
   answers[index]=Number(e.target.value);
-  if(mode==="full")$("options").querySelectorAll("input").forEach(input=>input.disabled=true);
+  $("options").querySelectorAll("input").forEach(input=>input.disabled=true);
   $("options").querySelectorAll(".option").forEach((node,i)=>node.classList.toggle("selected",i===answers[index]));
   $("questionDots").querySelectorAll(".dot")[index]?.classList.add("answered");
   if(mode!=="full")showFeedback();
