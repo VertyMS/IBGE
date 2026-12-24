@@ -44,3 +44,45 @@
 .chart-subject small{font-size:10px;color:var(--muted)}
 .chart-track{height:10px;background:#e7ecf4;border-radius:8px;overflow:hidden;margin:7px 0 5px}
 .chart-track i{display:block;height:100%;background:var(--blue);border-radius:8px;min-width:0}
+
+
+/* Tema escuro padrão */
+:root{color-scheme:dark;--navy:#e7edf8;--blue:#82a7ff;--blue2:#1d2b49;--ink:#e5eaf3;--muted:#a0acc0;--paper:#0b1220;--line:#263449;--green:#45c58b}
+body{background:#0b1220;color:#e5eaf3}
+.topbar,footer{background:#101a2b;border-color:#263449}
+.brand,footer span:first-child{color:#e7edf8}
+.topbar nav a,.text-link{color:#b5c1d4}
+.menu-btn{color:#e5eaf3}
+.topbar nav.open{background:#101a2b;border-color:#263449}
+.hero-copy>p,.subject-card p,.exam-card p,.infinite-note p,.history-row small,.result-review p,.source-links span{color:#a0acc0}
+.secondary{background:#202d42;color:#e5eaf3}
+.secondary:hover{background:#2a3a54}
+.stats,.subject-card,.exam-card,.infinite-note,.history-row,.empty-state,.quiz-section,.weekly-report,.source-links a{background:#121e30;border-color:#2a3a50;color:#e5eaf3}
+.stats div{border-color:#2a3a50}
+.exam-section{background:#101b2d}
+.pill.soft{background:#263449;color:#c0ccdc}
+.disclaimer{background:#17243a;color:#aab7ca}
+.disclaimer b{color:#e0e8f5}
+.option{background:#111d2e;border-color:#2b3a50;color:#e5eaf3}
+.option.selected{background:#1a2b4b;border-color:#6f96f5}
+.option.correct{background:#123326;border-color:#32865f}
+.option.wrong{background:#381f28;border-color:#a9505c}
+.explanation{background:#182944;color:#e5eaf3}
+.lesson-heading,.lesson-part>b{color:#e7edf8}
+.lesson-part{border-color:#30415a}
+.lesson-options span{background:#101b2c}
+.question-nav{border-color:#2a3a50}
+.dot{background:#142136;color:#d2dbea}
+.dot.answered{background:#20385f;color:#bcd0ff}
+.finish-btn{background:#29436b}
+.exam-date{background:#192943;color:#d1dced}
+.exam-date b{color:#edf3ff}
+.daily-card{background:linear-gradient(145deg,#14243a,#101b2d);border-color:#2a4567}
+.daily-card .daily-status{color:#72d6a5}
+.weekly-kpis div{background:#1a2940}
+.weekly-bar-wrap,.subject-track{background:#26364e}
+.source-links b{color:#e5eaf3}
+.lesson-options .is-correct{border-left-color:#45c58b}
+.lesson-options .is-selected:not(.is-correct){border-left-color:#e07878}
+.dot-logic{--dot-color:#45c58b;--dot-bg:#153b30;color:#a4ebc8;background:var(--dot-bg);border-color:#347e61}
+.dot-logic.answered{background:#1c6548;color:#e0fff0;border-color:#45c58b}
