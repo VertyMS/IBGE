@@ -355,6 +355,9 @@ function renderWeekly(){
  const dayNames=["Seg","Ter","Qua","Qui","Sex","Sáb","Dom"];
  const days=dayNames.map((name,i)=>{const d=new Date(start);d.setDate(d.getDate()+i);const next=new Date(d);next.setDate(next.getDate()+1);const items=detail.filter(x=>{const t=new Date(x.timestamp);return t>=d&&t<next});return {name,n:items.length,p:items.length?Math.round(items.filter(x=>x.correct).length/items.length*100):0}});
  const subjects=[P,M,R,T].map(subject=>{const a=detail.filter(x=>x.subject===subject),c=a.filter(x=>x.correct).length;return {subject,n:a.length,p:a.length?Math.round(c/a.length*100):0}});
+ const allDetail=h.flatMap(x=>x.items||[]);
+ const allSubjects=[P,M,R,T].map(subject=>{const a=allDetail.filter(x=>x.subject===subject),c=a.filter(x=>x.correct).length;return {subject,n:a.length,c,p:a.length?Math.round(c/a.length*100):null}});
+
  const topics={};detail.forEach(x=>{const k=x.subject+"|||"+x.topic;(topics[k]??={subject:x.subject,topic:x.topic,n:0,c:0});topics[k].n++;if(x.correct)topics[k].c++});
  const ranked=Object.values(topics).filter(x=>x.n>=2).map(x=>({...x,p:Math.round(x.c/x.n*100)}));
  const strengths=ranked.filter(x=>x.p>=75).sort((a,b)=>b.p-a.p||b.n-a.n).slice(0,4);
@@ -367,11 +370,33 @@ function renderWeekly(){
  <div class="weekly-columns"><div><h4>Proficiências</h4><p class="weekly-hint">Assuntos com pelo menos 2 tentativas e 75% de acerto.</p>${strengths.length?strengths.map(x=>`<div class="topic-row"><span><b>${x.topic}</b><small>${x.subject} · ${x.c}/${x.n} acertos</small></span><strong>${x.p}%</strong></div>`).join(""):'<p class="weekly-empty">Ainda não há evidências suficientes de domínio. Continue praticando.</p>'}</div>
  <div><h4>Pontos de atenção</h4><p class="weekly-hint">Assuntos com pelo menos 2 tentativas e menos de 70% de acerto.</p>${weaknesses.length?weaknesses.map(x=>`<div class="topic-row"><span><b>${x.topic}</b><small>${x.subject} · ${x.c}/${x.n} acertos</small></span><strong>${x.p}%</strong></div>`).join(""):'<p class="weekly-empty">Nenhuma deficiência recorrente identificada nesta semana.</p>'}</div></div>
  <h4 class="weekly-subtitle">Desempenho por matéria</h4><div class="weekly-subjects">${subjects.map(x=>`<div class="subject-performance"><div><b>${x.subject}</b><strong>${x.n?x.p+"%":"—"}</strong></div><div class="subject-track"><i style="width:${x.p}%"></i></div><small>${x.n} questões · ${x.n?Math.round(x.n*x.p/100):0} acertos</small></div>`).join("")}</div>
- <p class="weekly-footnote">A análise considera as questões respondidas em provas concluídas nesta semana. Um assunto só é classificado após pelo menos 2 tentativas; isso evita conclusões precipitadas com poucas questões.</p>`;
+ <p class="weekly-footnote">A análise semanal considera as questões de provas concluídas nesta semana. O gráfico geral e a distribuição adaptativa da Prática usam todo o histórico salvo neste dispositivo.</p>
+ <div id="subjectChart" class="subject-chart hidden"><h4>Desempenho acumulado por matéria</h4><p class="weekly-hint">Aproveitamento em todas as provas concluídas, não apenas na semana atual.</p>
+ ${allSubjects.map(x=>`<div class="chart-subject"><div><b>${x.subject}</b><strong>${x.n?x.p+"%":"Sem dados"}</strong></div><div class="chart-track"><i style="width:${x.n?x.p:0}%"></i></div><small>${x.c}/${x.n} acertos · ${x.n} questões</small></div>`).join("")}
+ </div>`;
 }
 function renderHistory(){const h=loadHistory();$("doneCount").textContent=h.length;$("bestScore").textContent=h.length?Math.max(...h.map(x=>x.percent))+"%":"—";$("history").innerHTML=h.length?h.map(x=>`<div class="history-row"><div><b>${x.name}</b><small>${x.date} · ${x.correct}/${x.total} acertos</small></div><strong>${x.percent}%</strong></div>`).join(""):'<div class="empty-state">Você ainda não concluiu nenhum simulado. Seu histórico aparecerá aqui.</div>';renderWeekly()}
 function updateCounts(){$("bankCount").textContent=bank.length;[P,M,T,R].forEach(s=>{$("count"+s).textContent=bank.filter(q=>q.subject===s).length})}
-function begin(kind,sub=null){clearInterval(timer);mode=kind;subjectFilter=sub;finished=false;let pool=sub?bank.filter(q=>q.subject===sub):bank;let count=kind==="full"?60:kind==="practice"?175:kind==="quick"?20:kind==="surprise"?30:sub===R?25:Math.min(15,pool.length);if(kind==="full"){const p=shuffle(pool.filter(q=>q.subject===P)).slice(0,15),m=shuffle(pool.filter(q=>q.subject===M)).slice(0,15),t=shuffle(pool.filter(q=>q.subject===T)).slice(0,30);test=[...p,...m,...t];}else if(kind==="practice"){const p=shuffle(bank.filter(q=>q.subject===P)).slice(0,40),m=shuffle(bank.filter(q=>q.subject===M)).slice(0,40),r=shuffle(bank.filter(q=>q.subject===R)).slice(0,25),t=shuffle(bank.filter(q=>q.subject===T)).slice(0,70);test=shuffle([...p,...m,...r,...t]);}else test=shuffle(pool).slice(0,Math.min(count,pool.length));answers=Array(test.length).fill(null);index=0;seconds=kind==="full"?14400:kind==="practice"?18000:kind==="quick"?2400:kind==="surprise"?3600:test.length*90;$("finishQuiz").textContent="Finalizar e corrigir";$("nextQuestion").disabled=false;$("quizLabel").textContent=sub?sub.toUpperCase():kind==="practice"?"PRÁTICA · 4 ÁREAS":kind==="full"?"SIMULADO COMPLETO":kind==="quick"?"TREINO RÁPIDO":"PROVA SURPRESA";$("timer").textContent=fmt(seconds);$("finishQuiz").classList.remove("hidden");$("quiz").classList.remove("hidden");document.querySelectorAll("main>section:not(#quiz)").forEach(e=>e.classList.add("quiz-muted"));$("quiz").scrollIntoView({behavior:"smooth"});renderQuestion();timer=setInterval(()=>{seconds--; $("timer").textContent=fmt(seconds);if(seconds<=0)finish()},1000)}
+function begin(kind,sub=null){clearInterval(timer);mode=kind;subjectFilter=sub;finished=false;let pool=sub?bank.filter(q=>q.subject===sub):bank;let count=kind==="full"?60:kind==="practice"?175:kind==="quick"?20:kind==="surprise"?30:sub===R?25:Math.min(15,pool.length);if(kind==="full"){const p=shuffle(pool.filter(q=>q.subject===P)).slice(0,15),m=shuffle(pool.filter(q=>q.subject===M)).slice(0,15),t=shuffle(pool.filter(q=>q.subject===T)).slice(0,30);test=[...p,...m,...t];}else if(kind==="practice"){
+ const all=loadHistory().flatMap(x=>x.items||[]);
+ const stats=[P,M,R,T].map(subject=>{const a=all.filter(x=>x.subject===subject);return {subject,n:a.length,p:a.length?Math.round(a.filter(x=>x.correct).length/a.length*100):50}});
+ const base=[40,40,25,70],minimum=[30,30,20,55],quotas=base.map((n,i)=>{const s=stats[i];return Math.max(minimum[i],Math.min(n+8,n+Math.round((50-s.p)/5)))});
+ const bankSizes=[P,M,R,T].map(subject=>bank.filter(q=>q.subject===subject).length);
+ quotas.forEach((n,i)=>quotas[i]=Math.min(n,bankSizes[i]));
+ while(quotas.reduce((a,b)=>a+b,0)<175){
+  const candidates=stats.map((s,i)=>({i,p:s.n>=5?s.p:50,room:bankSizes[i]-quotas[i]})).filter(x=>x.room>0);
+  if(!candidates.length)break;
+  candidates.sort((a,b)=>a.p-b.p||a.i-b.i);quotas[candidates[0].i]++;
+ }
+ while(quotas.reduce((a,b)=>a+b,0)>175){
+  const candidates=stats.map((s,i)=>({i,p:s.n>=5?s.p:50,room:quotas[i]-minimum[i]})).filter(x=>x.room>0);
+  if(!candidates.length)break;
+  candidates.sort((a,b)=>b.p-a.p||b.i-a.i);quotas[candidates[0].i]--;
+ }
+ const [np,nm,nr,nt]=quotas;
+ const pools=[P,M,R,T].map((subject,i)=>shuffle(bank.filter(q=>q.subject===subject)).slice(0,quotas[i]));
+ test=shuffle(pools.flat());
+}else test=shuffle(pool).slice(0,Math.min(count,pool.length));answers=Array(test.length).fill(null);index=0;seconds=kind==="full"?14400:kind==="practice"?18000:kind==="quick"?2400:kind==="surprise"?3600:test.length*90;$("finishQuiz").textContent="Finalizar e corrigir";$("nextQuestion").disabled=false;$("quizLabel").textContent=sub?sub.toUpperCase():kind==="practice"?"PRÁTICA · 4 ÁREAS":kind==="full"?"SIMULADO COMPLETO":kind==="quick"?"TREINO RÁPIDO":"PROVA SURPRESA";$("timer").textContent=fmt(seconds);$("finishQuiz").classList.remove("hidden");$("quiz").classList.remove("hidden");document.querySelectorAll("main>section:not(#quiz)").forEach(e=>e.classList.add("quiz-muted"));$("quiz").scrollIntoView({behavior:"smooth"});renderQuestion();timer=setInterval(()=>{seconds--; $("timer").textContent=fmt(seconds);if(seconds<=0)finish()},1000)}
 function lessonFor(q){
  const t=(q.topic||"").toLowerCase(), subject=q.subject;
  if(subject===M){
@@ -622,6 +647,13 @@ document.querySelector(".start-practice").onclick=()=>begin("practice");
 document.querySelector(".start-quick").onclick=()=>begin("quick");
 document.querySelector(".start-surprise").onclick=()=>begin("surprise");
 $("clearHistory").onclick=()=>{if(confirm("Apagar todo o histórico salvo neste dispositivo?")){localStorage.removeItem("ibgeAprovHistory");renderHistory();dailyStats()}};
+$("subjectChartToggle").onclick=()=>{
+ const chart=$("subjectChart");if(!chart)return;
+ const opening=chart.classList.contains("hidden");
+ chart.classList.toggle("hidden");
+ $("subjectChartToggle").textContent=opening?"Ocultar gráfico":"Ver gráfico por matéria";
+ if(opening)chart.scrollIntoView({behavior:"smooth",block:"nearest"});
+};
 $("menuBtn").onclick=()=>document.querySelector(".topbar nav").classList.toggle("open");
 updateCounts();renderHistory();dailyStats();renderMistakes();$("timer").textContent=fmt(14400);
 
