@@ -62,6 +62,21 @@ if (invalidQuestions.length) {
 if (duplicatePrompts.length) {
   throw new Error("Enunciados duplicados: " + duplicatePrompts.join(" | "));
 }
+const mathEquationKeys = bank
+  .filter(q => q.subject === "Matemática")
+  .map(q => (q.text.match(/\\d+\\s*x\\s*[+\\-−]\\s*\\d+\\s*=\\s*\\d+/i) || [])[0])
+  .filter(Boolean)
+  .map(value => value.replace(/\\s+/g, "").replace("−", "-"));
+if (new Set(mathEquationKeys).size !== mathEquationKeys.length) {
+  throw new Error("Há exercícios de equação do 1º grau repetidos no banco.");
+}
+const complementaryTopics = new Set(["Reescrita", "Média", "Probabilidade", "Juros simples"]);
+if (bank.some(q => q.subject === "Raciocínio Lógico" && isOfficialQuestion(q))) {
+  throw new Error("Raciocínio Lógico não pode entrar na matriz oficial.");
+}
+if (bank.some(q => complementaryTopics.has(q.topic) && isOfficialQuestion(q))) {
+  throw new Error("Um tópico complementar está entrando na matriz oficial.");
+}
 if (
   officialCounts["Português"] < 15 ||
   officialCounts["Matemática"] < 15 ||
@@ -74,9 +89,13 @@ if (
   !app.includes('weightedDailySample(P,5,performance)') ||
   !app.includes('weightedDailySample(M,5,performance)') ||
   !app.includes('weightedDailySample(T,10,performance)') ||
-  !app.includes('bank.filter(isOfficialQuestion)')
+  !app.includes('bank.filter(isOfficialQuestion)') ||
+  !app.includes('bank.some(b=>b.text===q.text&&isOfficialQuestion(b))')
 ) {
   throw new Error("Treinos oficiais não estão filtrados ou a proporção diária não é 5/5/10.");
+}
+if (!app.includes('correct>=18') || !app.includes('officialScores.every(x=>x.correct>=1)')) {
+  throw new Error("Critérios mínimos de aprovação do edital não estão validados no simulado.");
 }
 
 const planStart = app.indexOf("const STUDY_PLAN=");
@@ -92,6 +111,13 @@ const ids = [...html.matchAll(/\\bid="([^"]+)"/g)].map(match => match[1]);
 if (ids.some((id, i) => ids.indexOf(id) !== i)) throw new Error("Há IDs HTML duplicados.");
 for (const id of ["plano", "studyPlan", "planProgressText", "planProgressBar", "resetPlan", "dia-prova"]) {
   if (!html.includes('id="' + id + '"')) throw new Error("Elemento HTML ausente: " + id);
+}
+const anchors = [...html.matchAll(/href="#([^"]+)"/g)].map(match => match[1]).filter(id => id);
+for (const anchor of anchors) {
+  if (!ids.includes(anchor) && anchor !== "") throw new Error("Link interno sem destino: #" + anchor);
+}
+if (!html.includes("31 de janeiro de 2027") || !html.includes("Checklist para o dia da prova")) {
+  throw new Error("Data ou checklist do dia da prova ausente.");
 }
 if (!css.includes(".plan-day") || !css.includes(".exam-day-card")) {
   throw new Error("Estilos do plano ou do checklist da prova ausentes.");
