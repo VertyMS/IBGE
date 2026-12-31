@@ -126,10 +126,13 @@ if (!css.includes(".plan-day") || !css.includes(".exam-day-card")) {
 const total = bank.length;
 const inventory = "**" + total + " questões autorais**";
 if (!readme.includes(inventory)) throw new Error("A contagem do banco no README não acompanha o banco real.");
-for (const subject of ["Português", "Matemática", "Conhecimentos Técnicos", "Raciocínio Lógico"]) {
+for (const subject of ["Português", "Matemática", "Conhecimentos Técnicos"]) {
   if (!readme.includes(counts[subject] + " de " + subject)) {
     throw new Error("Inventário do README desatualizado para " + subject + ".");
   }
+}
+if (!readme.includes(counts["Raciocínio Lógico"] + " questões complementares de Raciocínio Lógico")) {
+  throw new Error("Inventário do README desatualizado para Raciocínio Lógico.");
 }
 
 console.log("Validação concluída.");
