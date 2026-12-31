@@ -182,7 +182,7 @@ const R="Raciocínio Lógico";
 ["Operações","Uma equipe registrou 125 unidades pela manhã e 87 à tarde. Quantas unidades registrou no total?",["202","212","222","232","242"],1,"125 + 87 = 212."],
 ["Porcentagem","Um equipamento custa R$ 200,00 e recebe desconto de 10%. Qual é o preço com desconto?",["R$ 160,00","R$ 170,00","R$ 180,00","R$ 190,00","R$ 198,00"],2,"10% de 200 é 20; 200 − 20 = R$ 180,00."],
 ["Regra de três","Uma equipe percorre 18 km em 3 horas, mantendo velocidade média constante. Em 5 horas percorrerá:",["24 km","27 km","30 km","33 km","36 km"],2,"A velocidade é 18 ÷ 3 = 6 km/h; em 5 horas, 6 × 5 = 30 km."],
-["Equação","Resolva a equação 5x + 10 = 45.",["5","6","7","8","9"],2,"5x = 35; portanto x = 7."],
+["Equação","Resolva a equação 6x − 5 = 31.",["4","5","6","7","8"],2,"Somando 5 aos dois lados: 6x = 36. Dividindo por 6: x = 6."],
 ["Medidas de massa","2,4 toneladas correspondem a:",["24 kg","240 kg","2.040 kg","2.400 kg","24.000 kg"],3,"Uma tonelada equivale a 1.000 kg; 2,4 × 1.000 = 2.400 kg."],
 ["Área","Um terreno retangular tem 32 m de comprimento e 8 m de largura. A área é:",["40 m²","128 m²","200 m²","256 m²","512 m²"],3,"A área do retângulo é comprimento × largura: 32 × 8 = 256 m²."],
 ["Perímetro","Um retângulo mede 9 m de comprimento e 4 m de largura. Seu perímetro é:",["13 m","18 m","26 m","36 m","40 m"],2,"Perímetro = 2 × (9 + 4) = 26 m."],
@@ -277,6 +277,15 @@ const R="Raciocínio Lógico";
  ["Atividades não recenseáveis","A criação exclusiva de cães e gatos como animais domésticos, sem exploração produtiva, é:",["sempre recenseável.","não recenseável por não constituir atividade agropecuária investigada.","recenseável somente em área urbana.","classificada como aquicultura.","classificada como produtor sem área."],1,"A apostila exclui criações de animais domésticos como cães e gatos quando não constituem atividade de exploração agropecuária, florestal ou aquícola."]
 ].forEach(q=>add(T,...q));
 
+
+
+[
+ ["Atribuições do ACA","O Agente Censitário Administrativo (ACA) atua principalmente no:",["apoio às atividades administrativas executadas pelo AOR.","monitoramento nacional da qualidade dos dados.","registro de coordenadas geográficas em campo.","treinamento dos recenseadores.","planejamento das pesquisas amostrais."],0,"A apostila atribui ao ACA o apoio às atividades administrativas executadas pelo Assistente Operacional Regional."],
+ ["Atribuições do ACI","O Agente Censitário de Informática (ACI) presta apoio principalmente em:",["questões de tecnologia da informação ao AOR.","classificação de unidades recenseáveis.","supervisão direta de todos os recenseadores.","definição de áreas de interesse operacional.","divulgação de resultados estatísticos."],0,"A função do ACI é prestar apoio relativo às questões de tecnologia da informação ao AOR."],
+ ["Divisão territorial","Segundo a apostila, os distritos:",["possuem autonomia administrativa equivalente à dos municípios.","dividem os municípios em áreas menores e são subordinados ao governo municipal.","são unidades federativas autônomas.","substituem os setores censitários.","existem apenas em áreas rurais."],1,"Os distritos dividem os municípios em áreas menores, são criados por legislação municipal e não possuem autonomia administrativa."],
+ ["Registro de endereço","Na ausência de endereço formal, a orientação da apostila é:",["deixar o campo em branco em todos os casos.","utilizar referências localmente reconhecidas que permitam individualizar e localizar a unidade.","registrar o nome completo do informante como endereço.","inventar um nome de logradouro.","usar apenas as coordenadas, sem outros componentes."],1,"O padrão do CNEFE prioriza o endereço formal; quando ele não existe, devem ser usadas referências localmente reconhecidas que individualizem e permitam localizar a unidade."],
+ ["Questionário censitário","Entre as informações registradas no questionário do estabelecimento estão:",["identificação, localização, características do produtor, produção, área e uso das terras.","somente o nome do proprietário e o valor de mercado da terra.","apenas o endereço e o telefone do informante.","dados fiscais individuais e dívidas bancárias.","exclusivamente a quantidade de empregados."],0,"A apostila cita identificação e localização do estabelecimento, características do produtor e da produção, área e distribuição do uso das terras."]
+].forEach(q=>add(T,...q));
 
 const COMPLEMENTARY_TOPICS=new Set(["Reescrita","Média","Probabilidade","Juros simples"]);
 function isOfficialQuestion(q){return q.subject!=="Raciocínio Lógico"&&!COMPLEMENTARY_TOPICS.has(q.topic);}
@@ -716,8 +725,9 @@ function officialSourceFor(q){
  if(question.includes("incompatibilidade entre duas respostas"))return "Fonte oficial de estudo: IBGE/ENCE, Conhecimentos básicos para o 12º Censo Agropecuário, Florestal e Aquícola, p. 21–22.";
  const t=(q.topic||"").toLowerCase();
  let pages="6–66";
+ if(/missão institucional/.test(t))pages="4–5";
  if(/finalidade|abrangência|universo|objetivos|unidade de investigação|censo e amostra|dados agregados|periodicidade|referência|tipos de atividade|agricultura familiar/.test(t))pages="6–10";
- else if(/estrutura|organização|posto censitário|recenseador|supervisão|conduta|sigilo|entrevista/.test(t))pages="11–19";
+ else if(/estrutura|organização|posto censitário|recenseador|supervisão|conduta|sigilo|entrevista|qualidade|hierarquia|atribuições do aor|atribuições do aca|atribuições do aci/.test(t))pages="11–19";
  else if(/área de trabalho|instrumento|manual/.test(t))pages="20–22";
  else if(/geocódigo/.test(t))pages="32–34";
  else if(/instrumentos|dispositivo|lista prévia|questionário/.test(t))pages="20–22";
