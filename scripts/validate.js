@@ -64,7 +64,7 @@ if (duplicatePrompts.length) {
 }
 const mathEquationKeys = bank
   .filter(q => q.subject === "Matemática")
-  .map(q => (q.text.match(/\d+\s*x\s*[+\\-−]\s*\d+\s*=\s*\d+/i) || [])[0])
+  .map(q => (q.text.match(/\d+\s*x\s*[-+−]\s*\d+\s*=\s*\d+/i) || [])[0])
   .filter(Boolean)
   .map(value => value.replace(/\s+/g, "").replace("−", "-"));
 if (new Set(mathEquationKeys).size !== mathEquationKeys.length) {
