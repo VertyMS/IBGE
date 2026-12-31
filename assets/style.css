@@ -132,3 +132,13 @@ body{background:#0b1220;color:#e5eaf3}
 .plan-day-copy small{display:block;margin-top:7px;color:var(--blue);font-size:10px;font-weight:750;letter-spacing:.3px}
 .plan-day.done .plan-day-copy strong{text-decoration:line-through;opacity:.75}
 @media(max-width:700px){.study-plan{grid-template-columns:1fr}.plan-overview{gap:12px}.plan-progress-track{order:3;flex-basis:100%}}
+
+
+/* Checklist final baseado no edital */
+.exam-day-section{scroll-margin-top:90px}
+.exam-day-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.exam-day-card{padding:19px 20px;background:var(--surface,#142238);border:1px solid var(--line);border-radius:12px}
+.exam-day-card h3{margin:0 0 12px;font-size:15px}
+.exam-day-card ul{margin:0;padding-left:18px;color:var(--muted);font-size:11px;line-height:1.7}
+.exam-day-card li+li{margin-top:7px}
+@media(max-width:760px){.exam-day-grid{grid-template-columns:1fr}}
