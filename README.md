@@ -45,6 +45,6 @@ O repositório está público para permitir a publicação gratuita pelo GitHub 
 
 ## Importante
 
-As questões do banco são **autorais e não oficiais**; servem para treino e revisão, não reproduzem questões da Cesgranrio. As questões técnicas autorais foram ampliadas com base na apostila oficial disponibilizada pelo IBGE, mas não substituem sua leitura integral. O conteúdo programático deve seguir o edital e eventuais retificações. Confira o edital e eventuais retificações nos canais oficiais.
+As questões do banco são **autorais e não oficiais**; servem para treino e revisão, não reproduzem questões da Cesgranrio. As questões técnicas autorais foram elaboradas com base na apostila indicada no Anexo III, publicada pela Cesgranrio, mas não substituem sua leitura integral. A apostila apresenta uma divergência de referência temporal: no início menciona dados de 2026, enquanto um exemplo posterior usa 2025. O site sinaliza esse ponto para evitar memorização equivocada; acompanhe eventuais esclarecimentos e retificações oficiais. O conteúdo programático deve seguir o edital e eventuais retificações. Confira o edital e eventuais retificações nos canais oficiais.
 
 O histórico, o caderno de erros e o progresso do plano são armazenados apenas no `localStorage` do navegador: não sincronizam entre aparelhos e podem ser apagados ao limpar os dados do navegador. O banco inclui exercícios complementares de reescrita, média, probabilidade, juros simples e raciocínio lógico; eles não entram nos treinos oficiais.
