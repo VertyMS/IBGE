@@ -716,6 +716,7 @@ function officialSourceFor(q){
  const question=(q.text||"").toLowerCase();
  if(/uniforme|crachá|documento de identificação|não resposta|recusa|ausência do informante|crítica automática|transmitir regularmente|confidencialidade|sigilo das informações|supervisão apontar|cobertura integral|dispositivo móvel de coleta|dmc/.test(question))return "Fonte normativa: Edital nº 03/2026, subitem 3.5 (atribuições do Recenseador); para detalhes do DMC, apostila IBGE/ENCE, p. 21–22.";
  if(question.includes("edital nº 03/2026")||question.includes("item 1.2 do edital")||question.includes("conforme o edital")||question.includes("de acordo com o edital"))return "Fonte normativa: Edital nº 03/2026, item 1.2, p. 1.";
+ if(question.includes("na terminologia da apostila"))return "Fonte oficial de estudo: IBGE/ENCE, Conhecimentos básicos para o 12º Censo Agropecuário, Florestal e Aquícola, p. 20–22.";
  if(question.includes("duas áreas não contínuas")||question.includes("dois municípios"))return "Fonte oficial de estudo: IBGE/ENCE, Conhecimentos básicos para o 12º Censo Agropecuário, Florestal e Aquícola, p. 61–63.";
  if(question.includes("caminho que não aparece no mapa"))return "Fonte oficial de estudo: IBGE/ENCE, Conhecimentos básicos para o 12º Censo Agropecuário, Florestal e Aquícola, p. 28–30.";
  if(question.includes("esqueceu de registrar as coordenadas"))return "Fonte oficial de estudo: IBGE/ENCE, Conhecimentos básicos para o 12º Censo Agropecuário, Florestal e Aquícola, p. 48–50.";
@@ -728,14 +729,14 @@ function officialSourceFor(q){
  if(/missão institucional/.test(t))pages="4–5";
  if(/finalidade|abrangência|universo|objetivos|unidade de investigação|censo e amostra|dados agregados|periodicidade|referência|tipos de atividade|agricultura familiar/.test(t))pages="6–10";
  else if(/estrutura|organização|posto censitário|recenseador|supervisão|conduta|sigilo|entrevista|qualidade|hierarquia|atribuições do aor|atribuições do aca|atribuições do aci/.test(t))pages="11–19";
- else if(/área de trabalho|instrumento|manual/.test(t))pages="20–22";
+ else if(/área de trabalho|instrumento|manual|questionário censitário/.test(t))pages="20–22";
  else if(/geocódigo/.test(t))pages="32–34";
  else if(/instrumentos|dispositivo|lista prévia|questionário/.test(t))pages="20–22";
- else if(/cartografia|mapa|escala|orientação|imagem de satélite|descritivo|cobertura|setores a serem excluídos/.test(t))pages="23–31";
- else if(/setor censitário|divisão político|geocódigo|área de interesse operacional|situação de campo/.test(t))pages="32–42";
- else if(/endereço|identificação|componentes|ponto de referência/.test(t))pages="43–47";
- else if(/coordenada|latitude|longitude|sirgas|referência geodésica/.test(t))pages="48–50";
- else if(/estabelecimento|subsistência|não recenseável|lavoura|aquicultura|unidades recenseáveis|data de referência|período de referência/.test(t))pages="51–56";
+ else if(/cartografia|mapa|escala|orientação|imagem de satélite|descritivo|cobertura|limites do setor|setores a excluir|setores a serem excluídos/.test(t))pages="23–31";
+ else if(/setor censitário|divisão territorial|divisão político|geocódigo|área de interesse operacional|situação de campo|povos e comunidades/.test(t))pages="32–42";
+ else if(/endereço|identificação|componentes|ponto de referência|cep|registro de endereço/.test(t))pages="43–47";
+ else if(/coordenada|latitude|longitude|sirgas|referência geodésica|uso do gps/.test(t))pages="48–50";
+ else if(/estabelecimento|subsistência|não recenseável|atividades não recenseáveis|lavoura|aquicultura|unidades recenseáveis|data de referência|período de referência|classificação da propriedade/.test(t))pages="51–56";
  else if(/produtor sem área/.test(t))pages="57–58";
  else if(/boitel|atividade industrial|áreas não contínuas|sede|sucessão|partilha|litígio|estabelecimento sem produção|situações especiais|exploração comunitária/.test(t))pages="59–66";
  return "Fonte oficial de estudo: IBGE/ENCE, Conhecimentos básicos para o 12º Censo Agropecuário, Florestal e Aquícola, p. "+pages+".";
