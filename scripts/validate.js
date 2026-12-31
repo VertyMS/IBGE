@@ -64,9 +64,9 @@ if (duplicatePrompts.length) {
 }
 const mathEquationKeys = bank
   .filter(q => q.subject === "Matemática")
-  .map(q => (q.text.match(/\\d+\\s*x\\s*[+\\-−]\\s*\\d+\\s*=\\s*\\d+/i) || [])[0])
+  .map(q => (q.text.match(/\d+\s*x\s*[+\\-−]\s*\d+\s*=\s*\d+/i) || [])[0])
   .filter(Boolean)
-  .map(value => value.replace(/\\s+/g, "").replace("−", "-"));
+  .map(value => value.replace(/\s+/g, "").replace("−", "-"));
 if (new Set(mathEquationKeys).size !== mathEquationKeys.length) {
   throw new Error("Há exercícios de equação do 1º grau repetidos no banco.");
 }
@@ -107,7 +107,7 @@ if (plan.length !== 30 || plan.some(day => !Array.isArray(day) || day.length !==
   throw new Error("O plano precisa conter 30 dias completos.");
 }
 
-const ids = [...html.matchAll(/\\bid="([^"]+)"/g)].map(match => match[1]);
+const ids = [...html.matchAll(/\bid="([^"]+)"/g)].map(match => match[1]);
 if (ids.some((id, i) => ids.indexOf(id) !== i)) throw new Error("Há IDs HTML duplicados.");
 for (const id of ["plano", "studyPlan", "planProgressText", "planProgressBar", "resetPlan", "dia-prova"]) {
   if (!html.includes('id="' + id + '"')) throw new Error("Elemento HTML ausente: " + id);
