@@ -110,3 +110,25 @@ body{background:#0b1220;color:#e5eaf3}
 .dot.active{outline:2px solid var(--dot-color);outline-offset:2px;filter:brightness(1.12);transform:translateY(-1px)}
 
 .quiz-clock{display:flex;align-items:center;gap:14px}.pause-practice{border:1px solid var(--line);background:var(--surface-2,#1b2a40);color:var(--text);border-radius:8px;padding:8px 12px;font:inherit;font-size:12px;font-weight:750;cursor:pointer}.pause-practice:hover{border-color:var(--blue);filter:brightness(1.12)}.pause-practice.hidden{display:none}@media(max-width:600px){.quiz-clock{gap:7px}.pause-practice{padding:7px 9px;font-size:11px}}
+
+
+/* Plano de estudos de 30 dias */
+.syllabus-note,.plan-note{margin:18px 0 0;padding:15px 17px;border:1px solid var(--line);border-radius:10px;background:var(--surface-2,#17263d);color:var(--muted);font-size:12px;line-height:1.7}
+.syllabus-note b{color:var(--text)}
+.plan-section{scroll-margin-top:90px}
+.plan-overview{display:flex;align-items:center;gap:18px;flex-wrap:wrap;background:var(--surface,#142238);border:1px solid var(--line);border-radius:13px;padding:17px 20px;margin:0 0 17px}
+.plan-progress-copy{display:flex;align-items:baseline;gap:8px;white-space:nowrap}
+.plan-progress-copy strong{font-size:24px;color:var(--blue)}
+.plan-progress-copy span{font-size:11px;color:var(--muted)}
+.plan-progress-track{height:9px;flex:1;min-width:120px;background:var(--surface-2,#26364e);border-radius:10px;overflow:hidden}
+.plan-progress-track i{display:block;height:100%;width:0;background:var(--blue);border-radius:10px;transition:width .2s}
+.study-plan{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.plan-day{display:flex;gap:12px;align-items:flex-start;padding:15px;background:var(--surface,#142238);border:1px solid var(--line);border-radius:11px;min-width:0}
+.plan-day.done{border-color:#32865f;background:color-mix(in srgb,#16865b 10%,var(--surface,#142238))}
+.plan-day input{width:18px;height:18px;flex:0 0 18px;margin:2px 0 0;accent-color:var(--green);cursor:pointer}
+.plan-day-copy{min-width:0;flex:1}
+.plan-day-copy strong{display:block;font-size:12px;line-height:1.5}
+.plan-day-copy p{margin:5px 0 0;color:var(--muted);font-size:11px;line-height:1.6}
+.plan-day-copy small{display:block;margin-top:7px;color:var(--blue);font-size:10px;font-weight:750;letter-spacing:.3px}
+.plan-day.done .plan-day-copy strong{text-decoration:line-through;opacity:.75}
+@media(max-width:700px){.study-plan{grid-template-columns:1fr}.plan-overview{gap:12px}.plan-progress-track{order:3;flex-basis:100%}}

@@ -17,9 +17,10 @@ Plataforma independente de preparação para a seleção de Recenseador do 12º 
 
 ## Recursos
 
-- Banco com **216 questões autorais**: 55 de Português, 60 de Matemática e 101 de Conhecimentos Técnicos.
-- Simulado completo no quantitativo do edital.
-- Desafio diário de 20 questões (5 de Português, 5 de Matemática e 10 Técnicas), com seleção estável por dia e sequência de dias concluídos.
+- Banco com **213 questões autorais**: 58 de Português, 58 de Matemática e 64 de Conhecimentos Técnicos, além de 33 questões complementares de Raciocínio Lógico.
+- Simulado oficial com 60 questões: 15 de Português, 15 de Matemática e 30 de Conhecimentos Técnicos; Raciocínio Lógico fica fora da prova oficial.
+- Plano interativo de 30 dias, com tarefas diárias e progresso salvo no navegador.
+- Desafio diário de 20 questões (5 de Português, 5 de Matemática e 10 Técnicas), com seleção estável durante o dia, adaptada aos assuntos em que o estudante erra mais.
 - Caderno automático de erros: questões erradas ou deixadas em branco são guardadas para revisão; ao acertá-las na revisão, saem da lista.
 - Treino rápido, prova surpresa, treino por matéria e revisão automática dos erros.
 - Questões embaralhadas para gerar novas combinações.
@@ -43,4 +44,4 @@ O repositório está público para permitir a publicação gratuita pelo GitHub 
 
 As questões do banco são **autorais e não oficiais**; servem para treino e revisão, não reproduzem questões da Cesgranrio. As questões técnicas autorais foram ampliadas com base na apostila oficial disponibilizada pelo IBGE, mas não substituem sua leitura integral. O conteúdo programático deve seguir o edital e eventuais retificações. Confira o edital e eventuais retificações nos canais oficiais.
 
-O histórico de desempenho é armazenado apenas no `localStorage` do navegador: não sincroniza entre aparelhos e pode ser apagado ao limpar os dados do navegador.
+O histórico, o caderno de erros e o progresso do plano são armazenados apenas no `localStorage` do navegador: não sincronizam entre aparelhos e podem ser apagados ao limpar os dados do navegador. Raciocínio Lógico e questões fora das três disciplinas do edital são materiais complementares; não contam para a composição dos simulados oficiais.
