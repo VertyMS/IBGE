@@ -17,7 +17,7 @@ Plataforma independente de preparação para a seleção de Recenseador do 12º 
 
 ## Recursos
 
-- Banco com **251 questões autorais**: 65 de Português, 66 de Matemática e 87 de Conhecimentos Técnicos, além de 33 questões complementares de Raciocínio Lógico.
+- Banco com **256 questões autorais**: 65 de Português, 66 de Matemática e 92 de Conhecimentos Técnicos, além de 33 questões complementares de Raciocínio Lógico.
 - Simulado oficial com 60 questões: 15 de Português, 15 de Matemática e 30 de Conhecimentos Técnicos; Raciocínio Lógico e os tópicos complementares ficam fora dos treinos oficiais.
 - Treinos rápidos, prova surpresa e desafio diário filtram os tópicos do edital; a prática completa inclui exercícios complementares.
 - Os resultados dos treinos apresentam a pontuação por disciplina para facilitar a identificação de pontos fracos.
