@@ -116,7 +116,7 @@ const anchors = [...html.matchAll(/href="#([^"]+)"/g)].map(match => match[1]).fi
 for (const anchor of anchors) {
   if (!ids.includes(anchor) && anchor !== "") throw new Error("Link interno sem destino: #" + anchor);
 }
-if (!html.includes("31 de janeiro de 2027") || !html.includes("Checklist para o dia da prova")) {
+if (!html.includes("31 de janeiro de 2027") || !html.includes("Checklist para o dia da prova") || !html.includes("embalagens de alimentos devem ser transparentes") || !html.includes("documento digital aceito no aplicativo oficial")) {
   throw new Error("Data ou checklist do dia da prova ausente.");
 }
 if (!css.includes(".plan-day") || !css.includes(".exam-day-card")) {
