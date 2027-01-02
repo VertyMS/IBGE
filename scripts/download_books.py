@@ -47,9 +47,13 @@ def download(name: str, url: str) -> None:
         print(f"PDF já verificado: {target.relative_to(ROOT)}")
         return
     request = Request(url, headers={"User-Agent": "IBGE-Aprovacao-Library/1.0 (public-domain preservation)"})
-    with urlopen(request, timeout=90) as response:
-        content_type = response.headers.get("Content-Type", "").lower()
-        data = response.read(MAX_BYTES + 1)
+    try:
+        with urlopen(request, timeout=90) as response:
+            content_type = response.headers.get("Content-Type", "").lower()
+            data = response.read(MAX_BYTES + 1)
+    except Exception as exc:
+        print(f"PDF indisponível nesta fonte; seguindo para os demais: {name}: {exc}")
+        return
     if len(data) > MAX_BYTES or not data.startswith(b"%PDF-") or b"%%EOF" not in data[-2048:]:
         raise RuntimeError(f"Resposta não é um PDF íntegro para {name} (Content-Type: {content_type}; bytes: {len(data)})")
     DEST.mkdir(parents=True, exist_ok=True)
