@@ -118,7 +118,7 @@ function renderAuthors(){
  authors.forEach(author=>{
   const card=document.createElement("article");card.className="author-card";card.dataset.search=(author.name+" "+author.description+" "+author.books.join(" ")).toLocaleLowerCase("pt-BR");
   const holder=document.createElement("div");holder.className="author-initial";
-  const img=document.createElement("img");img.src=localMedia.portraits?.[author.slug]?.path||fallbackPortrait;img.alt="Retrato de "+author.name;img.loading="lazy";img.decoding="async";img.onerror=()=>{img.onerror=null;img.src=fallbackPortrait};holder.append(img);
+  const img=document.createElement("img");const portraitPath=localMedia.portraits?.[author.slug]?.path;img.src=portraitPath?(portraitPath.startsWith('../')?portraitPath:'../'+portraitPath):fallbackPortrait;img.alt="Retrato de "+author.name;img.loading="lazy";img.decoding="async";img.onerror=()=>{img.onerror=null;img.src=fallbackPortrait};holder.append(img);
   const info=document.createElement("div");info.className="author-info";
   const h=document.createElement("h3"),link=document.createElement("a");link.className="author-open";link.href="autor.html?autor="+encodeURIComponent(author.slug);link.textContent=author.name;h.append(link);
   const years=document.createElement("span");years.className="author-years";years.textContent=author.years;
