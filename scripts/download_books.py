@@ -25,7 +25,7 @@ SOURCES = {
     "jane-austen-pride-and-prejudice-en.pdf": "https://archive.org/download/prideprejudiceno121aust/prideprejudiceno121aust.pdf",
     "jane-austen-emma-en.pdf": "https://archive.org/download/ost-english-158-pdf/158-pdf.pdf",
     "jane-austen-sense-and-sensibility-en.pdf": "https://archive.org/download/sensesensibility131aust/sensesensibility131aust.pdf",
-    "jane-austen-mansfield-park-en.pdf": "https://archive.org/download/mansfieldparkan04austgoog/mansfieldparkan04austgoog.pdf",
+    "jane-austen-mansfield-park-en.pdf": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Mansfield_Park_%28Chapman_%26_Hall%2C_1872%29.pdf",
 
 }
 MAX_BYTES = 45 * 1024 * 1024
