@@ -211,11 +211,29 @@ if (fs.existsSync(coverManifestPath)) {
     }
   }
   if (localCoverCount === 0) throw new Error("Nenhuma miniatura local foi instalada.");
-  console.log("Capas locais verificadas:", localCoverCount, "| sem capa:", (coverManifest.missing || []).length);
+  let localPortraitCount = 0;
+  for (const [slug, portrait] of Object.entries(coverManifest.portraits || {})) {
+    if (!library.authors.some(author => author.slug === slug)) throw new Error("Retrato vinculado a autor inexistente: " + slug);
+    if (!portrait.path || !portrait.path.startsWith("assets/covers/") || !fs.existsSync(portrait.path)) {
+      throw new Error("Arquivo local do retrato ausente: " + slug);
+    }
+    const bytes = fs.readFileSync(portrait.path);
+    const validImage = bytes.subarray(0, 3).equals(Buffer.from([0xff, 0xd8, 0xff])) ||
+      bytes.subarray(0, 8).equals(Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a])) ||
+      bytes.subarray(0, 4).toString() === "RIFF" && bytes.subarray(8, 12).toString() === "WEBP" ||
+      ["GIF87a", "GIF89a"].includes(bytes.subarray(0, 6).toString());
+    if (!validImage) throw new Error("Arquivo de retrato não é uma imagem válida: " + portrait.path);
+    localPortraitCount++;
+  }
+  if (localPortraitCount === 0) throw new Error("Nenhum retrato local foi instalado.");
+  if (!booksPage.includes("assets/covers/manifest.json") || !booksPage.includes("localMedia.portraits")) {
+    throw new Error("A lista de autores não carrega retratos locais.");
+  }
+  console.log("Mídia local verificada:", localCoverCount, "capas,", localPortraitCount, "retratos | sem capa:", (coverManifest.missing || []).length, "| sem retrato:", (coverManifest.missing_portraits || []).length);
 }
 const authorPage = fs.readFileSync("autor.html", "utf8");
-if (!authorPage.includes("catalog?.authors?") || !authorPage.includes("img.onerror=null")) {
-  throw new Error("O perfil do autor precisa tratar catálogo ausente e falha no retrato.");
+if (!authorPage.includes("catalog?.authors?") || !authorPage.includes("img.onerror=null") || !authorPage.includes("data.portraits?.[author.slug]")) {
+  throw new Error("O perfil do autor precisa tratar catálogo ausente e usar o retrato local.");
 }
 
 console.log("Validação concluída.");
