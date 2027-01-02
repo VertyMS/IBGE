@@ -22,13 +22,13 @@ SOURCES = {
     "machado-de-assis-helena.pdf": "https://digital.bbm.usp.br/bitstream/bbm/4827/1/002049_COMPLETO.pdf",
     "machado-de-assis-iaia-garcia.pdf": "https://digital.bbm.usp.br/bitstream/bbm/4775/1/002147_COMPLETO.pdf",
     "machado-de-assis-dom-casmurro.pdf": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Dom_Casmurro-1899.pdf",
-    "jane-austen-pride-and-prejudice-en.pdf": "https://www.gutenberg.org/files/1342/1342-pdf.pdf",
+    "jane-austen-pride-and-prejudice-en.pdf": "https://archive.org/download/prideprejudiceno121aust/prideprejudiceno121aust.pdf",
     "jane-austen-emma-en.pdf": "https://archive.org/download/ost-english-158-pdf/158-pdf.pdf",
-    "jane-austen-sense-and-sensibility-en.pdf": "https://www.gutenberg.org/files/161/161-pdf.pdf",
-    "jane-austen-mansfield-park-en.pdf": "https://www.gutenberg.org/files/141/141-pdf.pdf",
+    "jane-austen-sense-and-sensibility-en.pdf": "https://archive.org/download/sensesensibility131aust/sensesensibility131aust.pdf",
+    "jane-austen-mansfield-park-en.pdf": "https://archive.org/download/austen-mansfield-park-camb.-arch/austen-mansfield-park-camb.-arch.pdf",
 
 }
-MAX_BYTES = 40 * 1024 * 1024
+MAX_BYTES = 45 * 1024 * 1024
 MAX_TOTAL_NEW_BYTES = 250 * 1024 * 1024
 COPYRIGHTED_AUTHORS = {"clarice-lispector", "jorge-luis-borges", "simone-de-beauvoir"}
 
