@@ -107,7 +107,7 @@ body{background:#f1eee6;color:#34342f}
    const card=document.createElement("article");card.className="book"+(isFeatured?" featured":"");
    const cover=document.createElement("div");cover.className="book-cover";
    const fallback=document.createElement("span");fallback.className="book-cover-fallback";fallback.setAttribute("role","img");fallback.setAttribute("aria-label","Miniatura indisponível para "+title);fallback.textContent=title;
-   const image=document.createElement("img");image.className="book-cover-image";image.alt="Capa de "+title;image.loading="lazy";image.decoding="async";cover.append(image,fallback);
+   const image=document.createElement("img");image.className="book-cover-image";image.alt="Capa de "+title;image.loading="lazy";image.decoding="async";image.onerror=()=>{image.style.display="none";fallback.style.display="grid";};cover.append(image,fallback);
    const h=document.createElement("h3");h.textContent=title;
    const content=document.createElement("div");content.className="book-content";
    const note=document.createElement("div");note.className="author-note";note.textContent="Edições e formatos disponíveis nos catálogos indicados.";
