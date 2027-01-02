@@ -8,6 +8,13 @@ DEST = ROOT / "assets" / "books"
 SOURCES = {
     "machado-de-assis-historias-sem-data.pdf": "https://digital.bbm.usp.br/bitstream/bbm/4741/1/002056_COMPLETO.pdf",
     "machado-de-assis-esau-e-jaco.pdf": "https://digital.bbm.usp.br/bitstream/bbm/4763/4/45000017798_Output.o.pdf",
+    "machado-de-assis-papeis-avulsos.pdf": "https://machado.mec.gov.br/obra-completa-lista/item/download/29_008edfdf58623bb13d27157722a7281e",
+    "machado-de-assis-varias-historias.pdf": "https://machado.mec.gov.br/obra-completa-lista/item/download/26_29eaa69154e158508ef8374fcb50937a",
+    "machado-de-assis-quincas-borba.pdf": "https://machado.mec.gov.br/obra-completa-lista/item/download/14_7bbc6c42393beeac1fd963c16d935f40",
+    "machado-de-assis-iaia-garcia.pdf": "https://machado.mec.gov.br/obra-completa-lista/item/download/17_bff5cb6c81c213a22c492d69505ac411",
+    "machado-de-assis-helena.pdf": "https://machado.mec.gov.br/obra-completa-lista/item/download/18_6eeff49614c4b3fcfa0adbd92c8cdb28",
+    "machado-de-assis-memorias-postumas.pdf": "https://machado.mec.gov.br/obra-completa-lista/item/download/16_ff646a924421ea897f27cf6d21e6bb23",
+    "machado-de-assis-ressurreicao.pdf": "https://machado.mec.gov.br/obra-completa-lista/item/download/20_f90feea4579f3d4964f49e34dc473155",
 }
 MAX_BYTES = 30 * 1024 * 1024
 
