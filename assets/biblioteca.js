@@ -6,6 +6,9 @@ window.IBGELibrary = {
   "machado-de-assis|Esaú e Jacó|pt":"assets/books/machado-de-assis-esau-e-jaco.pdf",
   "machado-de-assis|Papéis Avulsos|pt":"assets/books/machado-de-assis-papeis-avulsos.pdf",
   "machado-de-assis|Quincas Borba|pt":"assets/books/machado-de-assis-quincas-borba.pdf",
+  "machado-de-assis|Memórias Póstumas de Brás Cubas|pt":"assets/books/machado-de-assis-memorias-postumas.pdf",
+  "machado-de-assis|Helena|pt":"assets/books/machado-de-assis-helena.pdf",
+  "machado-de-assis|Iaiá Garcia|pt":"assets/books/machado-de-assis-iaia-garcia.pdf",
 
 
 
