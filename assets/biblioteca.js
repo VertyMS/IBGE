@@ -26,6 +26,9 @@ window.IBGELibrary = {
  {slug:"william-shakespeare",name:"William Shakespeare",wiki:"William_Shakespeare",years:"1564–1616",description:"Peças históricas, tragédias, comédias e sonetos.",biography:"William Shakespeare (1564–1616) foi dramaturgo e poeta inglês, nascido em Stratford-upon-Avon e ativo no teatro londrino durante a era elisabetana e o início do período jacobino. É autor de tragédias, comédias, peças históricas e sonetos que exploram ambição, poder, ciúme, amor, identidade e conflito moral. Hamlet, Macbeth, Rei Lear, Otelo e Romeu e Julieta estão entre suas obras mais conhecidas. Shakespeare trabalhou como ator e dramaturgo e esteve ligado à companhia teatral que se tornou conhecida como King's Men. Sua habilidade para combinar poesia, humor e profundidade psicológica contribuiu para a permanência de suas peças nos palcos e na literatura mundial.",featured:["Hamlet","Macbeth","Romeu e Julieta","Rei Lear","Otelo"],books:["A Comédia dos Erros","A Megera Domada","A Tempestade","Hamlet","Júlio César","Macbeth","Muito Barulho por Nada","Otelo","Rei Lear","Ricardo III","Romeu e Julieta","Sonho de uma Noite de Verão","Sonetos","O Mercador de Veneza","Noite de Reis"]},
 ],
  pdfs: {
+  "nicolau-maquiavel|O Príncipe|pt":"https://archivepublicdomain.com/files/2026/09/o-principe.pdf",
+  "platao|A República|pt":"https://archivepublicdomain.com/files/2026/08/a-republica.pdf",
+  "immanuel-kant|Crítica da Razão Pura|pt":"https://archivepublicdomain.com/files/2026/10/critica-da-razao-pura.pdf",
   "william-shakespeare|Macbeth|pt":"https://livris.com.br/download/macbeth.pdf",
   "william-shakespeare|Romeu e Julieta|pt":"https://archivepublicdomain.com/files/2026/08/romeu-julieta.pdf",
   "william-shakespeare|Otelo|pt":"https://archivepublicdomain.com/files/2025/10/otelo.pdf",
