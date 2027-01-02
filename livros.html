@@ -9,7 +9,7 @@
 <style>
 .library-hero{background:var(--navy);color:#fff;border-radius:18px;padding:clamp(28px,5vw,54px);margin:8px 0 34px;position:relative;overflow:hidden}.library-hero:after{content:"";position:absolute;width:260px;height:260px;border:1px solid #ffffff20;border-radius:50%;right:-75px;bottom:-145px;box-shadow:0 0 0 35px #ffffff08,0 0 0 70px #ffffff05}.library-hero .eyebrow{color:#9db8ff}.library-hero h1{font-size:clamp(34px,5vw,54px);letter-spacing:-2px;margin:14px 0 10px}.library-hero p{max-width:680px;color:#c0cada;line-height:1.7;margin:0}
 .library-tabs{display:flex;gap:10px;flex-wrap:wrap;margin:26px 0 34px}.library-tab{border:1px solid var(--line);background:#fff;color:#536078;padding:13px 18px;border-radius:9px;font:inherit;font-size:13px;font-weight:750;cursor:pointer}.library-tab[aria-selected="true"]{background:var(--navy);border-color:var(--navy);color:#fff}.library-panel[hidden]{display:none}.library-toolbar{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:22px 0}.library-search{width:min(100%,390px);border:1px solid var(--line);border-radius:9px;background:#fff;padding:13px 15px;font:inherit;font-size:13px;color:var(--ink);outline:none}.library-search:focus{border-color:var(--blue);box-shadow:0 0 0 3px #2459d315}
-.author-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.author-card{display:flex;gap:16px;background:#fff;border:1px solid var(--line);border-radius:13px;padding:19px;min-height:165px;box-shadow:0 5px 18px #17243a08}.author-initial{flex:0 0 64px;width:64px;height:76px;display:grid;place-items:center;background:#e9ece4;border-radius:8px;overflow:hidden;box-shadow:inset -4px 0 #526b6010}.author-initial img{width:100%;height:100%;object-fit:cover;display:block}.author-initial .portrait-fallback{font-size:11px;font-weight:800;color:#526b60}.author-info{min-width:0}.author-info h3{font-size:16px;margin:1px 0 3px}.author-years{font-size:10px;color:#8791a1;font-weight:700}.author-info p{font-size:12px;line-height:1.55;color:var(--muted);margin:9px 0 12px}.book-links{display:flex;gap:9px;flex-wrap:wrap}.book-links a{font-size:11px;font-weight:800;text-decoration:none;color:var(--blue);background:#edf2ff;border-radius:7px;padding:8px 10px}.book-links a:hover{background:#dfe8ff}
+.author-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.author-card{display:flex;gap:16px;background:#fff;border:1px solid var(--line);border-radius:13px;padding:19px;min-height:165px;box-shadow:0 5px 18px #17243a08}.author-initial{flex:0 0 64px;width:64px;height:76px;display:grid;place-items:center;background:#e9ece4;border-radius:8px;overflow:hidden;box-shadow:inset -4px 0 #526b6010}.author-initial img{width:100%;height:100%;object-fit:cover;display:block}.author-initial .portrait-fallback{width:100%;height:100%;display:grid;place-items:center;color:#718078;background:linear-gradient(145deg,#e9ece4,#dfe5db)}.author-initial .portrait-fallback svg{width:38px;height:38px}.author-info{min-width:0}.author-info h3{font-size:16px;margin:1px 0 3px}.author-open{color:inherit;text-decoration:none;border-bottom:1px dashed #9ba99d}.author-open:hover{color:#52685e;border-bottom-style:solid}.author-card{align-items:flex-start}.author-initial{flex:0 0 76px;width:76px;height:92px}.author-years{font-size:10px;color:#8791a1;font-weight:700}.author-info p{font-size:12px;line-height:1.55;color:var(--muted);margin:9px 0 12px}.book-links{display:flex;gap:9px;flex-wrap:wrap}.book-links a{font-size:11px;font-weight:800;text-decoration:none;color:var(--blue);background:#edf2ff;border-radius:7px;padding:8px 10px}.book-links a:hover{background:#dfe8ff}
 .library-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.book-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:23px;display:flex;flex-direction:column;min-height:240px;box-shadow:0 5px 18px #17243a08}.book-top{display:flex;justify-content:space-between;align-items:center;gap:12px}.book-icon{width:43px;height:49px;border-radius:7px;background:#eaf0ff;color:var(--blue);display:grid;place-items:center;font-size:21px;font-weight:850;box-shadow:inset -4px 0 #2459d318}.book-tag{font-size:9px;font-weight:850;letter-spacing:1px;color:var(--blue);background:#edf2ff;border-radius:20px;padding:7px 9px}.book-card h3{font-size:17px;margin:19px 0 8px;letter-spacing:-.3px}.book-card p{font-size:13px;line-height:1.65;color:var(--muted);margin:0 0 20px}.book-card a{margin-top:auto;align-self:flex-start}.library-section-title{margin:32px 0 14px;font-size:20px;letter-spacing:-.5px}.library-empty{display:none;color:var(--muted);padding:30px;text-align:center;background:#fff;border:1px dashed var(--line);border-radius:12px}.library-footnote{margin-top:24px;padding:17px 19px;background:#edf2fb;border-radius:10px;color:#536078;font-size:12px;line-height:1.6}
 @media(max-width:700px){.author-grid,.library-grid{grid-template-columns:1fr}.library-toolbar{align-items:stretch;flex-direction:column}.library-search{width:100%}.library-hero h1{letter-spacing:-1px}}
 
@@ -96,25 +96,41 @@ body.reading-library{background:#f1eee6;color:#34342f}
 </section>
 <div class="hero-actions" style="margin-top:30px"><a class="primary" href="index.html#plano">Voltar ao plano de estudos →</a><a class="text-link" href="index.html">Página inicial</a></div>
 </main>
+<script src="assets/biblioteca.js?v=20270102-revisao"></script>
 <script>
 const tabs=[document.getElementById("tabBooks"),document.getElementById("tabStudy")],panels=[document.getElementById("booksPanel"),document.getElementById("studyPanel")];
 function showPanel(i){tabs.forEach((t,n)=>t.setAttribute("aria-selected",String(n===i)));panels.forEach((p,n)=>p.hidden=n!==i)}
 tabs.forEach((t,i)=>t.addEventListener("click",()=>showPanel(i)));
-function bindSearch(inputId,gridId,countId,emptyId,unit){const input=document.getElementById(inputId),items=[...document.querySelectorAll("#"+gridId+">*")],count=document.getElementById(countId),empty=document.getElementById(emptyId);function filter(){const q=input.value.trim().toLocaleLowerCase("pt-BR");let shown=0;items.forEach(item=>{const ok=(item.dataset.search+" "+item.innerText).toLocaleLowerCase("pt-BR").includes(q);item.hidden=!ok;if(ok)shown++});const plural=unit==="autor"?"autores":"materiais";count.textContent=shown+" "+(shown===1?unit:plural);empty.style.display=shown?"none":"block"}input.addEventListener("input",filter)}
-
-// Miniaturas dos autores: utiliza a imagem principal da página biográfica na Wikipédia.
-document.querySelectorAll("#authorGrid .author-card").forEach(card=>{
- const link=card.querySelector(".author-open"), holder=card.querySelector(".author-initial");
- if(!link||!holder)return;
- const author=link.textContent.trim();
- holder.setAttribute("aria-label","Retrato de "+author);
- fetch("https://en.wikipedia.org/api/rest_v1/page/summary/"+encodeURIComponent(author.replaceAll(" ","_")))
-  .then(r=>{if(!r.ok)throw new Error("portrait unavailable");return r.json()})
-  .then(data=>{if(!data.thumbnail?.source)return;const img=document.createElement("img");img.src=data.thumbnail.source;img.alt="Retrato de "+author;img.loading="lazy";holder.replaceChildren(img)})
-  .catch(()=>{holder.innerHTML='<span class="portrait-fallback">FOTO</span>'});
-});
-
-bindSearch("authorSearch","authorGrid","authorCount","authorEmpty","autor");
+const authorGrid=document.getElementById("authorGrid");
+const fallbackPortrait='data:image/svg+xml;charset=UTF-8,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 96"><rect width="80" height="96" rx="8" fill="#e4e9df"/><circle cx="40" cy="31" r="16" fill="#9aa99b"/><path d="M12 88c2-20 13-31 28-31s26 11 28 31" fill="#9aa99b"/></svg>');
+function renderAuthors(){
+ const authors=[...window.IBGELibrary.authors].sort((a,b)=>a.name.localeCompare(b.name,"pt-BR",{sensitivity:"base"}));
+ authorGrid.replaceChildren();
+ authors.forEach(author=>{
+  const card=document.createElement("article");card.className="author-card";card.dataset.search=(author.name+" "+author.description).toLocaleLowerCase("pt-BR");
+  const holder=document.createElement("div");holder.className="author-initial";
+  const img=document.createElement("img");img.src=fallbackPortrait;img.alt="Retrato de "+author.name;img.loading="lazy";img.decoding="async";holder.append(img);
+  const info=document.createElement("div");info.className="author-info";
+  const h=document.createElement("h3"),link=document.createElement("a");link.className="author-open";link.href="colecao.html?autor="+encodeURIComponent(author.slug);link.textContent=author.name;h.append(link);
+  const years=document.createElement("span");years.className="author-years";years.textContent=author.years;
+  const desc=document.createElement("p");desc.textContent=author.description;
+  const links=document.createElement("div");links.className="book-links";
+  const collection=document.createElement("a");collection.href=link.href;collection.textContent="Ver coleção de livros →";links.append(collection);
+  info.append(h,years,desc,links);card.append(holder,info);authorGrid.append(card);
+  const wikiUrl="https://en.wikipedia.org/api/rest_v1/page/summary/"+encodeURIComponent(author.wiki);
+  fetch(wikiUrl,{headers:{accept:"application/json"}}).then(r=>{if(!r.ok)throw Error("portrait unavailable");return r.json()}).then(data=>{
+   if(data.thumbnail?.source){const photo=new Image();photo.alt="Retrato de "+author.name;photo.loading="lazy";photo.decoding="async";photo.src=data.thumbnail.source;photo.onerror=()=>{photo.src=fallbackPortrait};holder.replaceChildren(photo)}
+  }).catch(()=>{});
+ });
+ document.getElementById("authorCount").textContent=authors.length+" autores";
+}
+function bindSearch(inputId,gridId,countId,emptyId,unit){
+ const input=document.getElementById(inputId),grid=document.getElementById(gridId),count=document.getElementById(countId),empty=document.getElementById(emptyId);
+ function filter(){const q=input.value.trim().toLocaleLowerCase("pt-BR");const items=[...grid.children];let shown=0;items.forEach(item=>{const ok=(item.dataset.search+" "+item.innerText).toLocaleLowerCase("pt-BR").includes(q);item.hidden=!ok;if(ok)shown++});count.textContent=shown+" "+(shown===1?unit:(unit==="autor"?"autores":"materiais"));empty.style.display=shown?"none":"block"}
+ input.addEventListener("input",filter);return filter;
+}
+renderAuthors();
+const filterAuthors=bindSearch("authorSearch","authorGrid","authorCount","authorEmpty","autor");
 bindSearch("materialSearch","materialGrid","materialCount","materialEmpty","material");
 document.getElementById("menuBtn").addEventListener("click",()=>document.querySelector(".topbar nav").classList.toggle("open"));
 </script>
