@@ -88,7 +88,7 @@ def request_bytes(url, accept="*/*"):
 
 def get_json(url):
     req = Request(url, headers={"User-Agent": UA, "Accept": "application/json"})
-    with urlopen(req, timeout=25) as response:
+    with urlopen(req, timeout=5) as response:
         return json.loads(response.read().decode("utf-8"))
 
 
