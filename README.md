@@ -1,13 +1,13 @@
-# HARPe
+# HARP
 
-**HARPe — Learn · Practice · Evolve**
+**HARP — Learn · Practice · Evolve**
 
-HARPe é a plataforma principal: uma experiência independente para organizar áreas de aprendizagem, prática e leitura.
+HARP é a plataforma principal: uma experiência independente para organizar áreas de aprendizagem, prática e leitura.
 
 ## Acessos
 
-- **HARPe:** https://vertyms.github.io/IBGE/
-- **Área IBGE:** https://vertyms.github.io/IBGE/ibge/
+- **HARP:** https://vertyms.github.io/HARP/
+- **Área de estudos IBGE:** https://vertyms.github.io/HARP/ibge/
 
 ## Área IBGE
 
@@ -30,4 +30,4 @@ A área do IBGE é independente da identidade principal do HARPe e concentra exc
 
 O site é publicado pelo GitHub Pages. Os fluxos automatizados validam os materiais e publicam a plataforma.
 
-HARPe — Aprender, praticar, avançar.
+HARP — Aprender, praticar, avançar.
