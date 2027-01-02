@@ -12,9 +12,44 @@
 .author-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.author-card{display:flex;gap:16px;background:#fff;border:1px solid var(--line);border-radius:13px;padding:19px;min-height:165px;box-shadow:0 5px 18px #17243a08}.author-initial{flex:0 0 44px;height:52px;display:grid;place-items:center;background:#eaf0ff;color:var(--blue);border-radius:7px 7px 4px 4px;font-weight:850;font-size:15px;box-shadow:inset -4px 0 #2459d318}.author-info{min-width:0}.author-info h3{font-size:16px;margin:1px 0 3px}.author-years{font-size:10px;color:#8791a1;font-weight:700}.author-info p{font-size:12px;line-height:1.55;color:var(--muted);margin:9px 0 12px}.book-links{display:flex;gap:9px;flex-wrap:wrap}.book-links a{font-size:11px;font-weight:800;text-decoration:none;color:var(--blue);background:#edf2ff;border-radius:7px;padding:8px 10px}.book-links a:hover{background:#dfe8ff}
 .library-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.book-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:23px;display:flex;flex-direction:column;min-height:240px;box-shadow:0 5px 18px #17243a08}.book-top{display:flex;justify-content:space-between;align-items:center;gap:12px}.book-icon{width:43px;height:49px;border-radius:7px;background:#eaf0ff;color:var(--blue);display:grid;place-items:center;font-size:21px;font-weight:850;box-shadow:inset -4px 0 #2459d318}.book-tag{font-size:9px;font-weight:850;letter-spacing:1px;color:var(--blue);background:#edf2ff;border-radius:20px;padding:7px 9px}.book-card h3{font-size:17px;margin:19px 0 8px;letter-spacing:-.3px}.book-card p{font-size:13px;line-height:1.65;color:var(--muted);margin:0 0 20px}.book-card a{margin-top:auto;align-self:flex-start}.library-section-title{margin:32px 0 14px;font-size:20px;letter-spacing:-.5px}.library-empty{display:none;color:var(--muted);padding:30px;text-align:center;background:#fff;border:1px dashed var(--line);border-radius:12px}.library-footnote{margin-top:24px;padding:17px 19px;background:#edf2fb;border-radius:10px;color:#536078;font-size:12px;line-height:1.6}
 @media(max-width:700px){.author-grid,.library-grid{grid-template-columns:1fr}.library-toolbar{align-items:stretch;flex-direction:column}.library-search{width:100%}.library-hero h1{letter-spacing:-1px}}
+
+/* Paleta de leitura: papel quente, contraste confortável e acentos discretos */
+body.reading-library{background:#f1eee6;color:#34342f}
+.reading-library .topbar{background:#f7f4ec;border-bottom-color:#ddd8cc}
+.reading-library .brand{color:#343b3a}
+.reading-library .topbar nav a,.reading-library .text-link{color:#59645f}
+.reading-library .topbar nav a:hover,.reading-library .text-link:hover{color:#45665d}
+.reading-library .library-hero{background:#344640;color:#f6f3eb}
+.reading-library .library-hero .eyebrow{color:#c4d1c6}
+.reading-library .library-hero p{color:#e0e4dc}
+.reading-library .eyebrow{color:#526b60}
+.reading-library .section-head h2,.reading-library .library-section-title{color:#343b36}
+.reading-library .section-head>p{color:#686c63}
+.reading-library .library-tab{background:#e9e5db;border-color:#d8d2c5;color:#51574f}
+.reading-library .library-tab[aria-selected="true"]{background:#52685e;border-color:#52685e;color:#fff}
+.reading-library .library-search{background:#faf8f2;border-color:#d8d2c5;color:#34342f}
+.reading-library .library-search::placeholder{color:#89897f}
+.reading-library .library-search:focus{border-color:#788d7d;box-shadow:0 0 0 3px #788d7d20}
+.reading-library .author-card,.reading-library .book-card{background:#faf8f2;border-color:#ded9ce;box-shadow:0 3px 12px #514b3d08}
+.reading-library .author-card:hover,.reading-library .book-card:hover{border-color:#b8c0b2}
+.reading-library .author-initial,.reading-library .book-icon{background:#e9ece4;color:#526b60;box-shadow:inset -4px 0 #526b6010}
+.reading-library .author-info h3,.reading-library .book-card h3{color:#343b36}
+.reading-library .author-years,.reading-library .book-card p{color:#6e7068}
+.reading-library .book-tag{background:#e9ece4;color:#526b60}
+.reading-library .book-links a{background:#e9ece4;color:#496257}
+.reading-library .book-links a:hover{background:#dce4d9}
+.reading-library .library-footnote{background:#e8e5dc;color:#5f6259}
+.reading-library .library-empty{background:#faf8f2;border-color:#d8d2c5;color:#696b63}
+.reading-library .primary{background:#52685e;color:#fff;box-shadow:0 4px 12px #34464018}
+.reading-library .primary:hover{background:#40564c}
+.reading-library .trust-note{color:#77796f}
+.reading-library footer{background:#eae6dc;border-color:#d8d2c5}
+@media(max-width:800px){.reading-library .topbar nav{background:#f7f4ec;border-color:#ddd8cc}}
+@media(prefers-reduced-motion:no-preference){.reading-library .author-card,.reading-library .book-card,.reading-library .book-links a{transition:background-color .18s,border-color .18s,box-shadow .18s}}
+
 </style>
 </head>
-<body>
+<body class="reading-library">
 <header class="topbar"><a class="brand" href="index.html"><span class="brand-mark">I</span><span>IBGE <b>Aprovação</b></span></a><nav><a href="index.html#trilhas">Matérias</a><a href="index.html#plano">Plano 30 dias</a><a href="index.html#provas">Simulados</a><a href="livros.html" aria-current="page">Biblioteca</a><a href="index.html#desempenho">Desempenho</a></nav><button id="menuBtn" class="menu-btn" aria-label="Abrir menu">☰</button></header>
 <main>
 <section class="library-hero"><span class="eyebrow">SUA ESTANTE DIGITAL</span><h1>Biblioteca</h1><p>Uma área para literatura e filosofia, e outra para os documentos e materiais da preparação para o IBGE. Escolha uma seção para começar.</p></section>
