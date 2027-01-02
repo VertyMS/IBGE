@@ -60,7 +60,7 @@ jobs:
         run: |
           python3 -m py_compile scripts/download_books.py
           python3 scripts/download_books.py
-          if [[ -n "$(git status --short assets/books)" ]]; then
+          if [[ -n "$(git status --short assets/books assets/biblioteca.js)" ]]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add assets/books assets/biblioteca.js
