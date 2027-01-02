@@ -124,6 +124,8 @@ body{background:#0b1220;color:#e5eaf3}
 .plan-progress-track i{display:block;height:100%;width:0;background:var(--blue);border-radius:10px;transition:width .2s}
 .study-plan{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 .plan-day{display:flex;gap:12px;align-items:flex-start;padding:15px;background:var(--surface,#142238);border:1px solid var(--line);border-radius:11px;min-width:0}
+.plan-day{cursor:pointer;transition:border-color .18s,transform .18s}
+.plan-day:hover,.plan-day:focus-visible{border-color:var(--blue);outline:none;transform:translateY(-1px)}
 .plan-day.done{border-color:#32865f;background:color-mix(in srgb,#16865b 10%,var(--surface,#142238))}
 .plan-day input{width:18px;height:18px;flex:0 0 18px;margin:2px 0 0;accent-color:var(--green);cursor:pointer}
 .plan-day-copy{min-width:0;flex:1}
