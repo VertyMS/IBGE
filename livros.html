@@ -108,7 +108,7 @@ function renderAuthors(){
  const authors=[...window.IBGELibrary.authors].sort((a,b)=>a.name.localeCompare(b.name,"pt-BR",{sensitivity:"base"}));
  authorGrid.replaceChildren();
  authors.forEach(author=>{
-  const card=document.createElement("article");card.className="author-card";card.dataset.search=(author.name+" "+author.description).toLocaleLowerCase("pt-BR");
+  const card=document.createElement("article");card.className="author-card";card.dataset.search=(author.name+" "+author.description+" "+author.books.join(" ")).toLocaleLowerCase("pt-BR");
   const holder=document.createElement("div");holder.className="author-initial";
   const img=document.createElement("img");img.src=fallbackPortrait;img.alt="Retrato de "+author.name;img.loading="lazy";img.decoding="async";holder.append(img);
   const info=document.createElement("div");info.className="author-info";
