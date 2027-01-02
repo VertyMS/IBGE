@@ -115,6 +115,12 @@ def download_public_domain_catalog():
     if not match:
         raise RuntimeError("Não foi possível localizar o mapa localPdfs no catálogo.")
     local_pdfs = library.get("localPdfs", {})
+    state_path = DEST / "search_state.json"
+    try:
+        search_state = json.loads(state_path.read_text(encoding="utf-8"))
+    except (FileNotFoundError, json.JSONDecodeError):
+        search_state = {"checked": []}
+    checked = set(search_state.get("checked", []))
     added_bytes = 0
     added_count = 0
     unavailable = []
@@ -127,6 +133,8 @@ def download_public_domain_catalog():
             existing = local_pdfs.get(key)
             if existing and valid_pdf(ROOT / existing):
                 continue
+            if key in checked:
+                continue
             if added_bytes >= MAX_TOTAL_NEW_BYTES:
                 print("Limite de armazenamento incremental atingido; restante ficará para outra execução.")
                 break
@@ -134,6 +142,7 @@ def download_public_domain_catalog():
                 candidate = google_books_public_pdf(title, author["name"])
                 if not candidate:
                     unavailable.append(author["name"] + " — " + title)
+                    checked.add(key)
                     time.sleep(0.2)
                     continue
                 _, url, matched_title = candidate
@@ -168,6 +177,7 @@ def download_public_domain_catalog():
         encoded = json.dumps(local_pdfs, ensure_ascii=False, indent=2)
         updated = js_text[:match.start(1)] + encoded + js_text[match.end(1):]
         source.write_text(updated, encoding="utf-8")
+    state_path.write_text(json.dumps({"checked": sorted(checked)}, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
     print(f"Catálogo PDF: {len(local_pdfs)} arquivos mapeados; {added_count} novos PDFs ({added_bytes:,} bytes).")
     print(f"Sem PDF integral público encontrado nesta execução: {len(unavailable)} títulos.")
 
