@@ -9,6 +9,7 @@ window.IBGELibrary = {
   "machado-de-assis|Memórias Póstumas de Brás Cubas|pt":"assets/books/machado-de-assis-memorias-postumas.pdf",
   "machado-de-assis|Helena|pt":"assets/books/machado-de-assis-helena.pdf",
   "machado-de-assis|Iaiá Garcia|pt":"assets/books/machado-de-assis-iaia-garcia.pdf",
+  "machado-de-assis|Dom Casmurro|pt":"assets/books/machado-de-assis-dom-casmurro.pdf",
 
 
 
