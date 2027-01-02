@@ -2,36 +2,23 @@
    Links externos são de acervos/catálogos; somente URLs em pdfs são PDFs identificados. */
 window.IBGELibrary = {
  localPdfs: {
-  "machado-de-assis|Histórias sem Data|pt":"assets/books/machado-de-assis-historias-sem-data.pdf",
-  "machado-de-assis|Esaú e Jacó|pt":"assets/books/machado-de-assis-esau-e-jaco.pdf",
-  "machado-de-assis|Papéis Avulsos|pt":"assets/books/machado-de-assis-papeis-avulsos.pdf",
-  "machado-de-assis|Quincas Borba|pt":"assets/books/machado-de-assis-quincas-borba.pdf",
-  "machado-de-assis|Memórias Póstumas de Brás Cubas|pt":"assets/books/machado-de-assis-memorias-postumas.pdf",
-  "machado-de-assis|Helena|pt":"assets/books/machado-de-assis-helena.pdf",
-  "machado-de-assis|Iaiá Garcia|pt":"assets/books/machado-de-assis-iaia-garcia.pdf",
-  "machado-de-assis|Dom Casmurro|pt":"assets/books/machado-de-assis-dom-casmurro.pdf",
-  "jane-austen|Orgulho e Preconceito|en":"assets/books/jane-austen-pride-and-prejudice-en.pdf",
-  "jane-austen|Emma|en":"assets/books/jane-austen-emma-en.pdf",
-  "jane-austen|Razão e Sensibilidade|en":"assets/books/jane-austen-sense-and-sensibility-en.pdf",
-  "jane-austen|Mansfield Park|en":"assets/books/jane-austen-mansfield-park-en.pdf",
-  "friedrich-nietzsche|Assim Falou Zaratustra|en":"assets/books/nietzsche-assim-falou-zaratustra-en.pdf",
-  "platao|A República|en":"assets/books/platao-republica-en.pdf",
-  "nicolau-maquiavel|O Príncipe|en":"assets/books/maquiavel-principe-en.pdf",
-  "miguel-de-cervantes|Dom Quixote|pt":"assets/books/cervantes-dom-quixote-pt.pdf",
-  "william-shakespeare|Hamlet|pt":"assets/books/shakespeare-hamlet-pt.pdf",
-  "fiodor-dostoievski|Crime e Castigo|en":"assets/books/dostoevsky-crime-and-punishment-en.pdf",
-  "immanuel-kant|Crítica da Razão Pura|en":"assets/books/kant-critique-of-pure-reason-en.pdf",
-  "liev-tolstoi|Guerra e Paz|en":"assets/books/tolstoy-war-and-peace-en.pdf",
-  "liev-tolstoi|Anna Kariênina|en":"assets/books/tolstoy-anna-karenina-en.pdf",
-  "santo-agostinho|Confissões|en":"assets/books/augustine-confessions-en.pdf",
-
-
-
-
-
-
-
- },
+  "machado-de-assis|Histórias sem Data|pt": "assets/books/machado-de-assis-historias-sem-data.pdf",
+  "machado-de-assis|Esaú e Jacó|pt": "assets/books/machado-de-assis-esau-e-jaco.pdf",
+  "machado-de-assis|Papéis Avulsos|pt": "assets/books/machado-de-assis-papeis-avulsos.pdf",
+  "machado-de-assis|Quincas Borba|pt": "assets/books/machado-de-assis-quincas-borba.pdf",
+  "machado-de-assis|Memórias Póstumas de Brás Cubas|pt": "assets/books/machado-de-assis-memorias-postumas.pdf",
+  "machado-de-assis|Helena|pt": "assets/books/machado-de-assis-helena.pdf",
+  "machado-de-assis|Iaiá Garcia|pt": "assets/books/machado-de-assis-iaia-garcia.pdf",
+  "machado-de-assis|Dom Casmurro|pt": "assets/books/machado-de-assis-dom-casmurro.pdf",
+  "jane-austen|Orgulho e Preconceito|en": "assets/books/jane-austen-pride-and-prejudice-en.pdf",
+  "jane-austen|Emma|en": "assets/books/jane-austen-emma-en.pdf",
+  "jane-austen|Razão e Sensibilidade|en": "assets/books/jane-austen-sense-and-sensibility-en.pdf",
+  "jane-austen|Mansfield Park|en": "assets/books/jane-austen-mansfield-park-en.pdf",
+  "friedrich-nietzsche|Assim Falou Zaratustra|en": "assets/books/nietzsche-assim-falou-zaratustra-en.pdf",
+  "platao|A República|en": "assets/books/platao-republica-en.pdf",
+  "liev-tolstoi|Anna Kariênina|en": "assets/books/tolstoy-anna-karenina-en.pdf",
+  "santo-agostinho|Confissões|en": "assets/books/augustine-confessions-en.pdf"
+},
  authors: [
  {slug:"clarice-lispector",name:"Clarice Lispector",wiki:"Clarice_Lispector",years:"1920–1977",description:"Romances, contos, crônicas e literatura introspectiva.",biography:"Clarice Lispector (1920–1977), nascida em Tchechelnik, na então Ucrânia, chegou ao Brasil com a família em 1922. De origem judaica, cresceu no Nordeste: viveu em Maceió e passou parte decisiva da infância no Recife, cidade que mais tarde associaria à descoberta de sua vida brasileira. Após a morte da mãe, mudou-se com o pai e as irmãs para o Rio de Janeiro, em 1935. Ainda jovem, começou a escrever e, em 1939, ingressou na Faculdade de Direito. No ano seguinte iniciou sua trajetória na imprensa, trabalhando como repórter e redatora; também publicou contos e colaborou com jornais e revistas ao longo de toda a carreira. Em 1943, casou-se com o diplomata Maury Gurgel Valente e lançou Perto do Coração Selvagem. O romance chamou a atenção pela linguagem ousada, pela narrativa não linear e pela investigação da consciência de sua protagonista; recebeu o Prêmio Graça Aranha em 1944 e estabeleceu Clarice como uma autora de grande originalidade. Durante os anos seguintes, acompanhou o marido em missões diplomáticas e viveu em Nápoles, Berna, Torquay e Washington. Mesmo longe do Brasil, continuou escrevendo, publicou romances e contos e teve dois filhos, Pedro e Paulo. Em 1959, separou-se e voltou ao Rio de Janeiro, onde retomou de forma intensa o trabalho jornalístico, usando também pseudônimos em colunas femininas. Entre seus livros mais conhecidos estão O Lustre, A Cidade Sitiada, Laços de Família, A Legião Estrangeira, A Maçã no Escuro, A Paixão Segundo G.H., Uma Aprendizagem ou o Livro dos Prazeres, Água Viva e A Hora da Estrela. Sua produção inclui ainda crônicas, entrevistas, literatura infantil e textos publicados postumamente, como Um Sopro de Vida. Em sua ficção, acontecimentos cotidianos frequentemente abrem caminho para experiências interiores profundas: suas personagens confrontam desejos, medos, relações familiares, identidade, liberdade e a dificuldade de expressar o que sentem. A escrita alterna introspecção, reflexão filosófica, imagens poéticas e experimentação formal, sem se limitar a uma única escola literária. Em A Hora da Estrela, publicado em 1977, a trajetória de Macabéa também expõe questões de pobreza, desigualdade e invisibilidade social. Clarice morreu no Rio de Janeiro em 9 de dezembro de 1977, um dia antes de completar 57 anos. Hoje é reconhecida como uma das autoras fundamentais da literatura brasileira, com obra traduzida e estudada internacionalmente.",featured:["A Hora da Estrela","A Paixão Segundo G.H.","Laços de Família","Perto do Coração Selvagem","Água Viva"],books:["A Hora da Estrela","A Maçã no Escuro","A Paixão Segundo G.H.","Água Viva","Aprendendo a Viver","A Descoberta do Mundo","A Legião Estrangeira","A Via Crucis do Corpo","Felicidade Clandestina","Laços de Família","Onde Estivestes de Noite","Perto do Coração Selvagem","Um Sopro de Vida","Uma Aprendizagem ou o Livro dos Prazeres"]},
  {slug:"dante-alighieri",name:"Dante Alighieri",wiki:"Dante_Alighieri",years:"1265–1321",description:"Poesia, filosofia e literatura medieval italiana.",biography:"Dante Alighieri (1265–1321) foi poeta, escritor e pensador florentino, considerado uma figura decisiva na formação da literatura italiana. Viveu em meio às disputas políticas de Florença e passou boa parte da vida no exílio. Sua obra combina pensamento filosófico, teologia medieval, poesia e observação da sociedade de seu tempo. A Divina Comédia, dividida em Inferno, Purgatório e Paraíso, acompanha uma jornada alegórica pela condição humana e pela ordem moral e espiritual do universo. Dante escreveu também A Vida Nova, conjunto de poemas e prosas ligado ao amor por Beatriz, além de tratados como Convívio e De Monarchia. Sua escolha do italiano vernáculo, em vez do latim, teve enorme influência cultural.",featured:["A Divina Comédia","A Vida Nova","As Rimas","Convívio","De Monarchia"],books:["A Divina Comédia","A Vida Nova","As Rimas","Convívio","De Monarchia","Éclogas","Epístolas"]},
