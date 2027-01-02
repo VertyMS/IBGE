@@ -27,7 +27,6 @@ window.IBGELibrary = {
 ],
  pdfs: {
   "machado-de-assis|Missa do Galo|pt":"https://livris.com.br/download/missa-do-galo.pdf",
-  "machado-de-assis|Casa Velha|pt":"https://livris.com.br/download/casa-velha.pdf",
   "friedrich-nietzsche|O Anticristo|pt":"https://livris.com.br/download/o-anticristo.pdf",
   "santo-agostinho|A Doutrina Cristã|pt":"https://archivepublicdomain.com/files/2026/12/a-doutrina-crista.pdf",
   "santo-agostinho|A Trindade|pt":"https://archivepublicdomain.com/files/2026/12/a-trindade.pdf",
