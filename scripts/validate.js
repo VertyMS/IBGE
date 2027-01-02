@@ -2,7 +2,7 @@ const fs = require("node:fs");
 const vm = require("node:vm");
 
 const app = fs.readFileSync("assets/app.js", "utf8");
-const html = fs.readFileSync("index.html", "utf8");
+const html = fs.readFileSync("ibge/index.html", "utf8");
 const css = fs.readFileSync("assets/style.css", "utf8");
 const readme = fs.readFileSync("README.md", "utf8");
 
@@ -125,7 +125,7 @@ if (!css.includes(".plan-day") || !css.includes(".exam-day-card")) {
 
 const total = bank.length;
 const inventory = "**" + total + " questões autorais**";
-if (!readme.includes(inventory)) throw new Error("A contagem do banco no README não acompanha o banco real.");
+if (!readme.includes("# HARPe") || !readme.includes("/ibge/")) throw new Error("README não apresenta a plataforma HARPe e sua área IBGE.");
 for (const subject of ["Português", "Matemática", "Conhecimentos Técnicos"]) {
   if (!readme.includes(counts[subject] + " de " + subject)) {
     throw new Error("Inventário do README desatualizado para " + subject + ".");
@@ -193,22 +193,22 @@ for (const [key, relativePath] of localPdfEntries) {
   }
 }
 console.log("PDFs locais verificados:", localPdfEntries.length);
-const libraryPages = ["livros.html", "autor.html", "colecao.html"];
+const libraryPages = ["ibge/livros.html", "ibge/autor.html", "ibge/colecao.html"];
 for (const page of libraryPages) {
   const source = fs.readFileSync(page, "utf8");
   const ids = [...source.matchAll(/\bid="([^"]+)"/g)].map(match => match[1]);
   if (ids.some((id, index) => ids.indexOf(id) !== index)) throw new Error("IDs HTML duplicados em " + page);
-  if (!source.includes("assets/biblioteca.js")) throw new Error("Catálogo não incluído em " + page);
+  if (!source.includes("biblioteca.js")) throw new Error("Catálogo não incluído em " + page);
   const inlineScripts = [...source.matchAll(/<script\b[^>]*>([\s\S]*?)<\/script>/gi)].map(match => match[1]).filter(script => script.trim());
   for (const script of inlineScripts) new Function(script);
 }
-const booksPage = fs.readFileSync("livros.html", "utf8");
+const booksPage = fs.readFileSync("ibge/livros.html", "utf8");
 if (!booksPage.includes('author.books.join(" ")')) throw new Error("A busca da biblioteca não indexa os títulos das obras.");
 if (!booksPage.includes("5 materiais disponíveis") || !booksPage.includes("Edital_03_2026_1a_retificacao.pdf") || !booksPage.includes("Conhecimentos básicos para o 12º Censo")) throw new Error("Materiais oficiais e retificação do edital não estão atualizados.");
 for (const id of ["authorGrid", "authorSearch", "authorCount", "authorEmpty", "materialGrid", "materialSearch", "materialCount", "materialEmpty"]) {
   if (!booksPage.includes('id="' + id + '"')) throw new Error("Elemento da biblioteca ausente: " + id);
 }
-const collectionPage = fs.readFileSync("colecao.html", "utf8");
+const collectionPage = fs.readFileSync("ibge/colecao.html", "utf8");
 if (!collectionPage.includes("assets/covers/manifest.json") || !collectionPage.includes("coverManifest.covers")) {
   throw new Error("A coleção precisa carregar as capas locais do manifesto.");
 }
@@ -256,7 +256,7 @@ if (fs.existsSync(coverManifestPath)) {
   }
   console.log("Mídia local verificada:", localCoverCount, "capas,", localPortraitCount, "retratos | sem capa:", (coverManifest.missing || []).length, "| sem retrato:", (coverManifest.missing_portraits || []).length);
 }
-const authorPage = fs.readFileSync("autor.html", "utf8");
+const authorPage = fs.readFileSync("ibge/autor.html", "utf8");
 if (!authorPage.includes("catalog?.authors?") || !authorPage.includes("img.onerror=null") || !authorPage.includes("data.portraits?.[author.slug]")) {
   throw new Error("O perfil do autor precisa tratar catálogo ausente e usar o retrato local.");
 }
