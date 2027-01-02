@@ -7,6 +7,13 @@ const css = fs.readFileSync("assets/style.css", "utf8");
 const readme = fs.readFileSync("README.md", "utf8");
 
 new Function(app);
+const appDomRefs = [...app.matchAll(/\\$\\(["']([^"']+)["']\\)/g)].map(match => match[1]);
+const optionalAppDomRefs = new Set(["subjectChart"]);
+for (const id of appDomRefs) {
+  if (!html.includes('id="' + id + '"') && !optionalAppDomRefs.has(id)) {
+    throw new Error("O app.js referencia um elemento ausente na área IBGE: " + id);
+  }
+}
 
 const domMarker = "const $=id=>document.getElementById(id);";
 const bankEnd = app.indexOf(domMarker);
@@ -121,6 +128,26 @@ if (!html.includes("31 de janeiro de 2027") || !html.includes("Checklist para o 
 }
 if (!css.includes(".plan-day") || !css.includes(".exam-day-card")) {
   throw new Error("Estilos do plano ou do checklist da prova ausentes.");
+}
+
+const routePages = ["index.html", "livros.html", "autor.html", "colecao.html", "leitor.html", "ibge/index.html"];
+const pathLib = require("node:path");
+for (const page of routePages) {
+  const source = fs.readFileSync(page, "utf8");
+  for (const match of source.matchAll(/href=["']([^"']+)["']/g)) {
+    const href = match[1];
+    if (!href || /^(?:https?:|mailto:|tel:|#|javascript:|data:)/i.test(href)) continue;
+    const target = href.split(/[?#]/)[0];
+    if (!target) continue;
+    const resolved = pathLib.resolve(pathLib.dirname(page), target);
+    if (!fs.existsSync(resolved)) throw new Error("Rota ou recurso interno inexistente em " + page + ": " + href);
+  }
+}
+const readerJs = fs.readFileSync("assets/leitor.js", "utf8");
+const readerHtml = fs.readFileSync("leitor.html", "utf8");
+const readerRefs = [...readerJs.matchAll(/\\$\\(["']([^"']+)["']\\)/g)].map(match => match[1]);
+for (const id of readerRefs) {
+  if (!readerHtml.includes('id="' + id + '"')) throw new Error("O leitor de PDF referencia um controle ausente: " + id);
 }
 
 const total = bank.length;
