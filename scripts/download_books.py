@@ -214,12 +214,18 @@ def wikisource_public_pdf(title, author):
     return None
 
 def download_public_domain_catalog():
+    """Discover additional public-domain PDF files and link to their original hosts.
+
+    PDFs are not copied into the Git repository: the repository is already large.
+    Only Wikisource files explicitly marked as public domain are added as direct links.
+    """
     library = catalog_data()
     source = ROOT / "assets" / "biblioteca.js"
     js_text = source.read_text(encoding="utf-8")
-    match = re.search(r"localPdfs:\s*(\{[\s\S]*?\})\s*,\s*authors:", js_text)
+    match = re.search(r"pdfs:\\s*(\\{[\\s\\S]*?\\})\\s*,\\s*pdfParts:", js_text)
     if not match:
-        raise RuntimeError("Não foi possível localizar o mapa localPdfs no catálogo.")
+        raise RuntimeError("Não foi possível localizar o mapa de PDFs externos no catálogo.")
+    pdf_links = library.get("pdfs", {})
     local_pdfs = library.get("localPdfs", {})
     state_path = DEST / "search_state.json"
     try:
@@ -227,7 +233,6 @@ def download_public_domain_catalog():
     except (FileNotFoundError, json.JSONDecodeError):
         search_state = {"checked": []}
     checked = set(search_state.get("checked", []))
-    added_bytes = 0
     added_count = 0
     unavailable = []
     for author in library.get("authors", []):
@@ -239,53 +244,29 @@ def download_public_domain_catalog():
             existing = local_pdfs.get(key)
             if existing and valid_pdf(ROOT / existing):
                 continue
-            if key in checked:
+            if key in pdf_links or key in checked:
                 continue
-            if added_bytes >= MAX_TOTAL_NEW_BYTES:
-                print("Limite de armazenamento incremental atingido; restante ficará para outra execução.")
-                break
             try:
                 candidate = wikisource_public_pdf(title, author["name"])
-                if not candidate:
+                if candidate:
+                    source_type, url, matched_title = candidate
+                    pdf_links[key] = url
+                    added_count += 1
+                    print(f"PDF público encontrado e vinculado (sem cópia no repositório): {author['name']} — {title}: {matched_title}")
+                else:
                     unavailable.append(author["name"] + " — " + title)
-                    checked.add(key)
-                    time.sleep(0.5)
-                    continue
-                source_type, url, matched_title = candidate
-                request = Request(url, headers={"User-Agent": "HARPe-Library/1.0 (public-domain educational archive)", "Accept": "application/pdf,*/*"})
-                with urlopen(request, timeout=180) as response:
-                    data = response.read(MAX_BYTES + 1)
-                if len(data) > MAX_BYTES or len(data) < 1024 or not data.startswith(b"%PDF-") or b"%%EOF" not in data[-2048:]:
-                    print("  PDF ignorado por tamanho/formato inválido:", matched_title)
-                    continue
-                if added_bytes + len(data) > MAX_TOTAL_NEW_BYTES:
-                    print("  PDF excederia o limite incremental:", matched_title)
-                    continue
-                filename = slug + "-" + slug_title(title) + "-pt.pdf"
-                target = DEST / filename
-                DEST.mkdir(parents=True, exist_ok=True)
-                temporary = target.with_suffix(".pdf.part")
-                temporary.write_bytes(data)
-                temporary.replace(target)
-                if not valid_pdf(target):
-                    target.unlink(missing_ok=True)
-                    continue
-                local_pdfs[key] = "assets/books/" + filename
-                added_bytes += len(data)
-                added_count += 1
-                print(f"PDF público hospedado ({source_type}): {author['name']} — {title} ({len(data):,} bytes)")
+                checked.add(key)
                 time.sleep(0.5)
             except Exception as exc:
-                print(f"  Busca/download não concluído: {author['name']} — {title}: {exc}")
-                unavailable.append(author["name"] + " — " + title)
-                time.sleep(0.5)
+                print(f"  Busca não concluída; será tentada novamente: {author['name']} — {title}: {exc}")
+                time.sleep(1)
     if added_count:
-        encoded = json.dumps(local_pdfs, ensure_ascii=False, indent=2)
+        encoded = json.dumps(pdf_links, ensure_ascii=False, indent=2)
         updated = js_text[:match.start(1)] + encoded + js_text[match.end(1):]
         source.write_text(updated, encoding="utf-8")
-    state_path.write_text(json.dumps({"checked": sorted(checked)}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"Catálogo PDF: {len(local_pdfs)} arquivos mapeados; {added_count} novos PDFs ({added_bytes:,} bytes).")
-    print(f"Sem PDF integral público encontrado nesta execução: {len(unavailable)} títulos.")
+    state_path.write_text(json.dumps({"checked": sorted(checked)}, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    print(f"Catálogo PDF: {len(pdf_links)} links externos; {added_count} novos links públicos.")
+    print(f"Sem PDF público correspondente no Wikisource nesta execução: {len(unavailable)} títulos.")
 
 if __name__ == "__main__":
     DEST.mkdir(parents=True, exist_ok=True)
