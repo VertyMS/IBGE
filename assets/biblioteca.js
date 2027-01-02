@@ -91,6 +91,12 @@ window.IBGELibrary = {
   "william-shakespeare|Hamlet|pt":"https://pt.wikisource.org/wiki/Special:Redirect/file/Hamlet_-_drama_em_cinco_actos.pdf",
   "william-shakespeare|Rei Lear|pt":"https://pt.wikisource.org/wiki/Special:Redirect/file/William_Shakespeare_-_Rei_Lear_(trad._Domingos_Ramos,_1919).pdf"
  },
+ pdfParts: {
+  "santo-agostinho|A Cidade de Deus|pt":[
+   {label:"PDF Português · Volume I",url:"https://archivepublicdomain.com/files/2026/09/cidade-de-deus.pdf"},
+   {label:"PDF Português · Volume II",url:"https://archivepublicdomain.com/files/2026/09/cidade-de-deus-vol-ii.pdf"}
+  ]
+ },
  editions: {
   "jane-austen|Orgulho e Preconceito|en":"https://www.gutenberg.org/ebooks/1342",
   
