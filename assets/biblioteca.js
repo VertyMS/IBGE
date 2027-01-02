@@ -20,12 +20,9 @@ window.IBGELibrary = {
   "miguel-de-cervantes|Dom Quixote|pt":"assets/books/cervantes-dom-quixote-pt.pdf",
   "william-shakespeare|Hamlet|pt":"assets/books/shakespeare-hamlet-pt.pdf",
   "fiodor-dostoievski|Crime e Castigo|en":"assets/books/dostoevsky-crime-and-punishment-en.pdf",
-  "friedrich-nietzsche|Assim Falou Zaratustra|en":"assets/books/nietzsche-thus-spoke-zarathustra-en.pdf",
   "immanuel-kant|Crítica da Razão Pura|en":"assets/books/kant-critique-of-pure-reason-en.pdf",
   "liev-tolstoi|Guerra e Paz|en":"assets/books/tolstoy-war-and-peace-en.pdf",
   "liev-tolstoi|Anna Kariênina|en":"assets/books/tolstoy-anna-karenina-en.pdf",
-  "nicolau-maquiavel|O Príncipe|en":"assets/books/machiavelli-the-prince-en.pdf",
-  "platao|A República|en":"assets/books/plato-republic-en.pdf",
   "santo-agostinho|Confissões|en":"assets/books/augustine-confessions-en.pdf",
 
 
