@@ -7,6 +7,7 @@ thumbnail is stored locally under assets/covers and indexed in manifest.json.
 from __future__ import annotations
 
 import difflib
+import copy
 import hashlib
 import json
 import mimetypes
@@ -183,6 +184,7 @@ def main():
         manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
     else:
         manifest = {"version": 2, "generated_at": None, "covers": {}, "portraits": {}, "missing": [], "missing_portraits": []}
+    original_manifest = copy.deepcopy(manifest)
     covers = manifest.setdefault("covers", {})
     portraits = manifest.setdefault("portraits", {})
     missing_portraits = []
@@ -265,11 +267,19 @@ def main():
             # Be polite to public catalog APIs.
             time.sleep(0.15)
 
-    manifest["generated_at"] = datetime.now(timezone.utc).isoformat()
     manifest["version"] = 2
     manifest["missing"] = missing
     manifest["missing_portraits"] = missing_portraits
-    MANIFEST.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    old_compare = copy.deepcopy(original_manifest)
+    new_compare = copy.deepcopy(manifest)
+    old_compare.pop("generated_at", None)
+    new_compare.pop("generated_at", None)
+    if new_compare != old_compare:
+        manifest["generated_at"] = datetime.now(timezone.utc).isoformat()
+        MANIFEST.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        print("Cover manifest updated.")
+    else:
+        print("Cover manifest unchanged; no commit needed.")
     found = sum(len(items) for items in covers.values())
     print(f"Cover manifest complete: {found}/{total} local covers; {downloaded} downloaded, {skipped} reused, {len(missing)} missing.")
     expected = sum(len(author.get("books", [])) for author in library["authors"])
