@@ -1,74 +1,89 @@
 <!doctype html>
-<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#344640"><title>Coleção de obras | Biblioteca IBGE Aprovação"><link rel="stylesheet" href="assets/style.css?v=20270102-biblioteca-revisao"><style>
-body{background:#f1eee6;color:#34342f}.topbar{background:#f7f4ec;border-color:#ddd8cc}.brand{color:#343b3a}.topbar nav a{color:#59645f}.wrap{max-width:1040px;margin:34px auto;padding:0 22px}.hero{background:#344640;color:#f6f3eb;padding:34px;border-radius:16px}.hero p{color:#e0e4dc;line-height:1.65}.eyebrow{color:#c4d1c6;font-size:11px;font-weight:800;letter-spacing:1.5px}.hero h1{font-size:clamp(28px,5vw,44px);margin:10px 0}.tools{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0}.search{flex:1;min-width:220px;padding:13px;border:1px solid #d8d2c5;border-radius:9px;background:#faf8f2;font:inherit}.back{color:#496257;font-weight:700;text-decoration:none}.books{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.book{background:#faf8f2;border:1px solid #ded9ce;border-radius:12px;padding:17px}.book h3{font-size:15px;margin:0 0 12px}.actions{display:flex;gap:8px;flex-wrap:wrap}.actions a{font-size:12px;font-weight:750;color:#496257;background:#e9ece4;padding:9px 11px;border-radius:7px;text-decoration:none}.actions a:hover{background:#dce4d9}.note{background:#e8e5dc;color:#5f6259;padding:16px 18px;border-radius:10px;font-size:12px;line-height:1.65;margin:22px 0}.empty{display:none;color:#6e7068;padding:24px}@media(max-width:650px){.books{grid-template-columns:1fr}.hero{padding:25px}}
-</style><style>.book{display:flex;flex-direction:column;gap:12px}.book h3{margin:0}.book-title{color:#344640;text-decoration:none;border-bottom:1px solid #cbd4c8;align-self:flex-start;font-size:16px;font-weight:800}.book-title:hover{color:#52685e}.book-meta{font-size:11px;color:#74776e;line-height:1.5}.actions{margin-top:auto}.actions a{display:inline-flex;align-items:center;gap:5px}.actions a.pdf-link{background:#52685e;color:#fff}.actions a.pdf-link:hover{background:#40564c}.actions a.unavailable{opacity:.85}@media(max-width:650px){.tools{gap:9px}.book{padding:15px}}</style></head><body><header class="topbar"><a class="brand" href="index.html"><span class="brand-mark">I</span><span>IBGE <b>Aprovação</b></span></a><nav><a href="index.html#trilhas">Matérias</a><a href="index.html#plano">Plano 30 dias</a><a href="livros.html">Biblioteca</a></nav><button id="menuBtn" class="menu-btn" aria-label="Abrir menu">☰</button></header>
-<script src="assets/biblioteca.js?v=20270102-bios3"></script><main class="wrap"><a class="back" href="livros.html">← Voltar à biblioteca</a><section class="hero"><span class="eyebrow">COLEÇÃO DE OBRAS</span><h1 id="authorName">Autor</h1><p id="authorDescription">Obras conhecidas e textos importantes reunidos em uma coleção. Use os links para localizar edições digitais em bibliotecas e acervos.</p></section>
-<div class="tools"><input id="filter" class="search" type="search" placeholder="Filtrar títulos desta coleção..." aria-label="Filtrar títulos"><span id="total" class="trust-note"></span></div><section id="books" class="books"></section><p id="empty" class="empty">Nenhum título encontrado.</p>
-<div class="note"><b>Transparência das edições:</b> quando existe um PDF digitalizado em acervo público, o cartão informa isso claramente. Quando não foi possível confirmar um PDF gratuito e autorizado, os botões levam a catálogos e edições digitais legais — não a pesquisas genéricas nem a cópias não autorizadas. Obras de autores ainda protegidos por direitos autorais podem exigir compra, empréstimo ou acesso institucional. Heráclito e Parmênides são apresentados por fragmentos e testemunhos preservados por outros escritores, não como livros completos sobreviventes.</div></main>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#344640">
+<meta name="description" content="Obras essenciais e coleção completa de autores da Biblioteca IBGE Aprovação.">
+<title>Coleção de obras | Biblioteca IBGE Aprovação</title>
+<link rel="stylesheet" href="assets/style.css?v=20270102-biblioteca-revisao">
+<style>
+:root{color-scheme:light}
+body{background:#f1eee6;color:#34342f}
+.topbar{background:#f7f4ec;border-color:#ddd8cc}.brand{color:#343b3a}.topbar nav a{color:#59645f}
+.collection-wrap{max-width:1080px;margin:34px auto;padding:0 22px 50px}
+.back{display:inline-block;color:#496257;font-weight:750;text-decoration:none;margin-bottom:18px}
+.hero{background:#344640;color:#f6f3eb;border-radius:17px;padding:clamp(25px,5vw,42px)}
+.eyebrow{font-size:10px;letter-spacing:1.5px;font-weight:850;color:#c4d1c6}
+.hero h1{font-size:clamp(28px,5vw,44px);margin:10px 0}.hero p{max-width:780px;line-height:1.75;color:#e0e4dc;margin:0}
+.summary{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.pill{background:#ffffff18;border:1px solid #ffffff26;border-radius:30px;padding:7px 11px;font-size:11px;font-weight:750}
+.toolbar{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:24px 0 18px}
+.search{width:min(100%,420px);padding:13px 15px;border:1px solid #d8d2c5;border-radius:9px;background:#faf8f2;color:#34342f;font:inherit}
+.section-heading{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:28px 0 13px}.section-heading h2{margin:0;color:#344640;font-size:21px}.section-heading p{margin:0;color:#77796f;font-size:12px}
+.books{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.book{background:#faf8f2;border:1px solid #ded9ce;border-radius:12px;padding:17px;display:flex;flex-direction:column;gap:10px;min-height:145px}
+.book.featured{border-color:#bdc9bb;box-shadow:0 4px 14px #3446400b}
+.book h3{font-size:15px;line-height:1.4;margin:0;color:#344640}.book .author-note{font-size:11px;color:#74776e;line-height:1.5}
+.book-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto}.book-actions a{font-size:11px;font-weight:800;text-decoration:none;background:#e9ece4;color:#496257;border-radius:7px;padding:9px 10px}
+.book-actions a.pdf{background:#52685e;color:#fff}.book-actions a:hover{filter:brightness(.96)}
+.note{margin-top:24px;padding:16px 18px;background:#e8e5dc;border-radius:10px;color:#5f6259;font-size:12px;line-height:1.65}
+.empty{display:none;padding:22px;color:#6e7068;background:#faf8f2;border-radius:10px}
+@media(max-width:650px){.books{grid-template-columns:1fr}.toolbar{align-items:stretch;flex-direction:column}.search{width:100%}.section-heading{align-items:start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header class="topbar"><a class="brand" href="index.html"><span class="brand-mark">I</span><span>IBGE <b>Aprovação</b></span></a><nav><a href="index.html#trilhas">Matérias</a><a href="index.html#plano">Plano 30 dias</a><a href="index.html#provas">Simulados</a><a href="livros.html" aria-current="page">Biblioteca</a></nav><button id="menuBtn" class="menu-btn" aria-label="Abrir menu">☰</button></header>
+<main class="collection-wrap">
+<a class="back" href="livros.html">← Voltar à Biblioteca</a>
+<section class="hero"><span class="eyebrow">ESTANTE DO AUTOR</span><h1 id="authorName">Carregando coleção…</h1><p id="authorBio">Preparando a seleção de obras prioritárias e a coleção completa.</p><div class="summary"><span class="pill" id="featuredCount"></span><span class="pill" id="allCount"></span></div></section>
+<div class="toolbar"><input id="filter" class="search" type="search" placeholder="Buscar um livro nesta coleção…" aria-label="Buscar livro"><span id="resultCount" class="trust-note"></span></div>
+<section id="featuredSection"><div class="section-heading"><h2>Obras prioritárias</h2><p>Comece pelos títulos mais representativos.</p></div><div class="books" id="featuredBooks"></div></section>
+<section id="otherSection"><div class="section-heading"><h2>Outras obras do autor</h2><p>Lista complementar em ordem alfabética.</p></div><div class="books" id="otherBooks"></div></section>
+<p id="empty" class="empty">Nenhuma obra corresponde à busca.</p>
+<div class="note"><b>Sobre os arquivos:</b> cada obra oferece acesso a catálogos de edições em português e inglês. Quando um PDF público específico foi confirmado, o botão informa isso; nos demais casos, o link abre um catálogo para localizar uma edição legal. A disponibilidade depende dos direitos autorais e do acervo.</div>
+</main>
+<script src="assets/biblioteca.js?v=20270102-prioridades1"></script>
 <script>
 (function(){
- const fail=(message)=>{
-  document.getElementById("authorName").textContent="Não foi possível carregar a coleção";
-  document.getElementById("authorDescription").textContent=message;
-  document.getElementById("books").innerHTML='<p>O catálogo não foi carregado corretamente. <a href="livros.html">Voltar à Biblioteca</a> e tentar novamente.</p>';
-  document.getElementById("total").textContent="";
-  document.getElementById("empty").style.display="none";
- };
+ const byId=id=>document.getElementById(id);
+ const fail=message=>{byId("authorName").textContent="Coleção indisponível";byId("authorBio").textContent=message;byId("featuredBooks").textContent="Não foi possível carregar o catálogo. Volte à Biblioteca e tente novamente.";byId("featuredSection").hidden=true;byId("otherSection").hidden=true;};
  try{
   const catalog=window.IBGELibrary;
-  if(!catalog || !Array.isArray(catalog.authors)) throw new Error("O arquivo do catálogo não foi carregado. Atualize a página com Ctrl+F5.");
-  const params=new URLSearchParams(window.location.search);
-  const slug=(params.get("autor")||"").trim().toLowerCase();
-  const author=catalog.authors.find(x=>String(x.slug||"").trim().toLowerCase()===slug);
-  const name=author?author.name:"Coleção não encontrada";
-  document.title=name+" | Coleção de obras";
-  document.getElementById("authorName").textContent=name;
-  const root=document.getElementById("books"),filter=document.getElementById("filter");
-  const pdfs=catalog.pdfs||{}, editions=catalog.editions||{};
-  const encode=q=>encodeURIComponent(q);
-  function editionUrl(title,lang){
-   const key=slug+"|"+title+"|"+lang;
-   if(pdfs[key])return pdfs[key];
-   if(editions[key])return editions[key];
-   return "https://books.google.com/books?lr="+(lang==="pt"?"lang_pt":"lang_en")+"&q="+encode(title+" "+name);
+  if(!catalog||!Array.isArray(catalog.authors))throw new Error("O catálogo de livros não carregou. Atualize a página e tente novamente.");
+  const slug=(new URLSearchParams(location.search).get("autor")||"").trim().toLocaleLowerCase("pt-BR");
+  const author=catalog.authors.find(item=>String(item.slug||"").trim().toLocaleLowerCase("pt-BR")===slug);
+  if(!author)throw new Error("Autor não encontrado. Volte à Biblioteca e escolha um nome da lista.");
+  const featured=(author.featured||[]).filter(title=>author.books.includes(title));
+  const others=author.books.filter(title=>!featured.includes(title)).sort((a,b)=>a.localeCompare(b,"pt-BR",{sensitivity:"base"}));
+  byId("authorName").textContent=author.name;
+  document.title=author.name+" | Coleção de obras";
+  byId("authorBio").textContent=author.biography||author.description||"Obras selecionadas deste autor.";
+  byId("featuredCount").textContent=featured.length+" obras prioritárias";
+  byId("allCount").textContent=author.books.length+" obras no catálogo";
+  const pdfs=catalog.pdfs||{},editions=catalog.editions||{};
+  const google=(title,lang)=>"https://books.google.com/books?lr="+(lang==="pt"?"lang_pt":"lang_en")+"&q="+encodeURIComponent(title+" "+author.name);
+  const url=(title,lang)=>pdfs[author.slug+"|"+title+"|"+lang]||editions[author.slug+"|"+title+"|"+lang]||google(title,lang);
+  function makeCard(title,isFeatured){
+   const card=document.createElement("article");card.className="book"+(isFeatured?" featured":"");
+   const h=document.createElement("h3");h.textContent=title;
+   const note=document.createElement("div");note.className="author-note";note.textContent="Edições e formatos disponíveis nos catálogos indicados.";
+   const actions=document.createElement("div");actions.className="book-actions";
+   [["Português","pt"],["English","en"]].forEach(([label,lang])=>{const a=document.createElement("a");const key=author.slug+"|"+title+"|"+lang;a.href=url(title,lang);a.target="_blank";a.rel="noopener";a.textContent=(pdfs[key]?"PDF ":"Edição ")+label+" ↗";if(pdfs[key])a.className="pdf";actions.append(a)});
+   card.append(h,note,actions);return card;
   }
   function render(){
-   const q=filter.value.trim().toLocaleLowerCase("pt-BR");root.replaceChildren();let count=0;
-   if(author && Array.isArray(author.books)){
-    [...author.books].sort((a,b)=>a.localeCompare(b,"pt-BR",{sensitivity:"base"})).filter(title=>title.toLocaleLowerCase("pt-BR").includes(q)).forEach(title=>{
-     count++;const card=document.createElement("article");card.className="book";
-     const titleLink=document.createElement("a");titleLink.className="book-title";titleLink.href=editionUrl(title,"pt");titleLink.target="_blank";titleLink.rel="noopener";titleLink.textContent=title+" ↗";
-     const meta=document.createElement("div");meta.className="book-meta";
-     const ptKey=slug+"|"+title+"|pt",enKey=slug+"|"+title+"|en";
-     const hasPtPdf=Boolean(pdfs[ptKey]),hasEnPdf=Boolean(pdfs[enKey]);
-     const hasPtEdition=Boolean(editions[ptKey]),hasEnEdition=Boolean(editions[enKey]);
-     meta.textContent=(hasPtPdf||hasEnPdf)?"PDF digitalizado localizado em acervo público.":(hasPtEdition||hasEnEdition)?"Edição digital identificada; consulte o formato disponível.":"PDF gratuito não confirmado para esta edição; os links levam a catálogos.";
-     const actions=document.createElement("div");actions.className="actions";
-     function addLink(label,url,isPdf){const a=document.createElement("a");a.href=url;a.target="_blank";a.rel="noopener";a.textContent=label+" ↗";if(isPdf)a.classList.add("pdf-link");actions.append(a)}
-     addLink(hasPtPdf?"PDF em português":"Edição / catálogo PT-BR",editionUrl(title,"pt"),hasPtPdf);
-     addLink(hasEnPdf?"PDF in English":"English edition / catalogue",editionUrl(title,"en"),hasEnPdf);
-     card.append(titleLink,meta,actions);root.append(card);
-    });
-   }
-   document.getElementById("total").textContent=count+" obras listadas";
-   document.getElementById("empty").style.display=count?"none":"block";
+   const q=byId("filter").value.trim().toLocaleLowerCase("pt-BR");
+   const shownFeatured=featured.filter(t=>t.toLocaleLowerCase("pt-BR").includes(q));
+   const shownOthers=others.filter(t=>t.toLocaleLowerCase("pt-BR").includes(q));
+   byId("featuredBooks").replaceChildren(...shownFeatured.map(t=>makeCard(t,true)));
+   byId("otherBooks").replaceChildren(...shownOthers.map(t=>makeCard(t,false)));
+   byId("featuredSection").hidden=!shownFeatured.length;
+   byId("otherSection").hidden=!shownOthers.length;
+   byId("empty").style.display=shownFeatured.length+shownOthers.length?"none":"block";
+   byId("resultCount").textContent=(shownFeatured.length+shownOthers.length)+" de "+author.books.length+" obras";
   }
-  if(!author){
-   document.getElementById("authorName").textContent="Coleção não encontrada";
-   document.getElementById("authorDescription").textContent="Não foi possível localizar este autor no catálogo.";
-   root.innerHTML='<p>Confira o endereço ou <a href="livros.html">volte à Biblioteca e escolha um autor.</a></p>';
-   document.getElementById("total").textContent="";
-   document.getElementById("empty").style.display="none";
-  }else{
-   document.getElementById("authorDescription").textContent=(author.biography||author.description||"") + " Obras listadas em ordem alfabética; a disponibilidade de PDF depende da edição e dos direitos autorais.";
-   filter.addEventListener("input",render);
-   render();
-  }
-  const menu=document.getElementById("menuBtn");
-  if(menu)menu.addEventListener("click",()=>document.querySelector(".topbar nav")?.classList.toggle("open"));
- }catch(error){
-  console.error("Erro ao montar a coleção:",error);
-  fail(error && error.message ? error.message : "Ocorreu um erro inesperado ao montar a lista.");
- }
+  byId("filter").addEventListener("input",render);render();
+  byId("menuBtn")?.addEventListener("click",()=>document.querySelector(".topbar nav")?.classList.toggle("open"));
+ }catch(error){console.error("Falha ao abrir coleção:",error);fail(error.message||"Erro inesperado.");}
 })();
-</script></body></html>
+</script>
+</body></html>
