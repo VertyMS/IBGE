@@ -7,7 +7,7 @@ const css = fs.readFileSync("assets/style.css", "utf8");
 const readme = fs.readFileSync("README.md", "utf8");
 
 new Function(app);
-const appDomRefs = [...app.matchAll(/\\$\\(["']([^"']+)["']\\)/g)].map(match => match[1]);
+const appDomRefs = [...app.matchAll(/\$\(["']([^"']+)["']\)/g)].map(match => match[1]);
 const optionalAppDomRefs = new Set(["subjectChart"]);
 for (const id of appDomRefs) {
   if (!html.includes('id="' + id + '"') && !optionalAppDomRefs.has(id)) {
@@ -145,7 +145,7 @@ for (const page of routePages) {
 }
 const readerJs = fs.readFileSync("assets/leitor.js", "utf8");
 const readerHtml = fs.readFileSync("leitor.html", "utf8");
-const readerRefs = [...readerJs.matchAll(/\\$\\(["']([^"']+)["']\\)/g)].map(match => match[1]);
+const readerRefs = [...readerJs.matchAll(/\$\(["']([^"']+)["']\)/g)].map(match => match[1]);
 for (const id of readerRefs) {
   if (!readerHtml.includes('id="' + id + '"')) throw new Error("O leitor de PDF referencia um controle ausente: " + id);
 }
