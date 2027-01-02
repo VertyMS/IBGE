@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated_at": "2027-01-02T14:38:48.388712+00:00",
+  "generated_at": "2027-01-02T14:41:26.565625+00:00",
   "covers": {
     "clarice-lispector": {
       "A Hora da Estrela": {
@@ -2223,36 +2223,6 @@
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/LewisCarrollSelfPhoto.jpg/330px-LewisCarrollSelfPhoto.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "page": "Lewis_Carroll"
     },
-    "lima-barreto": {
-      "path": "assets/covers/lima-barreto-892e76f9b4a7.svg",
-      "provider": "IBGE Aprovação — retrato ilustrativo",
-      "generated": true
-    },
-    "mark-twain": {
-      "path": "assets/covers/mark-twain-68495b1c42b8.svg",
-      "provider": "IBGE Aprovação — retrato ilustrativo",
-      "generated": true
-    },
-    "mary-shelley": {
-      "path": "assets/covers/mary-shelley-9a6630b31608.svg",
-      "provider": "IBGE Aprovação — retrato ilustrativo",
-      "generated": true
-    },
-    "monteiro-lobato": {
-      "path": "assets/covers/monteiro-lobato-055cf32323e4.svg",
-      "provider": "IBGE Aprovação — retrato ilustrativo",
-      "generated": true
-    },
-    "oscar-wilde": {
-      "path": "assets/covers/oscar-wilde-b17d31ede06c.svg",
-      "provider": "IBGE Aprovação — retrato ilustrativo",
-      "generated": true
-    },
-    "raul-pompeia": {
-      "path": "assets/covers/raul-pompeia-9b713666fecf.svg",
-      "provider": "IBGE Aprovação — retrato ilustrativo",
-      "generated": true
-    },
     "victor-hugo": {
       "path": "assets/covers/victor-hugo-4a4f383a5eab.jpg",
       "provider": "Wikipedia",
@@ -2264,489 +2234,54 @@
       "provider": "Wikipedia",
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Jules_Verne_by_%C3%89tienne_Carjat.jpg/330px-Jules_Verne_by_%C3%89tienne_Carjat.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "page": "Jules_Verne"
+    },
+    "lima-barreto": {
+      "path": "assets/covers/lima-barreto-892e76f9b4a7.svg",
+      "provider": "IBGE Aprovação — retrato ilustrativo",
+      "generated": true
+    },
+    "mark-twain": {
+      "path": "assets/covers/mark-twain-bcb9bdc98cbb.jpg",
+      "provider": "Wikipedia",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Mark_Twain_by_AF_Bradley_%28cropped_2%29.jpg/330px-Mark_Twain_by_AF_Bradley_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "page": "Mark_Twain"
+    },
+    "mary-shelley": {
+      "path": "assets/covers/mary-shelley-6cf7910052ac.jpg",
+      "provider": "Wikipedia",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Mary_Wollstonecraft_Shelley_Rothwell.tif/lossy-page1-330px-Mary_Wollstonecraft_Shelley_Rothwell.tif.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "page": "Mary_Shelley"
+    },
+    "monteiro-lobato": {
+      "path": "assets/covers/monteiro-lobato-d514f9fe8f40.jpg",
+      "provider": "Wikipedia",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Monteiro_Lobato.jpg/330px-Monteiro_Lobato.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "page": "Monteiro_Lobato"
+    },
+    "oscar-wilde": {
+      "path": "assets/covers/oscar-wilde-400a61d87b0b.jpg",
+      "provider": "Wikipedia",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Oscar_Wilde_by_Napoleon_Sarony._Three-quarter-length_photograph%2C_seated_%28cropped%29.jpg/330px-Oscar_Wilde_by_Napoleon_Sarony._Three-quarter-length_photograph%2C_seated_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "page": "Oscar_Wilde"
+    },
+    "raul-pompeia": {
+      "path": "assets/covers/raul-pompeia-9b713666fecf.svg",
+      "provider": "IBGE Aprovação — retrato ilustrativo",
+      "generated": true
     }
   },
-  "missing": [
-    {
-      "author": "Aluísio Azevedo",
-      "slug": "aluisio-azevedo",
-      "title": "Casa de Pensão",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Aluísio Azevedo",
-      "slug": "aluisio-azevedo",
-      "title": "O Coruja",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Aluísio Azevedo",
-      "slug": "aluisio-azevedo",
-      "title": "O Cortiço",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Aluísio Azevedo",
-      "slug": "aluisio-azevedo",
-      "title": "O Homem",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Aluísio Azevedo",
-      "slug": "aluisio-azevedo",
-      "title": "O Mulato",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Álvares de Azevedo",
-      "slug": "alvares-de-azevedo",
-      "title": "Lira dos Vinte Anos",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Álvares de Azevedo",
-      "slug": "alvares-de-azevedo",
-      "title": "Macário",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Álvares de Azevedo",
-      "slug": "alvares-de-azevedo",
-      "title": "Noite na Taverna",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Álvares de Azevedo",
-      "slug": "alvares-de-azevedo",
-      "title": "O Conde Lopo",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Arthur Conan Doyle",
-      "slug": "arthur-conan-doyle",
-      "title": "As Aventuras de Sherlock Holmes",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Arthur Conan Doyle",
-      "slug": "arthur-conan-doyle",
-      "title": "O Cão dos Baskerville",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Arthur Conan Doyle",
-      "slug": "arthur-conan-doyle",
-      "title": "O Signo dos Quatro",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Arthur Conan Doyle",
-      "slug": "arthur-conan-doyle",
-      "title": "Um Estudo em Vermelho",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Alexandre Dumas",
-      "slug": "alexandre-dumas",
-      "title": "O Conde de Monte Cristo",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Alexandre Dumas",
-      "slug": "alexandre-dumas",
-      "title": "O Homem da Máscara de Ferro",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Alexandre Dumas",
-      "slug": "alexandre-dumas",
-      "title": "Os Três Mosqueteiros",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Alexandre Dumas",
-      "slug": "alexandre-dumas",
-      "title": "Vinte Anos Depois",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Castro Alves",
-      "slug": "castro-alves",
-      "title": "A Cachoeira de Paulo Afonso",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Castro Alves",
-      "slug": "castro-alves",
-      "title": "Espumas Flutuantes",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Castro Alves",
-      "slug": "castro-alves",
-      "title": "Gonzaga, ou a Revolução de Minas",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Castro Alves",
-      "slug": "castro-alves",
-      "title": "Os Escravos",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Charles Dickens",
-      "slug": "charles-dickens",
-      "title": "David Copperfield",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Charles Dickens",
-      "slug": "charles-dickens",
-      "title": "Grandes Esperanças",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Charles Dickens",
-      "slug": "charles-dickens",
-      "title": "Oliver Twist",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Charles Dickens",
-      "slug": "charles-dickens",
-      "title": "Um Conto de Duas Cidades",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Charles Dickens",
-      "slug": "charles-dickens",
-      "title": "Um Conto de Natal",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Edgar Allan Poe",
-      "slug": "edgar-allan-poe",
-      "title": "A Queda da Casa de Usher",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Edgar Allan Poe",
-      "slug": "edgar-allan-poe",
-      "title": "Contos de Mistério e Imaginação",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Edgar Allan Poe",
-      "slug": "edgar-allan-poe",
-      "title": "O Coração Delator",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Edgar Allan Poe",
-      "slug": "edgar-allan-poe",
-      "title": "O Corvo",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Euclides da Cunha",
-      "slug": "euclides-da-cunha",
-      "title": "À Margem da História",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Euclides da Cunha",
-      "slug": "euclides-da-cunha",
-      "title": "Contrastes e Confrontos",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Euclides da Cunha",
-      "slug": "euclides-da-cunha",
-      "title": "Os Sertões",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "José de Alencar",
-      "slug": "jose-de-alencar",
-      "title": "Iracema",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "José de Alencar",
-      "slug": "jose-de-alencar",
-      "title": "Lucíola",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "José de Alencar",
-      "slug": "jose-de-alencar",
-      "title": "O Guarani",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "José de Alencar",
-      "slug": "jose-de-alencar",
-      "title": "Senhora",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "José de Alencar",
-      "slug": "jose-de-alencar",
-      "title": "Ubirajara",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Lewis Carroll",
-      "slug": "lewis-carroll",
-      "title": "A Caça ao Snark",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Lewis Carroll",
-      "slug": "lewis-carroll",
-      "title": "Através do Espelho",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Lewis Carroll",
-      "slug": "lewis-carroll",
-      "title": "Alice no País das Maravilhas",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Lewis Carroll",
-      "slug": "lewis-carroll",
-      "title": "Sylvie e Bruno",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Lima Barreto",
-      "slug": "lima-barreto",
-      "title": "Clara dos Anjos",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Lima Barreto",
-      "slug": "lima-barreto",
-      "title": "Numa e a Ninfa",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Lima Barreto",
-      "slug": "lima-barreto",
-      "title": "Os Bruzundangas",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Lima Barreto",
-      "slug": "lima-barreto",
-      "title": "Recordações do Escrivão Isaías Caminha",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Lima Barreto",
-      "slug": "lima-barreto",
-      "title": "Triste Fim de Policarpo Quaresma",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Mark Twain",
-      "slug": "mark-twain",
-      "title": "As Aventuras de Huckleberry Finn",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Mark Twain",
-      "slug": "mark-twain",
-      "title": "As Aventuras de Tom Sawyer",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Mark Twain",
-      "slug": "mark-twain",
-      "title": "O Príncipe e o Mendigo",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Mark Twain",
-      "slug": "mark-twain",
-      "title": "Um Ianque na Corte do Rei Artur",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Mary Shelley",
-      "slug": "mary-shelley",
-      "title": "Frankenstein",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Mary Shelley",
-      "slug": "mary-shelley",
-      "title": "Mathilda",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Mary Shelley",
-      "slug": "mary-shelley",
-      "title": "O Último Homem",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Mary Shelley",
-      "slug": "mary-shelley",
-      "title": "Valperga",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Monteiro Lobato",
-      "slug": "monteiro-lobato",
-      "title": "Cidades Mortas",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Monteiro Lobato",
-      "slug": "monteiro-lobato",
-      "title": "Negrinha",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Monteiro Lobato",
-      "slug": "monteiro-lobato",
-      "title": "O Picapau Amarelo",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Monteiro Lobato",
-      "slug": "monteiro-lobato",
-      "title": "Reinações de Narizinho",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Monteiro Lobato",
-      "slug": "monteiro-lobato",
-      "title": "Urupês",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Oscar Wilde",
-      "slug": "oscar-wilde",
-      "title": "A Importância de Ser Prudente",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Oscar Wilde",
-      "slug": "oscar-wilde",
-      "title": "De Profundis",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Oscar Wilde",
-      "slug": "oscar-wilde",
-      "title": "O Príncipe Feliz",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Oscar Wilde",
-      "slug": "oscar-wilde",
-      "title": "O Retrato de Dorian Gray",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Raul Pompeia",
-      "slug": "raul-pompeia",
-      "title": "Canções sem Metro",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Raul Pompeia",
-      "slug": "raul-pompeia",
-      "title": "O Ateneu",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Victor Hugo",
-      "slug": "victor-hugo",
-      "title": "Os Miseráveis",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Victor Hugo",
-      "slug": "victor-hugo",
-      "title": "O Corcunda de Notre-Dame",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Victor Hugo",
-      "slug": "victor-hugo",
-      "title": "O Homem que Ri",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Victor Hugo",
-      "slug": "victor-hugo",
-      "title": "Os Trabalhadores do Mar",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Júlio Verne",
-      "slug": "jules-verne",
-      "title": "A Ilha Misteriosa",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Júlio Verne",
-      "slug": "jules-verne",
-      "title": "A Volta ao Mundo em Oitenta Dias",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Júlio Verne",
-      "slug": "jules-verne",
-      "title": "Viagem ao Centro da Terra",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Júlio Verne",
-      "slug": "jules-verne",
-      "title": "Vinte Mil Léguas Submarinas",
-      "fallback": "generated typographic thumbnail"
-    }
-  ],
+  "missing": [],
   "missing_portraits": [
     {
       "author": "Lima Barreto",
       "slug": "lima-barreto",
-      "error": "HTTP Error 429: Too Many Requests",
-      "fallback": "generated illustration"
-    },
-    {
-      "author": "Mark Twain",
-      "slug": "mark-twain",
-      "error": "HTTP Error 429: Too Many Requests",
-      "fallback": "generated illustration"
-    },
-    {
-      "author": "Mary Shelley",
-      "slug": "mary-shelley",
-      "error": "HTTP Error 429: Too Many Requests",
-      "fallback": "generated illustration"
-    },
-    {
-      "author": "Monteiro Lobato",
-      "slug": "monteiro-lobato",
-      "error": "HTTP Error 429: Too Many Requests",
-      "fallback": "generated illustration"
-    },
-    {
-      "author": "Oscar Wilde",
-      "slug": "oscar-wilde",
-      "error": "HTTP Error 429: Too Many Requests",
+      "error": "Wikipedia returned no portrait thumbnail",
       "fallback": "generated illustration"
     },
     {
       "author": "Raul Pompeia",
       "slug": "raul-pompeia",
-      "error": "HTTP Error 429: Too Many Requests",
+      "error": "HTTP Error 429: Too Many Requests (015d12c)",
       "fallback": "generated illustration"
     }
   ]
