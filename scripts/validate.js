@@ -171,6 +171,28 @@ for (const [kind, links] of [["PDF", library.pdfs || {}], ["edição", library.e
     if (!urls.length || urls.some(url => !/^https:\/\//.test(url))) throw new Error("Link externo inválido: " + key);
   }
 }
+const localPdfEntries = Object.entries(library.localPdfs || {});
+if (!localPdfEntries.length) throw new Error("Nenhum PDF local foi cadastrado na biblioteca.");
+for (const [key, relativePath] of localPdfEntries) {
+  const [slug, title, language, ...extra] = key.split("|");
+  const author = library.authors.find(item => item.slug === slug);
+  if (!author || !author.books.includes(title) || language !== "pt" || extra.length) {
+    throw new Error("PDF local sem obra/autoria/idioma válidos: " + key);
+  }
+  if (typeof relativePath !== "string" || !relativePath.startsWith("assets/books/") || relativePath.includes("..")) {
+    throw new Error("Caminho de PDF local inválido: " + relativePath);
+  }
+  const path = require("node:path");
+  const pdfPath = path.resolve(relativePath);
+  const rootPath = path.resolve(".");
+  if (!pdfPath.startsWith(rootPath + path.sep) || !fs.existsSync(pdfPath)) {
+    throw new Error("PDF cadastrado não foi hospedado: " + relativePath);
+  }
+  if (fs.readFileSync(pdfPath).subarray(0, 5).toString("ascii") !== "%PDF-") {
+    throw new Error("Arquivo local não é um PDF válido: " + relativePath);
+  }
+}
+console.log("PDFs locais verificados:", localPdfEntries.length);
 const libraryPages = ["livros.html", "autor.html", "colecao.html"];
 for (const page of libraryPages) {
   const source = fs.readFileSync(page, "utf8");
