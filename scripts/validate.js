@@ -181,6 +181,7 @@ for (const page of libraryPages) {
 }
 const booksPage = fs.readFileSync("livros.html", "utf8");
 if (!booksPage.includes('author.books.join(" ")')) throw new Error("A busca da biblioteca não indexa os títulos das obras.");
+if (!booksPage.includes("5 materiais disponíveis") || !booksPage.includes("Edital_03_2026_1a_retificacao.pdf") || !booksPage.includes("Conhecimentos básicos para o 12º Censo")) throw new Error("Materiais oficiais e retificação do edital não estão atualizados.");
 for (const id of ["authorGrid", "authorSearch", "authorCount", "authorEmpty", "materialGrid", "materialSearch", "materialCount", "materialEmpty"]) {
   if (!booksPage.includes('id="' + id + '"')) throw new Error("Elemento da biblioteca ausente: " + id);
 }
