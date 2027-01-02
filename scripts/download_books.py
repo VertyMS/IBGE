@@ -94,7 +94,7 @@ def download(name: str, url: str) -> None:
         print(f"PDF já verificado: {target.relative_to(ROOT)}")
         return
     request = Request(url, headers={
-        "User-Agent": "HARPe public-domain library bot/1.0 (+https://github.com/VertyMS/IBGE)",
+        "User-Agent": "HARP public-domain library bot/1.0 (+https://github.com/VertyMS/HARP)",
         "Accept": "application/pdf,application/octet-stream;q=0.9,*/*;q=0.5"
     })
     data = None
@@ -191,7 +191,7 @@ def wikisource_public_pdf(title, author):
         "iiprop": "url|size|extmetadata", "format": "json", "formatversion": 2
     })
     request = Request(api + "?" + params, headers={
-        "User-Agent": "HARPe-Library/1.0 (public-domain educational archive)",
+        "User-Agent": "HARP-Library/1.0 (public-domain educational archive)",
         "Accept": "application/json"
     })
     with urlopen(request, timeout=35) as response:
@@ -290,6 +290,6 @@ if __name__ == "__main__":
     for filename, source in SOURCES.items():
         download(filename, source)
         time.sleep(2)
-    if os.environ.get("HARPE_SEARCH_CATALOG_PDFS") == "1":
+    if os.environ.get("HARP_SEARCH_CATALOG_PDFS") == "1":
         download_public_domain_catalog()
     sync_local_pdf_map()

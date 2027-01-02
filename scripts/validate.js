@@ -164,8 +164,8 @@ const library = libraryContext.window.IBGELibrary;
 if (!library || !Array.isArray(library.authors)) {
   throw new Error("Catálogo da biblioteca não foi carregado.");
 }
-if (library.authors.length !== 42) {
-  throw new Error("A biblioteca deve preservar os 42 autores cadastrados; encontrados: " + library.authors.length + ".");
+if (library.authors.length !== 43) {
+  throw new Error("A biblioteca deve manter os 43 autores cadastrados; encontrados: " + library.authors.length + ".");
 }
 const authorSlugs = new Set();
 let libraryBookCount = 0;
@@ -181,7 +181,7 @@ for (const author of library.authors) {
   }
   libraryBookCount += author.books.length;
 }
-if (libraryBookCount !== 308) throw new Error("A biblioteca deve preservar as 308 obras cadastradas; encontradas: " + libraryBookCount + ".");
+if (libraryBookCount !== 316) throw new Error("A biblioteca deve manter as 316 obras cadastradas; encontradas: " + libraryBookCount + ".");
 for (const [kind, links] of [["PDF", library.pdfs || {}], ["edição", library.editions || {}], ["PDF em partes", library.pdfParts || {}]]) {
   for (const key of Object.keys(links)) {
     const [slug, title, language, ...extra] = key.split("|");
@@ -275,7 +275,7 @@ if (fs.existsSync(coverManifestPath)) {
     if (!validImage) throw new Error("Arquivo de retrato não é uma imagem válida: " + portrait.path);
     localPortraitCount++;
   }
-  if (localPortraitCount !== 42) throw new Error("A biblioteca deve manter 42 retratos locais; encontrados: " + localPortraitCount + ".");
+  if (localPortraitCount !== 43) throw new Error("A biblioteca deve manter 43 retratos locais; encontrados: " + localPortraitCount + ".");
   if (!booksPage.includes("assets/covers/manifest.json") || !booksPage.includes("localMedia.portraits")) {
     throw new Error("A lista de autores não carrega retratos locais.");
   }
