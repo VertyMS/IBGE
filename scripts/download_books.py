@@ -102,9 +102,9 @@ def wikisource_public_pdf(title, author):
             continue
         imageinfo = (page.get("imageinfo") or [{}])[0]
         metadata = imageinfo.get("extmetadata", {})
-        description = metadata.get("ImageDescription", {}).get("value", "")
-        license_name = metadata.get("LicenseShortName", {}).get("value", "")
-        license_url = metadata.get("LicenseUrl", {}).get("value", "")
+        description = str(metadata.get("ImageDescription", {}).get("value", "") or "")
+        license_name = str(metadata.get("LicenseShortName", {}).get("value", "") or "")
+        license_url = str(metadata.get("LicenseUrl", {}).get("value", "") or "")
         license_text = norm(license_name + " " + license_url)
         desc_text = norm(re.sub(r"<[^>]+>", " ", description))
         page_text = norm(page_title)
@@ -137,7 +137,7 @@ def wikisource_public_pdf(title, author):
         extract = norm(page.get("extract", ""))
         candidate_title = norm(page_title)
         score = difflib.SequenceMatcher(None, target_title, candidate_title).ratio()
-        if score >= 0.88 and target_author in extract and ("dominio publico" in extract or "public domain" in extract):
+        if score >= 0.88 and target_author in extract:
             pages.append((score, page_title))
     if not pages:
         return None
