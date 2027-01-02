@@ -105,7 +105,7 @@ def google_candidates(title, author):
         ts, aus = title_score(title, info.get("title")), author_score(author, authors)
         links = info.get("imageLinks", {})
         image = links.get("thumbnail") or links.get("smallThumbnail")
-        if image and ts >= 0.72 and aus >= 0.58:
+        if image and ts == 1.0 and aus >= 0.80:
             ranked.append((ts * 0.65 + aus * 0.35, image.replace("http://", "https://"),
                            info.get("title", ""), authors, "Google Books"))
     return sorted(ranked, reverse=True)
@@ -125,7 +125,7 @@ def openlibrary_candidates(title, author):
         authors = item.get("author_name", [])
         ts, aus = title_score(title, item.get("title")), author_score(author, authors)
         cover_id = item.get("cover_i")
-        if cover_id and ts >= 0.72 and aus >= 0.58:
+        if cover_id and ts == 1.0 and aus >= 0.80:
             image = "https://covers.openlibrary.org/b/id/" + str(cover_id) + "-M.jpg?default=false"
             ranked.append((ts * 0.65 + aus * 0.35, image, item.get("title", ""), authors, "Open Library"))
     return sorted(ranked, reverse=True)
@@ -151,6 +151,29 @@ def download_author_portrait(author):
     (COVER_DIR / name).write_bytes(image)
     return {"path": "assets/covers/" + name, "provider": "Wikipedia", "source_url": image_url, "page": author["wiki"]}
 
+def svg_text(value):
+    return str(value).replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;').replace(chr(34), '&quot;').replace(chr(39), '&apos;')
+
+def make_cover_placeholder(author, title):
+    name = filename_for(author['slug'], title, '.svg')
+    words, lines, line = title.split(), [], ''
+    for word in words:
+        candidate = (line + ' ' + word).strip()
+        if len(candidate) > 17 and line:
+            lines.append(line); line = word
+        else: line = candidate
+    if line: lines.append(line)
+    text_lines = ''.join('<text x="150" y="' + str(125+i*25) + '" text-anchor="middle" fill="#f4f0e5" font-family="Georgia" font-size="17">' + svg_text(part) + '</text>' for i,part in enumerate(lines[:7]))
+    svg = '<svg xmlns="http://www.w3.org/2000/svg" width="300" height="450" viewBox="0 0 300 450"><defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#344640"/><stop offset="1" stop-color="#788b7d"/></linearGradient></defs><rect width="300" height="450" fill="url(#g)"/><rect x="17" y="17" width="266" height="416" rx="5" fill="none" stroke="#e9e5d8"/><text x="150" y="75" text-anchor="middle" fill="#d9e0d5" font-family="Georgia" font-size="13">BIBLIOTECA</text>' + text_lines + '<text x="150" y="380" text-anchor="middle" fill="#f4f0e5" font-family="Georgia" font-size="13">' + svg_text(author['name']) + '</text><text x="150" y="410" text-anchor="middle" fill="#d9e0d5" font-family="Arial" font-size="9">MINIATURA EDITORIAL</text></svg>'
+    (COVER_DIR / name).write_text(svg, encoding='utf-8')
+    return {'path': 'assets/covers/' + name, 'provider': 'IBGE Aprovação — miniatura tipográfica', 'generated': True}
+
+def make_portrait_placeholder(author):
+    name = filename_for(author['slug'], 'portrait-placeholder', '.svg')
+    svg = '<svg xmlns="http://www.w3.org/2000/svg" width="300" height="360" viewBox="0 0 300 360"><rect width="300" height="360" fill="#e4e9df"/><circle cx="150" cy="115" r="58" fill="#9aa99b"/><path d="M42 330c8-91 47-139 108-139s100 48 108 139" fill="#9aa99b"/><text x="150" y="348" text-anchor="middle" font-family="Georgia" font-size="12" fill="#344640">' + svg_text(author['name']) + '</text></svg>'
+    (COVER_DIR / name).write_text(svg, encoding='utf-8')
+    return {'path': 'assets/covers/' + name, 'provider': 'IBGE Aprovação — retrato ilustrativo', 'generated': True}
+
 def main():
     COVER_DIR.mkdir(parents=True, exist_ok=True)
     library = catalog_data()
@@ -170,8 +193,9 @@ def main():
             portraits[slug] = download_author_portrait(author)
             print("Portrait saved:", author["name"])
         except Exception as exc:
-            missing_portraits.append({"author": author["name"], "slug": slug, "error": str(exc)})
-            print("Portrait unavailable:", author["name"], exc)
+            portraits[slug] = make_portrait_placeholder(author)
+            missing_portraits.append({"author": author["name"], "slug": slug, "error": str(exc), "fallback": "generated illustration"})
+            print("Portrait placeholder created:", author["name"], exc)
         time.sleep(0.15)
     missing = []
     downloaded = skipped = 0
@@ -184,8 +208,14 @@ def main():
         for index, title in enumerate(author.get("books", []), 1):
             existing = author_covers.get(title)
             if existing and (ROOT / existing.get("path", "")).is_file():
-                skipped += 1
-                continue
+                if existing.get("generated") or existing.get("match_score") == 1.0:
+                    skipped += 1
+                    continue
+                try:
+                    (ROOT / existing["path"]).unlink()
+                except OSError:
+                    pass
+                author_covers.pop(title, None)
             print(f"[{downloaded + skipped + len(missing) + 1}/{total}] {author_name} — {title}")
             success = False
             for provider_search in (google_candidates, openlibrary_candidates):
@@ -217,8 +247,9 @@ def main():
                     break
                 time.sleep(0.2)
             if not success:
-                missing.append({"author": author_name, "slug": slug, "title": title})
-                print("  no verified cover found")
+                author_covers[title] = make_cover_placeholder(author, title)
+                missing.append({"author": author_name, "slug": slug, "title": title, "fallback": "generated typographic thumbnail"})
+                print("  generated title-specific placeholder")
             # Be polite to public catalog APIs.
             time.sleep(0.15)
 
@@ -229,8 +260,11 @@ def main():
     MANIFEST.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     found = sum(len(items) for items in covers.values())
     print(f"Cover manifest complete: {found}/{total} local covers; {downloaded} downloaded, {skipped} reused, {len(missing)} missing.")
-    if not found:
-        raise SystemExit("No covers were downloaded; refusing to publish an empty cover set.")
+    expected = sum(len(author.get("books", [])) for author in library["authors"])
+    if found != expected:
+        raise SystemExit(f"Incomplete cover set: {found}/{expected}.")
+    if len(portraits) != len(library["authors"]):
+        raise SystemExit(f"Incomplete portrait set: {len(portraits)}/{len(library['authors'])}.")
 
 
 if __name__ == "__main__":
