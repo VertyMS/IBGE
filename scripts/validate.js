@@ -137,8 +137,8 @@ const library = libraryContext.window.IBGELibrary;
 if (!library || !Array.isArray(library.authors)) {
   throw new Error("Catálogo da biblioteca não foi carregado.");
 }
-if (library.authors.length !== 24) {
-  throw new Error("A biblioteca deve manter os 24 autores cadastrados.");
+if (library.authors.length < 24) {
+  throw new Error("A biblioteca não pode remover os 24 autores originais.");
 }
 const authorSlugs = new Set();
 let libraryBookCount = 0;
