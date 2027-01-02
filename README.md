@@ -16,13 +16,14 @@ A área de estudos do IBGE é uma seção interna do HARP, com identidade visual
 - Matérias, questões e simulados;
 - Desempenho e histórico;
 - Biblioteca por autores e coleções;
-- Leitor de PDFs hospedados localmente;
+
 - Editais, provas e materiais de referência.
 
 ## Estrutura
 
 - `index.html`: página principal e identidade HARP;
-- `ibge/`: área interna de estudos dedicada ao IBGE;
+- `ibge/`: área interna de estudos dedicada exclusivamente ao IBGE;
+- `livros.html`, `autor.html`, `colecao.html` e `leitor.html`: biblioteca geral do HARP;
 - `assets/`: estilos, scripts, capas e documentos;
 - `scripts/`: rotinas de validação e aquisição de materiais.
 
