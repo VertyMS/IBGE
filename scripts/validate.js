@@ -205,12 +205,14 @@ if (fs.existsSync(coverManifestPath)) {
       const validImage = imageBytes.subarray(0, 3).equals(Buffer.from([0xff, 0xd8, 0xff])) ||
         imageBytes.subarray(0, 8).equals(Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a])) ||
         imageBytes.subarray(0, 4).toString() === "RIFF" && imageBytes.subarray(8, 12).toString() === "WEBP" ||
-        ["GIF87a", "GIF89a"].includes(imageBytes.subarray(0, 6).toString());
+        ["GIF87a", "GIF89a"].includes(imageBytes.subarray(0, 6).toString()) ||
+        imageBytes.subarray(0, 256).toString("utf8").includes("<svg");
       if (!validImage) throw new Error("Arquivo de capa não é uma imagem válida: " + cover.path);
       localCoverCount++;
     }
   }
-  if (localCoverCount === 0) throw new Error("Nenhuma miniatura local foi instalada.");
+  if (localCoverCount !== libraryBookCount) throw new Error("A biblioteca precisa ter uma miniatura local para cada obra: " + localCoverCount + "/" + libraryBookCount + ".");
+  if (localPortraitCount !== library.authors.length) throw new Error("A biblioteca precisa ter um retrato ou ilustração local para cada autor: " + localPortraitCount + "/" + library.authors.length + ".");
   let localPortraitCount = 0;
   for (const [slug, portrait] of Object.entries(coverManifest.portraits || {})) {
     if (!library.authors.some(author => author.slug === slug)) throw new Error("Retrato vinculado a autor inexistente: " + slug);
@@ -221,7 +223,8 @@ if (fs.existsSync(coverManifestPath)) {
     const validImage = bytes.subarray(0, 3).equals(Buffer.from([0xff, 0xd8, 0xff])) ||
       bytes.subarray(0, 8).equals(Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a])) ||
       bytes.subarray(0, 4).toString() === "RIFF" && bytes.subarray(8, 12).toString() === "WEBP" ||
-      ["GIF87a", "GIF89a"].includes(bytes.subarray(0, 6).toString());
+      ["GIF87a", "GIF89a"].includes(bytes.subarray(0, 6).toString()) ||
+      bytes.subarray(0, 256).toString("utf8").includes("<svg");
     if (!validImage) throw new Error("Arquivo de retrato não é uma imagem válida: " + portrait.path);
     localPortraitCount++;
   }
