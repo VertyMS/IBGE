@@ -21,7 +21,10 @@ def valid_pdf(path: Path) -> bool:
     if not path.is_file() or path.stat().st_size < 1024 or path.stat().st_size > MAX_BYTES:
         return False
     with path.open("rb") as file:
-        return file.read(5) == b"%PDF-"
+        if file.read(5) != b"%PDF-":
+            return False
+        file.seek(max(0, path.stat().st_size - 2048))
+        return b"%%EOF" in file.read()
 
 def download(name: str, url: str) -> None:
     target = DEST / name
@@ -32,8 +35,8 @@ def download(name: str, url: str) -> None:
     with urlopen(request, timeout=90) as response:
         content_type = response.headers.get("Content-Type", "").lower()
         data = response.read(MAX_BYTES + 1)
-    if len(data) > MAX_BYTES or not data.startswith(b"%PDF-"):
-        raise RuntimeError(f"Resposta não é um PDF válido para {name} (Content-Type: {content_type}; bytes: {len(data)})")
+    if len(data) > MAX_BYTES or not data.startswith(b"%PDF-") or b"%%EOF" not in data[-2048:]:
+        raise RuntimeError(f"Resposta não é um PDF íntegro para {name} (Content-Type: {content_type}; bytes: {len(data)})")
     DEST.mkdir(parents=True, exist_ok=True)
     temporary = target.with_suffix(target.suffix + ".part")
     temporary.write_bytes(data)
