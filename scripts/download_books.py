@@ -67,6 +67,7 @@ SOURCES = {
 }
 MAX_BYTES = 75 * 1024 * 1024
 MAX_TOTAL_NEW_BYTES = 250 * 1024 * 1024
+MAX_PDF_LINK_SEARCHES_PER_RUN = 80
 COPYRIGHTED_AUTHORS = {"clarice-lispector", "jorge-luis-borges", "simone-de-beauvoir"}
 
 def valid_pdf(path: Path) -> bool:
@@ -234,6 +235,7 @@ def download_public_domain_catalog():
         search_state = {"checked": []}
     checked = set(search_state.get("checked", []))
     added_count = 0
+    searches = 0
     unavailable = []
     for author in library.get("authors", []):
         slug = author["slug"]
@@ -256,10 +258,16 @@ def download_public_domain_catalog():
                 else:
                     unavailable.append(author["name"] + " — " + title)
                 checked.add(key)
+                searches += 1
                 time.sleep(0.5)
+                if searches >= MAX_PDF_LINK_SEARCHES_PER_RUN:
+                    print("Limite de buscas desta execução atingido; a próxima publicação continuará do ponto salvo.")
+                    break
             except Exception as exc:
                 print(f"  Busca não concluída; será tentada novamente: {author['name']} — {title}: {exc}")
                 time.sleep(1)
+        if searches >= MAX_PDF_LINK_SEARCHES_PER_RUN:
+            break
     if added_count:
         encoded = json.dumps(pdf_links, ensure_ascii=False, indent=2)
         updated = js_text[:match.start(1)] + encoded + js_text[match.end(1):]
