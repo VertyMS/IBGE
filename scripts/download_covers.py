@@ -70,9 +70,9 @@ def author_score(expected, candidates):
                for value in values)
 
 
-def request_bytes(url, accept="*/*"):
+def request_bytes(url, accept="*/*", timeout=5):
     req = Request(url, headers={"User-Agent": UA, "Accept": accept})
-    with urlopen(req, timeout=5) as response:
+    with urlopen(req, timeout=timeout) as response:
         content_type = response.headers.get_content_type()
         data = response.read(MAX_BYTES + 1)
     if len(data) > MAX_BYTES:
@@ -86,9 +86,9 @@ def request_bytes(url, accept="*/*"):
     return data, content_type
 
 
-def get_json(url):
+def get_json(url, timeout=5):
     req = Request(url, headers={"User-Agent": UA, "Accept": "application/json"})
-    with urlopen(req, timeout=5) as response:
+    with urlopen(req, timeout=timeout) as response:
         return json.loads(response.read().decode("utf-8"))
 
 
@@ -141,13 +141,14 @@ def filename_for(slug, title, extension):
 
 
 def download_author_portrait(author):
-    url = "https://en.wikipedia.org/api/rest_v1/page/summary/" + quote(author["wiki"], safe="")
-    data = get_json(url)
+    lang = author.get("wiki_lang", "en")
+    url = f"https://{lang}.wikipedia.org/api/rest_v1/page/summary/" + quote(author["wiki"], safe="")
+    data = get_json(url, timeout=15)
     thumbnail = data.get("thumbnail") or data.get("originalimage") or {}
     image_url = thumbnail.get("source")
     if not image_url:
         raise ValueError("Wikipedia returned no portrait thumbnail")
-    image, content_type = request_bytes(image_url, "image/avif,image/webp,image/apng,image/*,*/*;q=0.8")
+    image, content_type = request_bytes(image_url, "image/avif,image/webp,image/apng,image/*,*/*;q=0.8", timeout=10)
     ext = mimetypes.guess_extension(content_type) or ".jpg"
     if ext == ".jpe":
         ext = ".jpg"
