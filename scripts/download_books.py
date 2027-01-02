@@ -37,6 +37,10 @@ SOURCES = {
     "tolstoy-war-and-peace-en.pdf": "https://upload.wikimedia.org/wikipedia/commons/e/eb/War_and_Peace_%28IA_ost-english-war-and-peace-by-leo-tolstoy%29.pdf",
     "tolstoy-anna-karenina-en.pdf": "https://archive.org/download/anna-karenina-tolstoy-leo-graf-1828-1910/Anna%20Karenina%20-%20Tolstoy%2C%20Leo%2C%20graf%2C%201828-1910.pdf",
     "augustine-confessions-en.pdf": "https://archive.org/download/cu31924029217309/cu31924029217309.pdf",
+    "camilo-amor-de-perdicao-pt.pdf": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Amor_de_Perdi%C3%A7%C3%A3o_%281862%29.pdf",
+    "virginia-woolf-mrs-dalloway-en.pdf": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Mrs._Dalloway_-_Virginia_Woolf.pdf",
+    "jane-austen-northanger-abbey-en.pdf": "https://upload.wikimedia.org/wikipedia/commons/7/75/Northanger_Abbey_%28IA_bub_gb_IBYCAAAAYAAJ%29.pdf",
+    "dante-divine-comedy-en.pdf": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Dante%27s_Divine_comedy_%28IA_dantesdivinecom00caylgoog%29.pdf",
 
 }
 MAX_BYTES = 45 * 1024 * 1024
