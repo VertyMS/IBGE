@@ -65,7 +65,7 @@ body{background:#f1eee6;color:#34342f}
   function loadCover(img,title,fallback){
    const item=coverManifest.covers?.[author.slug]?.[title];
    if(item?.path){
-    img.src=item.path;
+    img.src=item.path.startsWith("../")?item.path:"../"+item.path;
     img.alt="Capa de "+title+" — "+author.name;
     img.style.display="block";
     fallback.style.display="none";
