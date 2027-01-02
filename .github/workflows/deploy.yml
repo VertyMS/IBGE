@@ -59,7 +59,7 @@ jobs:
       - name: Download and store verified public-domain book PDFs
         run: |
           python3 -m py_compile scripts/download_books.py
-          python3 scripts/download_books.py
+          HARPE_SEARCH_CATALOG_PDFS=1 python3 scripts/download_books.py
           if [[ -n "$(git status --short assets/books)" ]]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
