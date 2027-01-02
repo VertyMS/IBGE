@@ -264,7 +264,7 @@ def download_public_domain_catalog():
         encoded = json.dumps(pdf_links, ensure_ascii=False, indent=2)
         updated = js_text[:match.start(1)] + encoded + js_text[match.end(1):]
         source.write_text(updated, encoding="utf-8")
-    state_path.write_text(json.dumps({"checked": sorted(checked)}, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    state_path.write_text(json.dumps({"checked": sorted(checked)}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Catálogo PDF: {len(pdf_links)} links externos; {added_count} novos links públicos.")
     print(f"Sem PDF público correspondente no Wikisource nesta execução: {len(unavailable)} títulos.")
 
