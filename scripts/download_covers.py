@@ -13,6 +13,7 @@ import mimetypes
 import re
 import subprocess
 import time
+import sys
 import unicodedata
 from datetime import datetime, timezone
 from pathlib import Path
@@ -26,6 +27,7 @@ COVER_DIR = ROOT / "assets" / "covers"
 MANIFEST = COVER_DIR / "manifest.json"
 UA = "IBGE-Aprovacao-Library-CoverBot/1.0 (educational catalog)"
 MAX_BYTES = 3_000_000
+RETRY_GENERATED = '--retry-generated' in sys.argv
 
 
 def catalog_data():
@@ -218,7 +220,7 @@ def main():
                 # title placeholder as a successful match. Retry those on each
                 # run so newly available Google Books/Open Library records can
                 # replace them with an actual edition cover.
-                if not existing.get("generated"):
+                if not existing.get("generated") or not RETRY_GENERATED:
                     skipped += 1
                     continue
                 try:
