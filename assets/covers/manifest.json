@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated_at": "2027-01-02T12:57:54.839689+00:00",
+  "generated_at": "2027-01-02T13:06:42.537813+00:00",
   "covers": {
     "clarice-lispector": {
       "A Hora da Estrela": {
@@ -1471,6 +1471,145 @@
         "provider": "IBGE Aprovação — miniatura tipográfica",
         "generated": true
       }
+    },
+    "eca-de-queiros": {
+      "A Cidade e as Serras": {
+        "path": "assets/covers/eca-de-queiros-adfc61dfd39f.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "A Correspondência de Fradique Mendes": {
+        "path": "assets/covers/eca-de-queiros-7256e8c847cb.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/2664650-M.jpg?default=false",
+        "matched_title": "A correspondência de Fradique Mendes",
+        "matched_authors": [
+          "Eça de Queiroz"
+        ],
+        "match_score": 0.975
+      },
+      "A Ilustre Casa de Ramires": {
+        "path": "assets/covers/eca-de-queiros-8379d8767137.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/598175-M.jpg?default=false",
+        "matched_title": "A ilustre casa de Ramires",
+        "matched_authors": [
+          "Eça de Queiroz"
+        ],
+        "match_score": 0.975
+      },
+      "A Relíquia": {
+        "path": "assets/covers/eca-de-queiros-bb264daebf36.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/1452863-M.jpg?default=false",
+        "matched_title": "A Relíquia",
+        "matched_authors": [
+          "Eça de Queiroz"
+        ],
+        "match_score": 0.975
+      },
+      "Cartas de Inglaterra": {
+        "path": "assets/covers/eca-de-queiros-0e0dcc741c5a.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/9540860-M.jpg?default=false",
+        "matched_title": "Cartas de Inglaterra",
+        "matched_authors": [
+          "Eça de Queiroz"
+        ],
+        "match_score": 0.975
+      },
+      "Contos": {
+        "path": "assets/covers/eca-de-queiros-96b3863869a0.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/10474335-M.jpg?default=false",
+        "matched_title": "Contos",
+        "matched_authors": [
+          "Eça de Queiroz"
+        ],
+        "match_score": 0.975
+      },
+      "O Crime do Padre Amaro": {
+        "path": "assets/covers/eca-de-queiros-4de326cae5b4.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/15622331-M.jpg?default=false",
+        "matched_title": "O Crime do Padre Amaro",
+        "matched_authors": [
+          "Eça de Queirós"
+        ],
+        "match_score": 1.0
+      },
+      "O Mandarim": {
+        "path": "assets/covers/eca-de-queiros-229a5ac40fa8.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/3221009-M.jpg?default=false",
+        "matched_title": "O mandarim",
+        "matched_authors": [
+          "Eça de Queiroz"
+        ],
+        "match_score": 0.975
+      },
+      "O Primo Basílio": {
+        "path": "assets/covers/eca-de-queiros-35c185f27154.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/5258699-M.jpg?default=false",
+        "matched_title": "O primo Basílio",
+        "matched_authors": [
+          "Eça de Queiroz"
+        ],
+        "match_score": 0.975
+      },
+      "Os Maias": {
+        "path": "assets/covers/eca-de-queiros-9d57497d5ea6.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/104218-M.jpg?default=false",
+        "matched_title": "Os Maias",
+        "matched_authors": [
+          "Eça de Queiroz"
+        ],
+        "match_score": 0.975
+      }
+    },
+    "camilo-castelo-branco": {
+      "A Brasileira de Prazins": {
+        "path": "assets/covers/camilo-castelo-branco-da655974fcad.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "A Queda de um Anjo": {
+        "path": "assets/covers/camilo-castelo-branco-a89d1fbc784b.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Amor de Perdição": {
+        "path": "assets/covers/camilo-castelo-branco-b3639a9ea079.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/7149114-M.jpg?default=false",
+        "matched_title": "Amor de Perdição",
+        "matched_authors": [
+          "Camilo Castelo Branco"
+        ],
+        "match_score": 1.0
+      },
+      "Amor de Salvação": {
+        "path": "assets/covers/camilo-castelo-branco-610c7f823b75.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/5757819-M.jpg?default=false",
+        "matched_title": "Amor de salvação",
+        "matched_authors": [
+          "Camilo Castelo Branco"
+        ],
+        "match_score": 1.0
+      },
+      "Novelas do Minho": {
+        "path": "assets/covers/camilo-castelo-branco-82e41accec3f.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/5753668-M.jpg?default=false",
+        "matched_title": "Novelas do Minho",
+        "matched_authors": [
+          "Camilo Castelo Branco"
+        ],
+        "match_score": 1.0
+      }
     }
   },
   "portraits": {
@@ -1605,8 +1744,39 @@
       "provider": "Wikipedia",
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/William_Shakespeare_by_John_Taylor%2C_edited.jpg/330px-William_Shakespeare_by_John_Taylor%2C_edited.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "page": "William_Shakespeare"
+    },
+    "eca-de-queiros": {
+      "path": "assets/covers/eca-de-queiros-b8fe6d04f605.jpg",
+      "provider": "Wikipedia",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Retrato_de_E%C3%A7a_de_Queir%C3%B3s_%28Fotografia_Guedes%29.jpg/330px-Retrato_de_E%C3%A7a_de_Queir%C3%B3s_%28Fotografia_Guedes%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "page": "Eca_de_Queiros"
+    },
+    "camilo-castelo-branco": {
+      "path": "assets/covers/camilo-castelo-branco-e8d9e641d647.png",
+      "provider": "Wikipedia",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Camilo_Castelo_Branco_Bohemia_do_Espirito.png/330px-Camilo_Castelo_Branco_Bohemia_do_Espirito.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "page": "Camilo_Castelo_Branco"
     }
   },
-  "missing": [],
+  "missing": [
+    {
+      "author": "Eça de Queirós",
+      "slug": "eca-de-queiros",
+      "title": "A Cidade e as Serras",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Camilo Castelo Branco",
+      "slug": "camilo-castelo-branco",
+      "title": "A Brasileira de Prazins",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Camilo Castelo Branco",
+      "slug": "camilo-castelo-branco",
+      "title": "A Queda de um Anjo",
+      "fallback": "generated typographic thumbnail"
+    }
+  ],
   "missing_portraits": []
 }
