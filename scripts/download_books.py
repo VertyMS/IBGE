@@ -134,6 +134,7 @@ def download_public_domain_catalog():
                 candidate = google_books_public_pdf(title, author["name"])
                 if not candidate:
                     unavailable.append(author["name"] + " — " + title)
+                    time.sleep(0.2)
                     continue
                 _, url, matched_title = candidate
                 request = Request(url, headers={"User-Agent": "HARPe-Library/1.0 (public-domain book archive)"})
