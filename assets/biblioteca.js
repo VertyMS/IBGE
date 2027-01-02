@@ -26,10 +26,11 @@ window.IBGELibrary = {
  {slug:"william-shakespeare",name:"William Shakespeare",wiki:"William_Shakespeare",years:"1564–1616",description:"Peças históricas, tragédias, comédias e sonetos.",biography:"William Shakespeare (1564–1616) foi dramaturgo e poeta inglês, nascido em Stratford-upon-Avon e ativo no teatro londrino durante a era elisabetana e o início do período jacobino. É autor de tragédias, comédias, peças históricas e sonetos que exploram ambição, poder, ciúme, amor, identidade e conflito moral. Hamlet, Macbeth, Rei Lear, Otelo e Romeu e Julieta estão entre suas obras mais conhecidas. Shakespeare trabalhou como ator e dramaturgo e esteve ligado à companhia teatral que se tornou conhecida como King's Men. Sua habilidade para combinar poesia, humor e profundidade psicológica contribuiu para a permanência de suas peças nos palcos e na literatura mundial.",featured:["Hamlet","Macbeth","Romeu e Julieta","Rei Lear","Otelo"],books:["A Comédia dos Erros","A Megera Domada","A Tempestade","Hamlet","Júlio César","Macbeth","Muito Barulho por Nada","Otelo","Rei Lear","Ricardo III","Romeu e Julieta","Sonho de uma Noite de Verão","Sonetos","O Mercador de Veneza","Noite de Reis"]},
 ],
  pdfs: {
-  "machado-de-assis|Dom Casmurro|pt":"https://commons.wikimedia.org/wiki/File:Dom_Casmurro-1899.pdf",
-  "machado-de-assis|Quincas Borba|pt":"https://pt.wikisource.org/wiki/Ficheiro:Quincas_Borba.pdf",
-  "william-shakespeare|Hamlet|pt":"https://pt.wikisource.org/wiki/Ficheiro:Hamlet_-_drama_em_cinco_actos.pdf",
-  "william-shakespeare|Rei Lear|pt":"https://pt.wikisource.org/wiki/Ficheiro:William_Shakespeare_-_Rei_Lear_(trad._Domingos_Ramos,_1919).pdf"
+  "dante-alighieri|A Divina Comédia|pt":"https://rondonia.ro.gov.br/wp-content/uploads/2020/09/A-divina-com%C3%A9dia-de-Dante-Alighieri.pdf",
+  "machado-de-assis|Dom Casmurro|pt":"https://commons.wikimedia.org/wiki/Special:Redirect/file/Dom_Casmurro-1899.pdf",
+  "machado-de-assis|Quincas Borba|pt":"https://pt.wikisource.org/wiki/Special:Redirect/file/Quincas_Borba.pdf",
+  "william-shakespeare|Hamlet|pt":"https://pt.wikisource.org/wiki/Special:Redirect/file/Hamlet_-_drama_em_cinco_actos.pdf",
+  "william-shakespeare|Rei Lear|pt":"https://pt.wikisource.org/wiki/Special:Redirect/file/William_Shakespeare_-_Rei_Lear_(trad._Domingos_Ramos,_1919).pdf"
  },
  editions: {
   "jane-austen|Orgulho e Preconceito|en":"https://www.gutenberg.org/ebooks/1342",
