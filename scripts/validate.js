@@ -186,8 +186,32 @@ for (const id of ["authorGrid", "authorSearch", "authorCount", "authorEmpty", "m
   if (!booksPage.includes('id="' + id + '"')) throw new Error("Elemento da biblioteca ausente: " + id);
 }
 const collectionPage = fs.readFileSync("colecao.html", "utf8");
-if (!collectionPage.includes("openlibrary.org/search.json") || !collectionPage.includes("googleapis.com/books/v1/volumes") || !collectionPage.includes("IntersectionObserver") || !collectionPage.includes("activeCoverLookups<3") || !collectionPage.includes("image.onerror=()=>")) {
-  throw new Error("Busca resiliente, fallback ou limite de concorrência das capas ausente.");
+if (!collectionPage.includes("assets/covers/manifest.json") || !collectionPage.includes("coverManifest.covers")) {
+  throw new Error("A coleção precisa carregar as capas locais do manifesto.");
+}
+const coverManifestPath = "assets/covers/manifest.json";
+if (fs.existsSync(coverManifestPath)) {
+  const coverManifest = JSON.parse(fs.readFileSync(coverManifestPath, "utf8"));
+  let localCoverCount = 0;
+  for (const [slug, books] of Object.entries(coverManifest.covers || {})) {
+    const author = library.authors.find(item => item.slug === slug);
+    if (!author) throw new Error("Manifesto de capas contém autor inexistente: " + slug);
+    for (const [title, cover] of Object.entries(books || {})) {
+      if (!author.books.includes(title)) throw new Error("Capa vinculada a obra inexistente: " + slug + " / " + title);
+      if (!cover.path || !cover.path.startsWith("assets/covers/") || !fs.existsSync(cover.path)) {
+        throw new Error("Arquivo local da capa ausente: " + slug + " / " + title);
+      }
+      const imageBytes = fs.readFileSync(cover.path);
+      const validImage = imageBytes.subarray(0, 3).equals(Buffer.from([0xff, 0xd8, 0xff])) ||
+        imageBytes.subarray(0, 8).equals(Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a])) ||
+        imageBytes.subarray(0, 4).toString() === "RIFF" && imageBytes.subarray(8, 12).toString() === "WEBP" ||
+        ["GIF87a", "GIF89a"].includes(imageBytes.subarray(0, 6).toString());
+      if (!validImage) throw new Error("Arquivo de capa não é uma imagem válida: " + cover.path);
+      localCoverCount++;
+    }
+  }
+  if (localCoverCount === 0) throw new Error("Nenhuma miniatura local foi instalada.");
+  console.log("Capas locais verificadas:", localCoverCount, "| sem capa:", (coverManifest.missing || []).length);
 }
 const authorPage = fs.readFileSync("autor.html", "utf8");
 if (!authorPage.includes("catalog?.authors?") || !authorPage.includes("img.onerror=null")) {
