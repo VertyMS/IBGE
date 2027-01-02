@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated_at": "2027-01-02T14:41:26.565625+00:00",
+  "generated_at": "2027-01-02T14:59:38.444121+00:00",
   "covers": {
     "clarice-lispector": {
       "A Hora da Estrela": {
@@ -2235,11 +2235,6 @@
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Jules_Verne_by_%C3%89tienne_Carjat.jpg/330px-Jules_Verne_by_%C3%89tienne_Carjat.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "page": "Jules_Verne"
     },
-    "lima-barreto": {
-      "path": "assets/covers/lima-barreto-892e76f9b4a7.svg",
-      "provider": "IBGE Aprovação — retrato ilustrativo",
-      "generated": true
-    },
     "mark-twain": {
       "path": "assets/covers/mark-twain-bcb9bdc98cbb.jpg",
       "provider": "Wikipedia",
@@ -2264,10 +2259,16 @@
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Oscar_Wilde_by_Napoleon_Sarony._Three-quarter-length_photograph%2C_seated_%28cropped%29.jpg/330px-Oscar_Wilde_by_Napoleon_Sarony._Three-quarter-length_photograph%2C_seated_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "page": "Oscar_Wilde"
     },
-    "raul-pompeia": {
-      "path": "assets/covers/raul-pompeia-9b713666fecf.svg",
+    "lima-barreto": {
+      "path": "assets/covers/lima-barreto-892e76f9b4a7.svg",
       "provider": "IBGE Aprovação — retrato ilustrativo",
       "generated": true
+    },
+    "raul-pompeia": {
+      "path": "assets/covers/raul-pompeia-fda387747cbe.jpg",
+      "provider": "Wikipedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Raul_Pompeia.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "page": "Raul_Pompéia"
     }
   },
   "missing": [],
@@ -2276,12 +2277,6 @@
       "author": "Lima Barreto",
       "slug": "lima-barreto",
       "error": "Wikipedia returned no portrait thumbnail",
-      "fallback": "generated illustration"
-    },
-    {
-      "author": "Raul Pompeia",
-      "slug": "raul-pompeia",
-      "error": "HTTP Error 429: Too Many Requests (015d12c)",
       "fallback": "generated illustration"
     }
   ]
