@@ -26,6 +26,11 @@ window.IBGELibrary = {
  {slug:"william-shakespeare",name:"William Shakespeare",wiki:"William_Shakespeare",years:"1564–1616",description:"Peças históricas, tragédias, comédias e sonetos.",biography:"William Shakespeare (1564–1616) foi dramaturgo e poeta inglês, nascido em Stratford-upon-Avon e ativo no teatro londrino durante a era elisabetana e o início do período jacobino. É autor de tragédias, comédias, peças históricas e sonetos que exploram ambição, poder, ciúme, amor, identidade e conflito moral. Hamlet, Macbeth, Rei Lear, Otelo e Romeu e Julieta estão entre suas obras mais conhecidas. Shakespeare trabalhou como ator e dramaturgo e esteve ligado à companhia teatral que se tornou conhecida como King's Men. Sua habilidade para combinar poesia, humor e profundidade psicológica contribuiu para a permanência de suas peças nos palcos e na literatura mundial.",featured:["Hamlet","Macbeth","Romeu e Julieta","Rei Lear","Otelo"],books:["A Comédia dos Erros","A Megera Domada","A Tempestade","Hamlet","Júlio César","Macbeth","Muito Barulho por Nada","Otelo","Rei Lear","Ricardo III","Romeu e Julieta","Sonho de uma Noite de Verão","Sonetos","O Mercador de Veneza","Noite de Reis"]},
 ],
  pdfs: {
+  "platao|Górgias|pt":"https://archivepublicdomain.com/files/2026/09/gorgias-baixe-livros.pdf",
+  "platao|O Banquete|pt":"https://archivepublicdomain.com/files/2026/08/o-banquete.pdf",
+  "platao|Fedro|pt":"https://archivepublicdomain.com/files/2026/12/fedro.pdf",
+  "platao|Apologia de Sócrates|pt":"https://archivepublicdomain.com/files/2026/05/apologia.pdf",
+  "platao|Fédon|pt":"https://archivepublicdomain.com/files/2026/08/fedon.pdf",
   "nicolau-maquiavel|O Príncipe|pt":"https://archivepublicdomain.com/files/2026/09/o-principe.pdf",
   "platao|A República|pt":"https://archivepublicdomain.com/files/2026/08/a-republica.pdf",
   "immanuel-kant|Crítica da Razão Pura|pt":"https://archivepublicdomain.com/files/2026/10/critica-da-razao-pura.pdf",
