@@ -27,14 +27,11 @@ window.IBGELibrary = {
 ],
  pdfs: {
   "machado-de-assis|Dom Casmurro|pt":"https://commons.wikimedia.org/wiki/File:Dom_Casmurro-1899.pdf",
-  "machado-de-assis|Memórias Póstumas de Brás Cubas|pt":"https://pt.wikisource.org/wiki/Mem%C3%B3rias_P%C3%B3stumas_de_Br%C3%A1s_Cubas",
-  "dante-alighieri|A Divina Comédia|pt":"https://pt.wikisource.org/wiki/Ficheiro:Dante_-_Divina_Comedia,_Inferno_trad._Jos%C3%A9_Pedro_Xavier_Pinheiro_(1907).pdf",
   "william-shakespeare|Hamlet|pt":"https://pt.wikisource.org/wiki/Ficheiro:Hamlet_-_drama_em_cinco_actos.pdf",
   "william-shakespeare|Rei Lear|pt":"https://pt.wikisource.org/wiki/Ficheiro:William_Shakespeare_-_Rei_Lear_(trad._Domingos_Ramos,_1919).pdf"
  },
  editions: {
   "jane-austen|Orgulho e Preconceito|en":"https://www.gutenberg.org/ebooks/1342",
-  "franz-kafka|A Metamorfose|en":"https://www.gutenberg.org/ebooks/5200",
-  "dante-alighieri|A Divina Comédia|pt":"https://pt.wikisource.org/wiki/Ficheiro:Dante_-_Divina_Comedia,_Inferno_trad._Jos%C3%A9_Pedro_Xavier_Pinheiro_(1907).pdf"
+  "machado-de-assis|Memórias Póstumas de Brás Cubas|pt":"https://pt.wikisource.org/wiki/Mem%C3%B3rias_P%C3%B3stumas_de_Br%C3%A1s_Cubas"
  }
 };
