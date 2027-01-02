@@ -42,6 +42,7 @@ jobs:
             echo "A newer commit superseded this run; the latest deployment will handle the covers."
             exit 0
           fi
+          python3 -m py_compile scripts/download_covers.py
           python3 scripts/download_covers.py
           if [[ -n "$(git status --short assets/covers)" ]]; then
             git config user.name "github-actions[bot]"
