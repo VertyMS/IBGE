@@ -14,6 +14,9 @@ window.IBGELibrary = {
   "jane-austen|Emma|en":"assets/books/jane-austen-emma-en.pdf",
   "jane-austen|Razão e Sensibilidade|en":"assets/books/jane-austen-sense-and-sensibility-en.pdf",
   "jane-austen|Mansfield Park|en":"assets/books/jane-austen-mansfield-park-en.pdf",
+  "fiodor-dostoievski|Crime e Castigo|en":"assets/books/dostoevsky-crime-and-punishment-en.pdf",
+  "friedrich-nietzsche|Assim Falou Zaratustra|en":"assets/books/nietzsche-thus-spoke-zarathustra-en.pdf",
+  "immanuel-kant|Crítica da Razão Pura|en":"assets/books/kant-critique-of-pure-reason-en.pdf",
 
 
 
