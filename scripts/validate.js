@@ -181,7 +181,7 @@ for (const author of library.authors) {
   }
   libraryBookCount += author.books.length;
 }
-if (libraryBookCount !== 313) throw new Error("A biblioteca deve manter as 313 obras cadastradas; encontradas: " + libraryBookCount + ".");
+if (libraryBookCount !== 316) throw new Error("A biblioteca deve manter as 316 obras cadastradas; encontradas: " + libraryBookCount + ".");
 for (const [kind, links] of [["PDF", library.pdfs || {}], ["edição", library.editions || {}], ["PDF em partes", library.pdfParts || {}]]) {
   for (const key of Object.keys(links)) {
     const [slug, title, language, ...extra] = key.split("|");
