@@ -11,7 +11,7 @@ HARP é a plataforma principal: uma experiência independente para organizar ár
 
 ## Área IBGE
 
-A área do IBGE é independente da identidade principal do HARPe e concentra exclusivamente os recursos relacionados ao processo seletivo e aos materiais de estudo:
+A área de estudos do IBGE é uma seção interna do HARP, com identidade visual própria e conteúdo exclusivamente voltado à preparação para o processo seletivo e concentra exclusivamente os recursos relacionados ao processo seletivo e aos materiais de estudo:
 - Plano de estudos e acompanhamento;
 - Matérias, questões e simulados;
 - Desempenho e histórico;
@@ -21,7 +21,7 @@ A área do IBGE é independente da identidade principal do HARPe e concentra exc
 
 ## Estrutura
 
-- `index.html`: página principal e identidade HARPe;
+- `index.html`: página principal e identidade HARP;
 - `ibge/`: área independente dedicada ao IBGE;
 - `assets/`: estilos, scripts, capas e documentos;
 - `scripts/`: rotinas de validação e aquisição de materiais.
