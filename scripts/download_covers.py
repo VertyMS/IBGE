@@ -136,14 +136,43 @@ def filename_for(slug, title, extension):
     return slug + "-" + digest + extension
 
 
+def download_author_portrait(author):
+    url = "https://en.wikipedia.org/api/rest_v1/page/summary/" + quote(author["wiki"], safe="")
+    data = get_json(url)
+    thumbnail = data.get("thumbnail") or data.get("originalimage") or {}
+    image_url = thumbnail.get("source")
+    if not image_url:
+        raise ValueError("Wikipedia returned no portrait thumbnail")
+    image, content_type = request_bytes(image_url, "image/avif,image/webp,image/apng,image/*,*/*;q=0.8")
+    ext = mimetypes.guess_extension(content_type) or ".jpg"
+    if ext == ".jpe":
+        ext = ".jpg"
+    name = filename_for(author["slug"], "portrait", ext)
+    (COVER_DIR / name).write_bytes(image)
+    return {"path": "assets/covers/" + name, "provider": "Wikipedia", "source_url": image_url, "page": author["wiki"]}
+
 def main():
     COVER_DIR.mkdir(parents=True, exist_ok=True)
     library = catalog_data()
     if MANIFEST.exists():
         manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
     else:
-        manifest = {"version": 1, "generated_at": None, "covers": {}, "missing": []}
+        manifest = {"version": 2, "generated_at": None, "covers": {}, "portraits": {}, "missing": [], "missing_portraits": []}
     covers = manifest.setdefault("covers", {})
+    portraits = manifest.setdefault("portraits", {})
+    missing_portraits = []
+    for author in library["authors"]:
+        slug = author["slug"]
+        current = portraits.get(slug)
+        if current and (ROOT / current.get("path", "")).is_file():
+            continue
+        try:
+            portraits[slug] = download_author_portrait(author)
+            print("Portrait saved:", author["name"])
+        except Exception as exc:
+            missing_portraits.append({"author": author["name"], "slug": slug, "error": str(exc)})
+            print("Portrait unavailable:", author["name"], exc)
+        time.sleep(0.15)
     missing = []
     downloaded = skipped = 0
     total = sum(len(author.get("books", [])) for author in library["authors"])
@@ -194,7 +223,9 @@ def main():
             time.sleep(0.15)
 
     manifest["generated_at"] = datetime.now(timezone.utc).isoformat()
+    manifest["version"] = 2
     manifest["missing"] = missing
+    manifest["missing_portraits"] = missing_portraits
     MANIFEST.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     found = sum(len(items) for items in covers.values())
     print(f"Cover manifest complete: {found}/{total} local covers; {downloaded} downloaded, {skipped} reused, {len(missing)} missing.")
