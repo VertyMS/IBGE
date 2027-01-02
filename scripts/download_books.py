@@ -41,9 +41,13 @@ SOURCES = {
     "virginia-woolf-mrs-dalloway-en.pdf": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Mrs._Dalloway_-_Virginia_Woolf.pdf",
     "jane-austen-northanger-abbey-en.pdf": "https://upload.wikimedia.org/wikipedia/commons/7/75/Northanger_Abbey_%28IA_bub_gb_IBYCAAAAYAAJ%29.pdf",
     "dante-divine-comedy-en.pdf": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Dante%27s_Divine_comedy_%28IA_dantesdivinecom00caylgoog%29.pdf",
+    "jane-austen-persuasion-en.pdf": "https://upload.wikimedia.org/wikipedia/commons/7/77/Persuasion%281818%29_%28IA_in.ernet.dli.2015.526874%29.pdf",
+    "virginia-woolf-to-the-lighthouse-en.pdf": "https://upload.wikimedia.org/wikipedia/commons/5/59/To_The_Lighthouse.pdf",
+    "virginia-woolf-a-room-of-ones-own-en.pdf": "https://upload.wikimedia.org/wikipedia/commons/f/f0/A_Room_Of_One%27s_Own.pdf",
+    "john-locke-two-treatises-en.pdf": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Two_treatises_of_government_by_Iohn_Locke_%28IA_twotreatisesofgo00lock_0%29.pdf",
 
 }
-MAX_BYTES = 45 * 1024 * 1024
+MAX_BYTES = 75 * 1024 * 1024
 MAX_TOTAL_NEW_BYTES = 250 * 1024 * 1024
 COPYRIGHTED_AUTHORS = {"clarice-lispector", "jorge-luis-borges", "simone-de-beauvoir"}
 
