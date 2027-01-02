@@ -26,7 +26,7 @@ ROOT = Path(__file__).resolve().parents[1]
 CATALOG = ROOT / "assets" / "biblioteca.js"
 COVER_DIR = ROOT / "assets" / "covers"
 MANIFEST = COVER_DIR / "manifest.json"
-UA = "IBGE-Aprovacao-Library-CoverBot/1.0 (educational catalog)"
+UA = "HARP-Library-CoverBot/1.0 (educational catalog)"
 MAX_BYTES = 3_000_000
 RETRY_GENERATED = '--retry-generated' in sys.argv
 FAST_MODE = '--fast' in sys.argv
@@ -171,13 +171,13 @@ def make_cover_placeholder(author, title):
     text_lines = ''.join('<text x="150" y="' + str(125+i*25) + '" text-anchor="middle" fill="#f4f0e5" font-family="Georgia" font-size="17">' + svg_text(part) + '</text>' for i,part in enumerate(lines[:7]))
     svg = '<svg xmlns="http://www.w3.org/2000/svg" width="300" height="450" viewBox="0 0 300 450"><defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#344640"/><stop offset="1" stop-color="#788b7d"/></linearGradient></defs><rect width="300" height="450" fill="url(#g)"/><rect x="17" y="17" width="266" height="416" rx="5" fill="none" stroke="#e9e5d8"/><text x="150" y="75" text-anchor="middle" fill="#d9e0d5" font-family="Georgia" font-size="13">BIBLIOTECA</text>' + text_lines + '<text x="150" y="380" text-anchor="middle" fill="#f4f0e5" font-family="Georgia" font-size="13">' + svg_text(author['name']) + '</text><text x="150" y="410" text-anchor="middle" fill="#d9e0d5" font-family="Arial" font-size="9">MINIATURA EDITORIAL</text></svg>'
     (COVER_DIR / name).write_text(svg, encoding='utf-8')
-    return {'path': 'assets/covers/' + name, 'provider': 'IBGE Aprovação — miniatura tipográfica', 'generated': True}
+    return {'path': 'assets/covers/' + name, 'provider': 'HARP — miniatura tipográfica', 'generated': True}
 
 def make_portrait_placeholder(author):
     name = filename_for(author['slug'], 'portrait-placeholder', '.svg')
     svg = '<svg xmlns="http://www.w3.org/2000/svg" width="300" height="360" viewBox="0 0 300 360"><rect width="300" height="360" fill="#e4e9df"/><circle cx="150" cy="115" r="58" fill="#9aa99b"/><path d="M42 330c8-91 47-139 108-139s100 48 108 139" fill="#9aa99b"/><text x="150" y="348" text-anchor="middle" font-family="Georgia" font-size="12" fill="#344640">' + svg_text(author['name']) + '</text></svg>'
     (COVER_DIR / name).write_text(svg, encoding='utf-8')
-    return {'path': 'assets/covers/' + name, 'provider': 'IBGE Aprovação — retrato ilustrativo', 'generated': True}
+    return {'path': 'assets/covers/' + name, 'provider': 'HARP — retrato ilustrativo', 'generated': True}
 
 def main():
     COVER_DIR.mkdir(parents=True, exist_ok=True)
