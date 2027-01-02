@@ -49,6 +49,7 @@ body.reading-library{background:#f1eee6;color:#34342f}
 
  .author-open{color:inherit;text-decoration:none;border-bottom:1px dashed #9ba99d}.author-open:hover{color:#52685e;border-bottom-style:solid}
 </style>
+<link rel="stylesheet" href="assets/theme.css?v=20270102-themes1">
 </head>
 <body class="reading-library">
 <header class="topbar"><a class="brand" href="index.html"><span class="brand-mark">I</span><span>IBGE <b>Aprovação</b></span></a><nav><a href="index.html#trilhas">Matérias</a><a href="index.html#plano">Plano 30 dias</a><a href="index.html#provas">Simulados</a><a href="livros.html" aria-current="page">Biblioteca</a><a href="index.html#desempenho">Desempenho</a></nav><button id="menuBtn" class="menu-btn" aria-label="Abrir menu">☰</button></header>
@@ -141,4 +142,5 @@ fetch("assets/covers/manifest.json?v=20270102-localmedia2").then(response=>{if(!
 bindSearch("materialSearch","materialGrid","materialCount","materialEmpty","material");
 document.getElementById("menuBtn").addEventListener("click",()=>document.querySelector(".topbar nav").classList.toggle("open"));
 </script>
+<script src="assets/theme.js?v=20270102-themes1"></script>
 </body></html>
