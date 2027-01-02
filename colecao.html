@@ -41,7 +41,7 @@ body{background:#f1eee6;color:#34342f}
 <p id="empty" class="empty">Nenhuma obra corresponde à busca.</p>
 <div class="note"><b>Sobre os arquivos:</b> cada obra oferece acesso a catálogos de edições em português e inglês. Quando um PDF público específico foi confirmado, o botão informa isso; nos demais casos, o link abre um catálogo para localizar uma edição legal. A disponibilidade depende dos direitos autorais e do acervo.</div>
 </main>
-<script src="assets/biblioteca.js?v=20270102-biblioteca3"></script>
+<script src="assets/biblioteca.js?v=20270102-localcovers1"></script>
 <script>
 (function(){
  const byId=id=>document.getElementById(id);
@@ -62,46 +62,16 @@ body{background:#f1eee6;color:#34342f}
   const pdfs=catalog.pdfs||{},editions=catalog.editions||{};
   const google=(title,lang)=>"https://books.google.com/books?lr="+(lang==="pt"?"lang_pt":"lang_en")+"&q="+encodeURIComponent(title+" "+author.name);
   const url=(title,lang)=>pdfs[author.slug+"|"+title+"|"+lang]||editions[author.slug+"|"+title+"|"+lang]||google(title,lang);
-  const coverCache=new Map(),coverQueue=[];let activeCoverLookups=0;
-  const normalizeCoverText=value=>String(value||"").normalize("NFD").replace(/\p{Diacritic}/gu,"").toLocaleLowerCase("pt-BR").replace(/[^a-z0-9]+/g," ").trim();
-  function testCover(url){
-   return new Promise(resolve=>{const probe=new Image();probe.onload=()=>resolve(true);probe.onerror=()=>resolve(false);probe.referrerPolicy="no-referrer";probe.src=url;});
-  }
-  async function findCover(title){
-   const googleQuery="https://www.googleapis.com/books/v1/volumes?q="+encodeURIComponent("intitle:"+title+" inauthor:"+author.name)+"&maxResults=5&printType=books";
-   try{
-    const response=await fetch(googleQuery);if(!response.ok)throw new Error("Google Books indisponível");
-    const data=await response.json();
-    const candidates=(data.items||[]).map(item=>item.volumeInfo?.imageLinks?.thumbnail||item.volumeInfo?.imageLinks?.smallThumbnail).filter(Boolean);
-    for(const candidate of candidates){const url=candidate.replace(/^http:/,"https:").replace(/&zoom=0/g,"&zoom=1");if(await testCover(url))return url;}
-   }catch(error){console.warn("Busca Google Books falhou:",title,error);}
-   const openQuery="https://openlibrary.org/search.json?title="+encodeURIComponent(title)+"&author="+encodeURIComponent(author.name)+"&limit=8&fields=title,author_name,cover_i";
-   try{
-    const response=await fetch(openQuery);if(!response.ok)throw new Error("Open Library indisponível");
-    const data=await response.json(),docs=data.docs||[],needle=normalizeCoverText(title);
-    const ordered=docs.filter(item=>item.cover_i).sort((a,b)=>{
-     const score=item=>{const candidate=normalizeCoverText(item.title);return candidate===needle?0:candidate.includes(needle)||needle.includes(candidate)?1:2;};
-     return score(a)-score(b);
-    });
-    for(const item of ordered){const url="https://covers.openlibrary.org/b/id/"+item.cover_i+"-M.jpg?default=false";if(await testCover(url))return url;}
-   }catch(error){console.warn("Busca Open Library falhou:",title,error);}
-   return null;
-  }
-  function pumpCoverQueue(){
-   while(activeCoverLookups<3&&coverQueue.length){
-    const task=coverQueue.shift();activeCoverLookups++;
-    findCover(task.title).then(url=>{coverCache.set(task.title,url);if(url&&task.image.isConnected){task.image.src=url;task.image.style.display="block";task.fallback.style.display="none";}}).catch(()=>coverCache.set(task.title,null)).finally(()=>{activeCoverLookups--;pumpCoverQueue();});
+  let coverManifest={covers:{}};
+  function loadCover(img,title,fallback){
+   const item=coverManifest.covers?.[author.slug]?.[title];
+   if(item?.path){
+    img.src=item.path;
+    img.alt="Capa de "+title+" — "+author.name;
+    img.style.display="block";
+    fallback.style.display="none";
+    img.dataset.coverSource=item.provider||"Acervo de capas";
    }
-  }
-  const coverObserver="IntersectionObserver" in window?new IntersectionObserver(entries=>{
-   entries.forEach(entry=>{if(entry.isIntersecting){const node=entry.target;coverObserver.unobserve(node);node.__loadCover?.();}});
-  },{rootMargin:"280px"}):null;
-  function loadCover(img,title,fallback,container){
-   const cached=coverCache.get(title);
-   if(cached){img.src=cached;img.style.display="block";fallback.style.display="none";return;}
-   if(cached===null)return;
-   container.__loadCover=()=>{if(coverCache.has(title)){const cachedUrl=coverCache.get(title);if(cachedUrl){img.src=cachedUrl;img.style.display="block";fallback.style.display="none";}return;}coverQueue.push({title,image:img,fallback});pumpCoverQueue();};
-   if(coverObserver)coverObserver.observe(container);else container.__loadCover();
   }
   function makeCard(title,isFeatured){
    const card=document.createElement("article");card.className="book"+(isFeatured?" featured":"");
@@ -126,7 +96,7 @@ body{background:#f1eee6;color:#34342f}
    byId("empty").style.display=shownFeatured.length+shownOthers.length?"none":"block";
    byId("resultCount").textContent=(shownFeatured.length+shownOthers.length)+" de "+author.books.length+" obras";
   }
-  byId("filter").addEventListener("input",render);render();
+  byId("filter").addEventListener("input",render);fetch("assets/covers/manifest.json?v=20270102-local1").then(response=>{if(!response.ok)throw new Error("Manifesto de capas ainda não publicado");return response.json();}).then(data=>{coverManifest=data||{covers:{}};render();}).catch(error=>{console.warn("Não foi possível carregar o acervo local de capas:",error);render();});
   byId("menuBtn")?.addEventListener("click",()=>document.querySelector(".topbar nav")?.classList.toggle("open"));
  }catch(error){console.error("Falha ao abrir coleção:",error);fail(error.message||"Erro inesperado.");}
 })();
