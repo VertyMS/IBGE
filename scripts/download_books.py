@@ -45,6 +45,9 @@ SOURCES = {
     "virginia-woolf-to-the-lighthouse-en.pdf": "https://upload.wikimedia.org/wikipedia/commons/5/59/To_The_Lighthouse.pdf",
     "virginia-woolf-a-room-of-ones-own-en.pdf": "https://upload.wikimedia.org/wikipedia/commons/f/f0/A_Room_Of_One%27s_Own.pdf",
     "john-locke-two-treatises-en.pdf": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Two_treatises_of_government_by_Iohn_Locke_%28IA_twotreatisesofgo00lock_0%29.pdf",
+    "john-locke-essay-human-understanding-en.pdf": "https://upload.wikimedia.org/wikipedia/commons/c/ca/An_essay_concerning_human_understanding_%28IA_essayconcerning00lock%29.pdf",
+    "hegel-philosophy-history-en.pdf": "https://upload.wikimedia.org/wikipedia/commons/8/89/The_philosophy_of_history_%28IA_philosophyofhist00hege%29.pdf",
+    "dostoevsky-the-idiot-en.pdf": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Dostoevsky_-_The_Idiot%2C_Collected_Edition%2C_1916.pdf",
 
 }
 MAX_BYTES = 75 * 1024 * 1024
