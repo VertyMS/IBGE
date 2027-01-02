@@ -60,12 +60,10 @@ SOURCES = {
     "alvares-de-azevedo-noite-na-taverna-pt.pdf": "https://digital.bbm.usp.br/bitstream/bbm/5107/1/002303_COMPLETO.pdf",
     "monteiro-lobato-urupes-pt.pdf": "https://digital.bbm.usp.br/bitstream/bbm/8849/1/45000046307_Output.o.pdf",
     "raul-pompeia-o-ateneu-pt.pdf": "https://digital.bbm.usp.br/bitstream/bbm/5000/1/015056_COMPLETO.pdf",
-    "charles-dickens-oliver-twist-en.pdf": "https://www.mestremateo.org/media/biblioteca/obras/oliver-twist.pdf",
-    "oscar-wilde-picture-of-dorian-gray-en.pdf": "https://www.mestremateo.org/media/biblioteca/obras/the-picture-of-dorian-gray.pdf",
-    "mary-shelley-frankenstein-en.pdf": "https://www.mestremateo.org/media/biblioteca/obras/frankenstein.pdf",
-    "lewis-carroll-alices-adventures-in-wonderland-en.pdf": "https://www.mestremateo.org/media/biblioteca/obras/alices-adventures-in-wonderland.pdf",
-    "arthur-conan-doyle-adventures-sherlock-holmes-en.pdf": "https://www.mestremateo.org/media/biblioteca/obras/the-adventures-of-sherlock-holmes.pdf",
-    "mark-twain-adventures-tom-sawyer-en.pdf": "https://www.mestremateo.org/media/biblioteca/obras/the-adventures-of-tom-sawyer.pdf",
+    "mary-shelley-frankenstein-en.pdf": "https://archive.org/download/Frankenstein1818Edition/frank-a5.pdf",
+    "lewis-carroll-alices-adventures-in-wonderland-en.pdf": "https://archive.org/download/AlicesAdventuresInWonderland/alice-in-wonderland.pdf",
+    "arthur-conan-doyle-adventures-sherlock-holmes-en.pdf": "https://commons.wikimedia.org/wiki/Special:Redirect/file/The_Adventures_of_Sherlock_Holmes.pdf",
+    "mark-twain-adventures-tom-sawyer-en.pdf": "https://archive.org/download/adventuresoftoms00twaiiala/adventuresoftoms00twaiiala.pdf",
 }
 MAX_BYTES = 75 * 1024 * 1024
 MAX_TOTAL_NEW_BYTES = 250 * 1024 * 1024
