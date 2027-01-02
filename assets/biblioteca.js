@@ -34,7 +34,7 @@ window.IBGELibrary = {
   "john-locke|Dois Tratados sobre o Governo|en": "assets/books/john-locke-two-treatises-en.pdf",
   "john-locke|Ensaio sobre o Entendimento Humano|en": "assets/books/john-locke-essay-human-understanding-en.pdf",
   "georg-wilhelm-friedrich-hegel|Filosofia da História|en": "assets/books/hegel-philosophy-history-en.pdf",
-  "fiodor-dostoievski|O Idiota|en": "assets/books/dostoevsky-the-idiot-en.pdf"
+  "fiodor-dostoievski|O Idiota|en": "assets/books/dostoevsky-the-idiot-en.pdf",
   "jose-de-alencar|Iracema|pt": "assets/books/jose-de-alencar-iracema-pt.pdf",
   "jose-de-alencar|O Guarani|pt": "assets/books/jose-de-alencar-o-guarani-pt.pdf",
   "lima-barreto|Triste Fim de Policarpo Quaresma|pt": "assets/books/lima-barreto-triste-fim-policarpo-pt.pdf",
