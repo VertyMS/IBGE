@@ -158,34 +158,35 @@ def main():
                 skipped += 1
                 continue
             print(f"[{downloaded + skipped + len(missing) + 1}/{total}] {author_name} — {title}")
-            candidates = google_candidates(title, author_name)
-            if not candidates:
-                time.sleep(0.15)
-                candidates = openlibrary_candidates(title, author_name)
             success = False
-            for score, image_url, found_title, found_authors, provider in candidates:
-                try:
-                    data, content_type = request_bytes(image_url, "image/avif,image/webp,image/apng,image/*,*/*;q=0.8")
-                    ext = mimetypes.guess_extension(content_type) or ".jpg"
-                    if ext == ".jpe":
-                        ext = ".jpg"
-                    name = filename_for(slug, title, ext)
-                    path = COVER_DIR / name
-                    path.write_bytes(data)
-                    author_covers[title] = {
-                        "path": "assets/covers/" + name,
-                        "provider": provider,
-                        "source_url": image_url,
-                        "matched_title": found_title,
-                        "matched_authors": found_authors,
-                        "match_score": round(score, 3),
-                    }
-                    downloaded += 1
-                    success = True
-                    print(f"  saved {name} ({provider}, match {score:.2f})")
+            for provider_search in (google_candidates, openlibrary_candidates):
+                candidates = provider_search(title, author_name)
+                for score, image_url, found_title, found_authors, provider in candidates:
+                    try:
+                        data, content_type = request_bytes(image_url, "image/avif,image/webp,image/apng,image/*,*/*;q=0.8")
+                        ext = mimetypes.guess_extension(content_type) or ".jpg"
+                        if ext == ".jpe":
+                            ext = ".jpg"
+                        name = filename_for(slug, title, ext)
+                        path = COVER_DIR / name
+                        path.write_bytes(data)
+                        author_covers[title] = {
+                            "path": "assets/covers/" + name,
+                            "provider": provider,
+                            "source_url": image_url,
+                            "matched_title": found_title,
+                            "matched_authors": found_authors,
+                            "match_score": round(score, 3),
+                        }
+                        downloaded += 1
+                        success = True
+                        print(f"  saved {name} ({provider}, match {score:.2f})")
+                        break
+                    except Exception as exc:
+                        print("  candidate image failed:", exc)
+                if success:
                     break
-                except Exception as exc:
-                    print("  candidate image failed:", exc)
+                time.sleep(0.2)
             if not success:
                 missing.append({"author": author_name, "slug": slug, "title": title})
                 print("  no verified cover found")
