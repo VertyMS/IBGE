@@ -9,6 +9,7 @@ import subprocess
 import time
 import unicodedata
 import difflib
+import os
 
 ROOT = Path(__file__).resolve().parents[1]
 DEST = ROOT / "assets" / "books"
@@ -177,11 +178,12 @@ def download_public_domain_catalog():
         encoded = json.dumps(local_pdfs, ensure_ascii=False, indent=2)
         updated = js_text[:match.start(1)] + encoded + js_text[match.end(1):]
         source.write_text(updated, encoding="utf-8")
-    state_path.write_text(json.dumps({"checked": sorted(checked)}, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    state_path.write_text(json.dumps({"checked": sorted(checked)}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Catálogo PDF: {len(local_pdfs)} arquivos mapeados; {added_count} novos PDFs ({added_bytes:,} bytes).")
     print(f"Sem PDF integral público encontrado nesta execução: {len(unavailable)} títulos.")
 
 if __name__ == "__main__":
     for filename, source in SOURCES.items():
         download(filename, source)
-    download_public_domain_catalog()
+    if os.environ.get("HARPE_SEARCH_CATALOG_PDFS") == "1":
+        download_public_domain_catalog()
