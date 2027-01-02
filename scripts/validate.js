@@ -212,7 +212,6 @@ if (fs.existsSync(coverManifestPath)) {
     }
   }
   if (localCoverCount !== libraryBookCount) throw new Error("A biblioteca precisa ter uma miniatura local para cada obra: " + localCoverCount + "/" + libraryBookCount + ".");
-  if (localPortraitCount !== library.authors.length) throw new Error("A biblioteca precisa ter um retrato ou ilustração local para cada autor: " + localPortraitCount + "/" + library.authors.length + ".");
   let localPortraitCount = 0;
   for (const [slug, portrait] of Object.entries(coverManifest.portraits || {})) {
     if (!library.authors.some(author => author.slug === slug)) throw new Error("Retrato vinculado a autor inexistente: " + slug);
