@@ -1,4 +1,4 @@
-name: Deploy IBGE Aprovação to GitHub Pages
+name: Deploy HARP to GitHub Pages
 on:
   push:
     branches: [main]
