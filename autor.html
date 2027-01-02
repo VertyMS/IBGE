@@ -4,17 +4,18 @@ body{background:#f1eee6;color:#34342f}.topbar{background:#f7f4ec;border-color:#d
 </style></head><body><header class="topbar"><a class="brand" href="index.html"><span class="brand-mark">I</span><span>IBGE <b>Aprovação</b></span></a><nav><a href="index.html#trilhas">Matérias</a><a href="index.html#plano">Plano 30 dias</a><a href="livros.html">Biblioteca</a></nav><button id="menuBtn" class="menu-btn" aria-label="Abrir menu">☰</button></header>
 <main class="wrap"><a class="back" href="livros.html">← Voltar à biblioteca</a><section id="profile" class="profile"><div>Carregando perfil…</div></section><p class="facts">A coleção reúne obras atribuídas ao autor em ordem alfabética. A disponibilidade de traduções, PDFs e edições digitais varia conforme os direitos autorais e os acervos.</p></main>
 <script src="assets/biblioteca.js?v=20270102-bios3"></script><script>
-const slug=new URLSearchParams(location.search).get("autor");
-const author=window.IBGELibrary.authors.find(item=>item.slug===slug);
+const slug=(new URLSearchParams(location.search).get("autor")||"").trim();
+const catalog=window.IBGELibrary;
+const author=catalog?.authors?.find(item=>item.slug===slug);
 const root=document.getElementById("profile");
 const fallback='data:image/svg+xml;charset=UTF-8,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 96"><rect width="80" height="96" rx="8" fill="#e4e9df"/><circle cx="40" cy="31" r="16" fill="#9aa99b"/><path d="M12 88c2-20 13-31 28-31s26 11 28 31" fill="#9aa99b"/></svg>');
 if(author){
  document.title=author.name+" | Biblioteca IBGE Aprovação";
- const img=document.createElement("img");img.className="portrait";img.alt="Retrato de "+author.name;img.src=fallback;
+ const img=document.createElement("img");img.className="portrait";img.alt="Retrato de "+author.name;img.src=fallback;img.onerror=()=>{img.onerror=null;img.src=fallback};
  fetch("https://en.wikipedia.org/api/rest_v1/page/summary/"+encodeURIComponent(author.wiki),{headers:{accept:"application/json"}}).then(r=>{if(!r.ok)throw Error("portrait unavailable");return r.json()}).then(data=>{if(data.thumbnail?.source)img.src=data.thumbnail.source}).catch(()=>{});
  const body=document.createElement("div"),eyebrow=document.createElement("span"),h=document.createElement("h1"),years=document.createElement("div"),bio=document.createElement("p"),actions=document.createElement("div");
  eyebrow.className="eyebrow";eyebrow.textContent="PERFIL DO AUTOR";h.textContent=author.name;years.className="years";years.textContent=author.years;bio.className="bio";bio.textContent=author.biography||author.description;
  actions.className="actions";const collection=document.createElement("a");collection.href="colecao.html?autor="+encodeURIComponent(author.slug);collection.textContent="Ver coleção de livros ("+author.books.length+")";const back=document.createElement("a");back.href="livros.html";back.className="secondary";back.textContent="Todos os autores";actions.append(collection,back);body.append(eyebrow,h,years,bio,actions);root.replaceChildren(img,body);
-}else{root.className="not-found";root.textContent="Autor não encontrado. Volte à biblioteca e escolha um autor da lista."}
+}else{root.className="not-found";root.textContent=catalog?"Autor não encontrado. Volte à biblioteca e escolha um autor da lista.":"O catálogo não carregou. Atualize a página ou volte à Biblioteca."}
 document.getElementById("menuBtn").addEventListener("click",()=>document.querySelector(".topbar nav").classList.toggle("open"));
 </script></body></html>
