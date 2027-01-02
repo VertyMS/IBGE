@@ -114,7 +114,7 @@ def download_public_domain_catalog():
     match = re.search(r"localPdfs:\s*(\{[\s\S]*?\})\s*,\s*authors:", js_text)
     if not match:
         raise RuntimeError("Não foi possível localizar o mapa localPdfs no catálogo.")
-    local_pdfs = json.loads(match.group(1))
+    local_pdfs = library.get("localPdfs", {})
     added_bytes = 0
     added_count = 0
     unavailable = []
