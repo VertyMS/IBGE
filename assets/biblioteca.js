@@ -26,6 +26,10 @@ window.IBGELibrary = {
  {slug:"william-shakespeare",name:"William Shakespeare",wiki:"William_Shakespeare",years:"1564–1616",description:"Peças históricas, tragédias, comédias e sonetos.",biography:"William Shakespeare (1564–1616) foi dramaturgo e poeta inglês, nascido em Stratford-upon-Avon e ativo no teatro londrino durante a era elisabetana e o início do período jacobino. É autor de tragédias, comédias, peças históricas e sonetos que exploram ambição, poder, ciúme, amor, identidade e conflito moral. Hamlet, Macbeth, Rei Lear, Otelo e Romeu e Julieta estão entre suas obras mais conhecidas. Shakespeare trabalhou como ator e dramaturgo e esteve ligado à companhia teatral que se tornou conhecida como King's Men. Sua habilidade para combinar poesia, humor e profundidade psicológica contribuiu para a permanência de suas peças nos palcos e na literatura mundial.",featured:["Hamlet","Macbeth","Romeu e Julieta","Rei Lear","Otelo"],books:["A Comédia dos Erros","A Megera Domada","A Tempestade","Hamlet","Júlio César","Macbeth","Muito Barulho por Nada","Otelo","Rei Lear","Ricardo III","Romeu e Julieta","Sonho de uma Noite de Verão","Sonetos","O Mercador de Veneza","Noite de Reis"]},
 ],
  pdfs: {
+  "liev-tolstoi|Anna Kariênina|pt":"https://archivepublicdomain.com/files/2026/12/anna-karienina.pdf",
+  "liev-tolstoi|A Sonata a Kreutzer|pt":"https://archivepublicdomain.com/files/2026/07/a-sonata-a-kreutzer.pdf",
+  "liev-tolstoi|Guerra e Paz|pt":"https://archivepublicdomain.com/files/2026/09/guerra-e-paz.pdf",
+  "liev-tolstoi|A Morte de Ivan Ilitch|pt":"https://archivepublicdomain.com/files/2026/07/morte_de_ivan_Ilitch.pdf",
   "jane-austen|Orgulho e Preconceito|pt":"https://archivepublicdomain.com/files/2026/09/orgulho-preconceito.pdf",
   "jane-austen|Razão e Sensibilidade|pt":"https://archivepublicdomain.com/files/2026/09/razao-e-sensibilidade.pdf",
   "jane-austen|Emma|pt":"https://archivepublicdomain.com/files/2026/10/emma-baixelivros.pdf",
