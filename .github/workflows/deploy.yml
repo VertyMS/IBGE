@@ -18,6 +18,16 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      - name: Download and store book covers
+        run: |
+          python3 scripts/download_covers.py
+          if [[ -n "$(git status --short assets/covers)" ]]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add assets/covers
+            git commit -m "Add locally stored book cover thumbnails"
+            git push
+          fi
       - name: Validate JavaScript
         run: node --check assets/app.js
       - name: Validate question bank and exam scope
@@ -28,7 +38,7 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     permissions:
-      contents: read
+      contents: write
       pages: write
       id-token: write
     runs-on: ubuntu-latest
