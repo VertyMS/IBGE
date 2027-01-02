@@ -18,18 +18,6 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-      - name: Download and store verified public-domain book PDFs
-        run: |
-          python3 -m py_compile scripts/download_books.py
-          python3 scripts/download_books.py
-          if [[ -n "$(git status --short assets/books)" ]]; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add assets/books
-            git commit -m "Add verified public-domain book PDFs"
-            git pull --rebase origin main
-            git push
-          fi
       - name: Validate JavaScript
         run: node --check assets/app.js
       - name: Validate question bank and exam scope
@@ -61,6 +49,18 @@ jobs:
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add assets/covers
             git commit -m "Add locally stored book cover thumbnails"
+            git pull --rebase origin main
+            git push
+          fi
+      - name: Download and store verified public-domain book PDFs
+        run: |
+          python3 -m py_compile scripts/download_books.py
+          python3 scripts/download_books.py
+          if [[ -n "$(git status --short assets/books)" ]]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add assets/books
+            git commit -m "Add verified public-domain book PDFs"
             git pull --rebase origin main
             git push
           fi
