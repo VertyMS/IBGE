@@ -64,6 +64,12 @@ SOURCES = {
     "lewis-carroll-alices-adventures-in-wonderland-en.pdf": "https://archive.org/download/AlicesAdventuresInWonderland/alice-in-wonderland.pdf",
     "arthur-conan-doyle-adventures-sherlock-holmes-en.pdf": "https://commons.wikimedia.org/wiki/Special:Redirect/file/The_Adventures_of_Sherlock_Holmes.pdf",
     "mark-twain-adventures-tom-sawyer-en.pdf": "https://archive.org/download/adventuresoftoms00twaiiala/adventuresoftoms00twaiiala.pdf",
+    "aluisio-azevedo-casa-de-pensao-pt.pdf": "https://digital.bbm.usp.br/bitstream/bbm/4813/1/002286_COMPLETO.pdf",
+    "aluisio-azevedo-o-coruja-pt.pdf": "https://digital.bbm.usp.br/bitstream/bbm/4814/1/002289_COMPLETO.pdf",
+    "aluisio-azevedo-o-homem-pt.pdf": "https://digital.bbm.usp.br/bitstream/bbm/4893/1/002293_COMPLETO.pdf",
+    "euclides-da-cunha-os-sertoes-pt.pdf": "https://digital.bbm.usp.br/bitstream/bbm/5351/1/004518_COMPLETO.pdf",
+    "jose-de-alencar-luciola-pt.pdf": "https://digital.bbm.usp.br/bitstream/bbm/4664/1/001797_COMPLETO.pdf",
+    "alvares-de-azevedo-lira-dos-vinte-anos-pt.pdf": "https://objdigital.bn.br/objdigital2/Acervo_Digital/Livros_eletronicos/Lira%20dos%20Vinte%20Anos.pdf",
 }
 MAX_BYTES = 75 * 1024 * 1024
 MAX_TOTAL_NEW_BYTES = 250 * 1024 * 1024
