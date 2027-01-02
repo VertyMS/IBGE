@@ -178,11 +178,12 @@ for (const page of libraryPages) {
   if (!source.includes("assets/biblioteca.js")) throw new Error("Catálogo não incluído em " + page);
 }
 const booksPage = fs.readFileSync("livros.html", "utf8");
+if (!booksPage.includes('author.books.join(" ")')) throw new Error("A busca da biblioteca não indexa os títulos das obras.");
 for (const id of ["authorGrid", "authorSearch", "authorCount", "authorEmpty", "materialGrid", "materialSearch", "materialCount", "materialEmpty"]) {
   if (!booksPage.includes('id="' + id + '"')) throw new Error("Elemento da biblioteca ausente: " + id);
 }
 const collectionPage = fs.readFileSync("colecao.html", "utf8");
-if (!collectionPage.includes("openlibrary.org/search.json") || !collectionPage.includes("googleapis.com/books/v1/volumes") || !collectionPage.includes("IntersectionObserver") || !collectionPage.includes("activeCoverLookups<3")) {
+if (!collectionPage.includes("openlibrary.org/search.json") || !collectionPage.includes("googleapis.com/books/v1/volumes") || !collectionPage.includes("IntersectionObserver") || !collectionPage.includes("activeCoverLookups<3") || !collectionPage.includes("image.onerror=()=>")) {
   throw new Error("Busca resiliente, fallback ou limite de concorrência das capas ausente.");
 }
 const authorPage = fs.readFileSync("autor.html", "utf8");
