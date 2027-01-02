@@ -5,12 +5,14 @@ window.IBGELibrary = {
   "machado-de-assis|Histórias sem Data|pt":"assets/books/machado-de-assis-historias-sem-data.pdf",
   "machado-de-assis|Esaú e Jacó|pt":"assets/books/machado-de-assis-esau-e-jaco.pdf",
   "machado-de-assis|Papéis Avulsos|pt":"assets/books/machado-de-assis-papeis-avulsos.pdf",
-  "machado-de-assis|Várias Histórias|pt":"assets/books/machado-de-assis-varias-historias.pdf",
   "machado-de-assis|Quincas Borba|pt":"assets/books/machado-de-assis-quincas-borba.pdf",
-  "machado-de-assis|Iaiá Garcia|pt":"assets/books/machado-de-assis-iaia-garcia.pdf",
-  "machado-de-assis|Helena|pt":"assets/books/machado-de-assis-helena.pdf",
-  "machado-de-assis|Memórias Póstumas de Brás Cubas|pt":"assets/books/machado-de-assis-memorias-postumas.pdf",
-  "machado-de-assis|Ressurreição|pt":"assets/books/machado-de-assis-ressurreicao.pdf"
+
+
+
+
+
+
+
  },
  authors: [
  {slug:"clarice-lispector",name:"Clarice Lispector",wiki:"Clarice_Lispector",years:"1920–1977",description:"Romances, contos, crônicas e literatura introspectiva.",biography:"Clarice Lispector (1920–1977), nascida em Tchechelnik, na então Ucrânia, chegou ao Brasil com a família em 1922. De origem judaica, cresceu no Nordeste: viveu em Maceió e passou parte decisiva da infância no Recife, cidade que mais tarde associaria à descoberta de sua vida brasileira. Após a morte da mãe, mudou-se com o pai e as irmãs para o Rio de Janeiro, em 1935. Ainda jovem, começou a escrever e, em 1939, ingressou na Faculdade de Direito. No ano seguinte iniciou sua trajetória na imprensa, trabalhando como repórter e redatora; também publicou contos e colaborou com jornais e revistas ao longo de toda a carreira. Em 1943, casou-se com o diplomata Maury Gurgel Valente e lançou Perto do Coração Selvagem. O romance chamou a atenção pela linguagem ousada, pela narrativa não linear e pela investigação da consciência de sua protagonista; recebeu o Prêmio Graça Aranha em 1944 e estabeleceu Clarice como uma autora de grande originalidade. Durante os anos seguintes, acompanhou o marido em missões diplomáticas e viveu em Nápoles, Berna, Torquay e Washington. Mesmo longe do Brasil, continuou escrevendo, publicou romances e contos e teve dois filhos, Pedro e Paulo. Em 1959, separou-se e voltou ao Rio de Janeiro, onde retomou de forma intensa o trabalho jornalístico, usando também pseudônimos em colunas femininas. Entre seus livros mais conhecidos estão O Lustre, A Cidade Sitiada, Laços de Família, A Legião Estrangeira, A Maçã no Escuro, A Paixão Segundo G.H., Uma Aprendizagem ou o Livro dos Prazeres, Água Viva e A Hora da Estrela. Sua produção inclui ainda crônicas, entrevistas, literatura infantil e textos publicados postumamente, como Um Sopro de Vida. Em sua ficção, acontecimentos cotidianos frequentemente abrem caminho para experiências interiores profundas: suas personagens confrontam desejos, medos, relações familiares, identidade, liberdade e a dificuldade de expressar o que sentem. A escrita alterna introspecção, reflexão filosófica, imagens poéticas e experimentação formal, sem se limitar a uma única escola literária. Em A Hora da Estrela, publicado em 1977, a trajetória de Macabéa também expõe questões de pobreza, desigualdade e invisibilidade social. Clarice morreu no Rio de Janeiro em 9 de dezembro de 1977, um dia antes de completar 57 anos. Hoje é reconhecida como uma das autoras fundamentais da literatura brasileira, com obra traduzida e estudada internacionalmente.",featured:["A Hora da Estrela","A Paixão Segundo G.H.","Laços de Família","Perto do Coração Selvagem","Água Viva"],books:["A Hora da Estrela","A Maçã no Escuro","A Paixão Segundo G.H.","Água Viva","Aprendendo a Viver","A Descoberta do Mundo","A Legião Estrangeira","A Via Crucis do Corpo","Felicidade Clandestina","Laços de Família","Onde Estivestes de Noite","Perto do Coração Selvagem","Um Sopro de Vida","Uma Aprendizagem ou o Livro dos Prazeres"]},
