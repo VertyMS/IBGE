@@ -137,8 +137,8 @@ const library = libraryContext.window.IBGELibrary;
 if (!library || !Array.isArray(library.authors)) {
   throw new Error("Catálogo da biblioteca não foi carregado.");
 }
-if (library.authors.length < 24) {
-  throw new Error("A biblioteca não pode remover os 24 autores originais.");
+if (library.authors.length !== 42) {
+  throw new Error("A biblioteca deve preservar os 42 autores cadastrados; encontrados: " + library.authors.length + ".");
 }
 const authorSlugs = new Set();
 let libraryBookCount = 0;
@@ -154,6 +154,7 @@ for (const author of library.authors) {
   }
   libraryBookCount += author.books.length;
 }
+if (libraryBookCount !== 308) throw new Error("A biblioteca deve preservar as 308 obras cadastradas; encontradas: " + libraryBookCount + ".");
 for (const [kind, links] of [["PDF", library.pdfs || {}], ["edição", library.editions || {}], ["PDF em partes", library.pdfParts || {}]]) {
   for (const key of Object.keys(links)) {
     const [slug, title, language, ...extra] = key.split("|");
@@ -244,7 +245,7 @@ if (fs.existsSync(coverManifestPath)) {
     if (!validImage) throw new Error("Arquivo de retrato não é uma imagem válida: " + portrait.path);
     localPortraitCount++;
   }
-  if (localPortraitCount === 0) throw new Error("Nenhum retrato local foi instalado.");
+  if (localPortraitCount !== 42) throw new Error("A biblioteca deve manter 42 retratos locais; encontrados: " + localPortraitCount + ".");
   if (!booksPage.includes("assets/covers/manifest.json") || !booksPage.includes("localMedia.portraits")) {
     throw new Error("A lista de autores não carrega retratos locais.");
   }
@@ -259,5 +260,5 @@ console.log("Validação concluída.");
 console.log("Banco:", total, "questões", JSON.stringify(counts));
 console.log("Matriz oficial disponível:", JSON.stringify(officialCounts));
 console.log("Plano:", plan.length, "dias");
-console.log("Biblioteca:", library.authors.length, "autores e", libraryBookCount, "obras; links e rotas validados.");
+console.log("Biblioteca:", library.authors.length, "autores e", libraryBookCount, "obras; PDFs locais:", localPdfEntries.length, "; links e rotas validados.");
 console.log("Questões inválidas: 0 | Enunciados duplicados: 0 | IDs HTML duplicados: 0");
