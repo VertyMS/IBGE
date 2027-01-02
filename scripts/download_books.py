@@ -49,6 +49,23 @@ SOURCES = {
     "hegel-philosophy-history-en.pdf": "https://upload.wikimedia.org/wikipedia/commons/8/89/The_philosophy_of_history_%28IA_philosophyofhist00hege%29.pdf",
     "dostoevsky-the-idiot-en.pdf": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Dostoevsky_-_The_Idiot%2C_Collected_Edition%2C_1916.pdf",
 
+    "jose-de-alencar-iracema-pt.pdf": "https://digital.bbm.usp.br/bitstream/bbm/4660/1/001783_COMPLETO.pdf",
+    "jose-de-alencar-o-guarani-pt.pdf": "https://digital.bbm.usp.br/bitstream/bbm/4655/1/001775_COMPLETO.pdf",
+    "lima-barreto-triste-fim-policarpo-pt.pdf": "https://digital.bbm.usp.br/bitstream/bbm/4361/1/001181_COMPLETO.pdf",
+    "aluisio-azevedo-o-cortico-pt.pdf": "https://digital.bbm.usp.br/bitstream/bbm/4817/1/002279_COMPLETO.pdf",
+    "aluisio-azevedo-o-mulato-pt.pdf": "https://digital.bbm.usp.br/bitstream/bbm/4812/1/002298_COMPLETO.pdf",
+    "castro-alves-espumas-flutuantes-pt.pdf": "https://digital.bbm.usp.br/bitstream/bbm/4996/1/000438-1_COMPLETO.pdf",
+    "castro-alves-os-escravos-pt.pdf": "https://digital.bbm.usp.br/bitstream/bbm/4952/1/000428_COMPLETO.pdf",
+    "alvares-de-azevedo-lira-dos-vinte-anos-pt.pdf": "https://digital.bbm.usp.br/bitstream/bbm/5063/1/002384-1_COMPLETO.pdf",
+    "alvares-de-azevedo-noite-na-taverna-pt.pdf": "https://digital.bbm.usp.br/bitstream/bbm/5107/1/002303_COMPLETO.pdf",
+    "monteiro-lobato-urupes-pt.pdf": "https://digital.bbm.usp.br/bitstream/bbm/8849/1/45000046307_Output.o.pdf",
+    "raul-pompeia-o-ateneu-pt.pdf": "https://digital.bbm.usp.br/bitstream/bbm/5000/1/015056_COMPLETO.pdf",
+    "charles-dickens-oliver-twist-en.pdf": "https://www.mestremateo.org/media/biblioteca/obras/oliver-twist.pdf",
+    "oscar-wilde-picture-of-dorian-gray-en.pdf": "https://www.mestremateo.org/media/biblioteca/obras/the-picture-of-dorian-gray.pdf",
+    "mary-shelley-frankenstein-en.pdf": "https://www.mestremateo.org/media/biblioteca/obras/frankenstein.pdf",
+    "lewis-carroll-alices-adventures-in-wonderland-en.pdf": "https://www.mestremateo.org/media/biblioteca/obras/alices-adventures-in-wonderland.pdf",
+    "arthur-conan-doyle-adventures-sherlock-holmes-en.pdf": "https://www.mestremateo.org/media/biblioteca/obras/the-adventures-of-sherlock-holmes.pdf",
+    "mark-twain-adventures-tom-sawyer-en.pdf": "https://www.mestremateo.org/media/biblioteca/obras/the-adventures-of-tom-sawyer.pdf",
 }
 MAX_BYTES = 75 * 1024 * 1024
 MAX_TOTAL_NEW_BYTES = 250 * 1024 * 1024
