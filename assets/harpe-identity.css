@@ -19,7 +19,7 @@ body{font-family:Inter,Manrope,system-ui,sans-serif}
 .topbar,.nav,.reader-top{background:var(--ui-header)!important;border-color:#393342!important;color:#f4f1f7!important}
 .brand,.logo,.reader-brand{color:#f4f1f7!important;text-decoration:none!important}
 .brand small,.logo small,.reader-brand small{color:#c9bfd4!important}
-.brand-emblem{display:block;width:58px;height:58px;object-fit:contain;flex:0 0 auto;filter:drop-shadow(0 3px 10px #0009)}
+.brand-emblem{display:block;width:58px;height:58px;object-fit:contain;flex:0 0 auto;filter:drop-shadow(0 3px 10px #0009);mix-blend-mode:screen}
 .logo{gap:8px}.logo .brand-emblem{width:68px;height:68px}
 .reader-brand{display:flex;align-items:center;gap:8px;font-weight:850}.reader-brand img{width:48px;height:48px;object-fit:contain}
 .reader-brand small{display:block;font-size:9px;letter-spacing:1px}
@@ -68,7 +68,7 @@ body:before{
   box-shadow:0 30px 100px #0008,inset 0 1px #ffffff18,0 0 48px #7845b422!important;
   border-radius:34px!important;transform:none!important;
 }
-.core .hero-emblem{display:block;width:176px;height:176px;object-fit:contain;filter:drop-shadow(0 6px 18px #0009);animation:harp-float 6s ease-in-out infinite}
+.core .hero-emblem{display:block;width:176px;height:176px;object-fit:contain;filter:drop-shadow(0 6px 18px #0009);mix-blend-mode:screen;animation:harp-float 6s ease-in-out infinite}
 .float-card{background:#17151ddd!important;border-color:#76569b99!important;color:#f5f1f8!important}
 .float-card small{color:#c9bfd4!important}
 .pulse{background:var(--harp-green)!important;box-shadow:0 0 12px var(--harp-green)!important}
