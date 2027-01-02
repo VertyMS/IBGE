@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#344640">
+<meta name="description" content="Obras essenciais e coleção completa de autores da Biblioteca IBGE Aprovação.">
+<title>Coleção de obras | HARPe</title>
+<link rel="stylesheet" href="../assets/style.css?v=20270102-biblioteca-revisao">
+<style>
+:root{color-scheme:light}
+body{background:#f1eee6;color:#34342f}
+.topbar{background:#f7f4ec;border-color:#ddd8cc}.brand{color:#343b3a}.topbar nav a{color:#59645f}
+.collection-wrap{max-width:1080px;margin:34px auto;padding:0 22px 50px}
+.back{display:inline-block;color:#496257;font-weight:750;text-decoration:none;margin-bottom:18px}
+.hero{background:#344640;color:#f6f3eb;border-radius:17px;padding:clamp(25px,5vw,42px)}
+.eyebrow{font-size:10px;letter-spacing:1.5px;font-weight:850;color:#c4d1c6}
+.hero h1{font-size:clamp(28px,5vw,44px);margin:10px 0}.hero p{max-width:780px;line-height:1.75;color:#e0e4dc;margin:0}
+.summary{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.pill{background:#ffffff18;border:1px solid #ffffff26;border-radius:30px;padding:7px 11px;font-size:11px;font-weight:750}
+.toolbar{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:24px 0 18px}
+.search{width:min(100%,420px);padding:13px 15px;border:1px solid #d8d2c5;border-radius:9px;background:#faf8f2;color:#34342f;font:inherit}
+.section-heading{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:28px 0 13px}.section-heading h2{margin:0;color:#344640;font-size:21px}.section-heading p{margin:0;color:#77796f;font-size:12px}
+.books{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.book{background:#faf8f2;border:1px solid #ded9ce;border-radius:12px;padding:14px;display:flex;flex-direction:row;align-items:stretch;gap:14px;min-height:145px}.book-cover{position:relative;flex:0 0 76px;width:76px;height:112px;border-radius:5px;background:linear-gradient(145deg,#d7ddd2,#aab9aa);box-shadow:2px 3px 8px #25291f24;overflow:hidden}.book-cover-image{display:none;width:100%;height:100%;object-fit:cover;object-position:center}.book-cover-fallback{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:7px;color:#344640;font-family:Georgia,serif;font-size:11px;line-height:1.25;font-weight:700;overflow:hidden}.book-content{display:flex;flex:1;min-width:0;flex-direction:column;gap:9px}
+.book.featured{border-color:#bdc9bb;box-shadow:0 4px 14px #3446400b}
+.book h3{font-size:15px;line-height:1.4;margin:0;color:#344640}.book-title-link a{color:inherit;text-decoration:none}.book-title-link a:hover{text-decoration:underline;text-underline-offset:3px}.book .author-note{font-size:11px;color:#74776e;line-height:1.5}
+.book-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto}.book-actions a{font-size:11px;font-weight:800;text-decoration:none;background:#e9ece4;color:#496257;border-radius:7px;padding:9px 10px}
+.book-actions a.pdf{background:#52685e;color:#fff}.book-actions a:hover{filter:brightness(.96)}.edition-unavailable{font-size:10px;font-weight:700;color:#8b6b4c;background:#eee9df;border-radius:7px;padding:9px 10px}
+.note{margin-top:24px;padding:16px 18px;background:#e8e5dc;border-radius:10px;color:#5f6259;font-size:12px;line-height:1.65}
+.empty{display:none;padding:22px;color:#6e7068;background:#faf8f2;border-radius:10px}
+@media(max-width:650px){.books{grid-template-columns:1fr}.toolbar{align-items:stretch;flex-direction:column}.search{width:100%}.section-heading{align-items:start;flex-direction:column}.book{padding:12px;gap:12px}.book-cover{flex-basis:68px;width:68px;height:100px}}
+</style>
+<link rel="stylesheet" href="../assets/theme.css?v=20270102-themes1">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="../index.html"><span class="brand-mark">H</span><span>HARPe <b>· IBGE</b></span></a><nav><a href="index.html#trilhas">Matérias</a><a href="index.html#plano">Plano 30 dias</a><a href="index.html#provas">Simulados</a><a href="livros.html" aria-current="page">Biblioteca</a></nav><button id="menuBtn" class="menu-btn" aria-label="Abrir menu">☰</button></header>
+<main class="collection-wrap">
+<a class="back" href="livros.html">← Voltar à Biblioteca</a>
+<section class="hero"><span class="eyebrow">ESTANTE DO AUTOR</span><h1 id="authorName">Carregando coleção…</h1><p id="authorBio">Preparando a seleção de obras famosas e a coleção completa.</p><div class="summary"><span class="pill" id="featuredCount"></span><span class="pill" id="allCount"></span></div></section>
+<div class="toolbar"><input id="filter" class="search" type="search" placeholder="Buscar um livro nesta coleção…" aria-label="Buscar livro"><span id="resultCount" class="trust-note"></span></div>
+<section id="featuredSection"><div class="section-heading"><h2>Obras famosas</h2><p>As cinco obras mais conhecidas deste autor, quando há cinco títulos catalogados.</p></div><div class="books" id="featuredBooks"></div></section>
+<section id="otherSection"><div class="section-heading"><h2>Outras obras do autor</h2><p>Lista complementar em ordem alfabética.</p></div><div class="books" id="otherBooks"></div></section>
+<p id="empty" class="empty">Nenhuma obra corresponde à busca.</p>
+<div class="note"><b>Sobre os arquivos:</b> o botão em português abre diretamente um PDF integral quando há uma edição legal identificada. Obras sem PDF confirmado ficam sinalizadas, sem redirecionamento para buscas ou catálogos. A equipe está ampliando o acervo.</div>
+</main>
+<script src="../assets/biblioteca.js?v=20270102-localpdf1"></script>
+<script>
+(function(){
+ const byId=id=>document.getElementById(id);
+ const fail=message=>{byId("authorName").textContent="Coleção indisponível";byId("authorBio").textContent=message;byId("featuredBooks").textContent="Não foi possível carregar o catálogo. Volte à Biblioteca e tente novamente.";byId("featuredSection").hidden=true;byId("otherSection").hidden=true;};
+ try{
+  const catalog=window.IBGELibrary;
+  if(!catalog||!Array.isArray(catalog.authors))throw new Error("O catálogo de livros não carregou. Atualize a página e tente novamente.");
+  const slug=(new URLSearchParams(location.search).get("autor")||"").trim().toLocaleLowerCase("pt-BR");
+  const author=catalog.authors.find(item=>String(item.slug||"").trim().toLocaleLowerCase("pt-BR")===slug);
+  if(!author)throw new Error("Autor não encontrado. Volte à Biblioteca e escolha um nome da lista.");
+  const featured=(author.featured||[]).filter(title=>author.books.includes(title));
+  const others=author.books.filter(title=>!featured.includes(title)).sort((a,b)=>a.localeCompare(b,"pt-BR",{sensitivity:"base"}));
+  byId("authorName").textContent=author.name;
+  document.title=author.name+" | Coleção de obras";
+  byId("authorBio").textContent=author.biography||author.description||"Obras selecionadas deste autor.";
+  byId("featuredCount").textContent=featured.length+" obras famosas";
+  byId("allCount").textContent=author.books.length+" obras no catálogo";
+  const localPdfs=catalog.localPdfs||{};
+  let coverManifest={covers:{}};
+  function loadCover(img,title,fallback){
+   const item=coverManifest.covers?.[author.slug]?.[title];
+   if(item?.path){
+    img.src=item.path;
+    img.alt="Capa de "+title+" — "+author.name;
+    img.style.display="block";
+    fallback.style.display="none";
+    img.dataset.coverSource=item.provider||"Acervo de capas";
+   }
+  }
+  function makeCard(title,isFeatured){
+   const card=document.createElement("article");card.className="book"+(isFeatured?" featured":"");
+   const cover=document.createElement("div");cover.className="book-cover";
+   const fallback=document.createElement("span");fallback.className="book-cover-fallback";fallback.setAttribute("role","img");fallback.setAttribute("aria-label","Miniatura indisponível para "+title);fallback.textContent=title;
+   const image=document.createElement("img");image.className="book-cover-image";image.alt="Capa de "+title;image.loading="lazy";image.decoding="async";image.onerror=()=>{image.style.display="none";fallback.style.display="grid";};cover.append(image,fallback);
+   const h=document.createElement("h3");
+   const ptKey=author.slug+"|"+title+"|pt";
+   const directPdf=localPdfs[ptKey];
+   if(directPdf){const bookLink=document.createElement("a");bookLink.href=directPdf;bookLink.target="_blank";bookLink.rel="noopener";bookLink.textContent=title;bookLink.title="Abrir PDF hospedado nesta biblioteca";h.append(bookLink);h.classList.add("book-title-link");}
+   else h.textContent=title;
+   const content=document.createElement("div");content.className="book-content";
+   const note=document.createElement("div");note.className="author-note";note.textContent=directPdf?"PDF integral hospedado nesta biblioteca.":"PDF ainda não hospedado nesta biblioteca.";
+   const actions=document.createElement("div");actions.className="book-actions";
+   if(directPdf){const a=document.createElement("a");a.href=directPdf;a.target="_blank";a.rel="noopener";a.textContent="Abrir PDF em português ↗";a.className="pdf";actions.append(a);}
+   else {const unavailable=document.createElement("span");unavailable.className="edition-unavailable";unavailable.textContent="PDF em português ainda não disponível";unavailable.title="O livro só ficará clicável quando o arquivo PDF estiver hospedado no próprio site.";actions.append(unavailable);}
+   const english=document.createElement("span");english.className="edition-unavailable";english.textContent="PDF em inglês ainda não hospedado";actions.append(english);
+   content.append(h,note,actions);card.append(cover,content);loadCover(image,title,fallback,cover);return card;
+  }
+  function render(){
+   const q=byId("filter").value.trim().toLocaleLowerCase("pt-BR");
+   const shownFeatured=featured.filter(t=>t.toLocaleLowerCase("pt-BR").includes(q));
+   const shownOthers=others.filter(t=>t.toLocaleLowerCase("pt-BR").includes(q));
+   byId("featuredBooks").replaceChildren(...shownFeatured.map(t=>makeCard(t,true)));
+   byId("otherBooks").replaceChildren(...shownOthers.map(t=>makeCard(t,false)));
+   byId("featuredSection").hidden=!shownFeatured.length;
+   byId("otherSection").hidden=!shownOthers.length;
+   byId("empty").style.display=shownFeatured.length+shownOthers.length?"none":"block";
+   byId("resultCount").textContent=(shownFeatured.length+shownOthers.length)+" de "+author.books.length+" obras";
+  }
+  byId("filter").addEventListener("input",render);fetch("../assets/covers/manifest.json?v=20270102-local1").then(response=>{if(!response.ok)throw new Error("Manifesto de capas ainda não publicado");return response.json();}).then(data=>{coverManifest=data||{covers:{}};render();}).catch(error=>{console.warn("Não foi possível carregar o acervo local de capas:",error);render();});
+  byId("menuBtn")?.addEventListener("click",()=>document.querySelector(".topbar nav")?.classList.toggle("open"));
+ }catch(error){console.error("Falha ao abrir coleção:",error);fail(error.message||"Erro inesperado.");}
+})();
+</script>
+<script src="../assets/theme.js?v=20270102-themes1"></script>
+</body></html>
