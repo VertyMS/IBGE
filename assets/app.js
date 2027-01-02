@@ -546,7 +546,7 @@ function renderWeekly(){
 }
 function renderHistory(){const h=loadHistory();$("doneCount").textContent=h.length;$("bestScore").textContent=h.length?Math.max(...h.map(x=>x.percent))+"%":"—";$("history").innerHTML=h.length?h.map(x=>`<div class="history-row"><div><b>${x.name}</b><small>${x.date} · ${x.correct}/${x.total} acertos</small></div><strong>${x.percent}%</strong></div>`).join(""):'<div class="empty-state">Você ainda não concluiu nenhum simulado. Seu histórico aparecerá aqui.</div>';renderWeekly()}
 function updateCounts(){$("bankCount").textContent=bank.length;[P,M,T,R].forEach(s=>{$("count"+s).textContent=bank.filter(q=>q.subject===s).length})}
-function begin(kind,sub=null){clearInterval(timer);practicePaused=false;$("pausePractice").classList.toggle("hidden",kind!=="practice");$("pausePractice").textContent="Ⅱ Pausar tempo";mode=kind;subjectFilter=sub;finished=false;let pool=sub?bank.filter(q=>q.subject===sub):(["full","quick","surprise"].includes(kind)?bank.filter(isOfficialQuestion):bank);let count=kind==="full"?60:kind==="practice"?175:kind==="quick"?20:kind==="surprise"?30:sub===R?25:Math.min(15,pool.length);if(kind==="full"){const p=shuffle(pool.filter(q=>q.subject===P)).slice(0,15),m=shuffle(pool.filter(q=>q.subject===M)).slice(0,15),t=shuffle(pool.filter(q=>q.subject===T)).slice(0,30);test=[...p,...m,...t];if(test.length!==60||p.length!==15||m.length!==15||t.length!==30||test.some(q=>!Array.isArray(q.opts)||q.opts.length!==5||!Number.isInteger(q.answer)||q.answer<0||q.answer>4))throw new Error("O banco não atende à estrutura oficial do Simulado (15 Português, 15 Matemática e 30 Técnicas; cinco alternativas).");}else if(kind==="practice"){
+function begin(kind,sub=null,requestedCount=null){clearInterval(timer);practicePaused=false;$("pausePractice").classList.toggle("hidden",kind!=="practice");$("pausePractice").textContent="Ⅱ Pausar tempo";mode=kind;subjectFilter=sub;finished=false;let pool=sub?bank.filter(q=>q.subject===sub):(["full","quick","surprise"].includes(kind)?bank.filter(isOfficialQuestion):bank);let count=Number.isInteger(requestedCount)&&requestedCount>0?Math.min(requestedCount,pool.length):kind==="full"?60:kind==="practice"?175:kind==="quick"?20:kind==="surprise"?30:sub===R?25:Math.min(15,pool.length);if(kind==="full"){const p=shuffle(pool.filter(q=>q.subject===P)).slice(0,15),m=shuffle(pool.filter(q=>q.subject===M)).slice(0,15),t=shuffle(pool.filter(q=>q.subject===T)).slice(0,30);test=[...p,...m,...t];if(test.length!==60||p.length!==15||m.length!==15||t.length!==30||test.some(q=>!Array.isArray(q.opts)||q.opts.length!==5||!Number.isInteger(q.answer)||q.answer<0||q.answer>4))throw new Error("O banco não atende à estrutura oficial do Simulado (15 Português, 15 Matemática e 30 Técnicas; cinco alternativas).");}else if(kind==="practice"){
  const all=loadHistory().flatMap(x=>x.items||[]);
  const stats=[P,M,R,T].map(subject=>{const a=all.filter(x=>x.subject===subject);return {subject,n:a.length,p:a.length?Math.round(a.filter(x=>x.correct).length/a.length*100):50}});
  const base=[40,40,25,70],minimum=[30,30,20,55],average=stats.reduce((sum,s)=>sum+(s.n>=5?s.p:50),0)/4,quotas=base.map((n,i)=>{const s=stats[i],performance=s.n>=5?s.p:50;return Math.max(minimum[i],Math.min(n+8,n+Math.round((average-performance)/5)))});
@@ -581,7 +581,7 @@ function renderStudyPlan(){
  $("planProgressText").textContent=done+"/30";
  $("planProgressBar").style.width=(done/30*100)+"%";
  $("planProgressBar").parentElement.setAttribute("aria-valuenow",String(done));
- root.innerHTML=STUDY_PLAN.map((item,i)=>`<article class="plan-day ${state[i]===true?"done":""}">
+ root.innerHTML=STUDY_PLAN.map((item,i)=>`<article class="plan-day ${state[i]===true?"done":""}" data-plan-open="${i}" role="link" tabindex="0" aria-label="Abrir atividade: ${item[0]} · ${item[1]}">
   <input type="checkbox" id="planDay${i+1}" data-plan-day="${i}" ${state[i]===true?"checked":""} aria-label="Marcar dia ${i+1} como concluído">
   <div class="plan-day-copy"><strong>${item[0]} · ${item[1]}</strong><p>${item[2]}</p><small>${item[3]}</small></div>
  </article>`).join("");
@@ -589,6 +589,28 @@ function renderStudyPlan(){
   const next=loadStudyPlan();next[el.dataset.planDay]=el.checked;
   localStorage.setItem(PLAN_STORAGE_KEY,JSON.stringify(next));renderStudyPlan();
  }));
+ root.querySelectorAll("[data-plan-open]").forEach(card=>{
+  const open=()=>openStudyActivity(Number(card.dataset.planOpen));
+  card.addEventListener("click",event=>{if(event.target.closest("input,button,a"))return;open()});
+  card.addEventListener("keydown",event=>{
+   if((event.key==="Enter"||event.key===" ")&&event.target===card){event.preventDefault();open()}
+  });
+ });
+}
+function openStudyActivity(dayIndex){
+ const item=STUDY_PLAN[dayIndex];if(!item)return;
+ if([0,20,26].includes(dayIndex)){begin("full");return}
+ if(dayIndex===6){begin("surprise",null,30);return}
+ if(dayIndex===13){begin("surprise",null,45);return}
+ if(dayIndex===27){begin("quick",null,20);return}
+ if(dayIndex===28||dayIndex===29){
+  $("dia-prova").scrollIntoView({behavior:"smooth",block:"start"});return;
+ }
+ const subject=item[3].startsWith("Português")?P:item[3].startsWith("Matemática")?M:item[3].startsWith("Técnicos")?T:null;
+ const match=item[3].match(/(\d+)\s+questões/);
+ const count=match?Number(match[1]):15;
+ if(subject){begin("quick",subject,count);return}
+ $("provas").scrollIntoView({behavior:"smooth",block:"start"});
 }
 $("resetPlan").addEventListener("click",()=>{
  if(confirm("Reiniciar o plano de 30 dias? Isso não apaga o histórico de provas nem o caderno de erros.")){
