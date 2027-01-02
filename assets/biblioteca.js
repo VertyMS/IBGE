@@ -28,8 +28,8 @@ window.IBGELibrary = {
  pdfs: {
   "machado-de-assis|A Mão e a Luva|pt":"https://domainpublic.files.wordpress.com/2022/01/amaoealuva.pdf",
   "machado-de-assis|Histórias da Meia-Noite|pt":"https://mec.usrfiles.com/ugd/5ca0e9_f2d8dded26d747a6a1a7e50f074cf6ce.pdf",
-  "machado-de-assis|Iaiá Garcia|pt":"http://machado.mec.gov.br/obra-completa-lista/item/download/17_bff5cb6c81c213a22c492d69505ac411",
-  "machado-de-assis|Memorial de Aires|pt":"http://machado.mec.gov.br/obra-completa-lista/item/download/10_3b418d3289f560235fccf338378de5bf?.pdf",
+  "machado-de-assis|Iaiá Garcia|pt":"https://digital.bbm.usp.br/bitstream/bbm/4775/1/002147_COMPLETO.pdf",
+  "machado-de-assis|Memorial de Aires|pt":"https://sacipontal.org/biblioteca/livros/memorial-de-aires.pdf",
     "william-shakespeare|A Megera Domada|pt":"https://archivepublicdomain.com/files/2026/12/a-megera-domada.pdf",
   "william-shakespeare|Júlio César|pt":"https://archivepublicdomain.com/files/2026/12/julio-cesar.pdf",
   "william-shakespeare|O Mercador de Veneza|pt":"https://domainpublic.files.wordpress.com/2022/01/mercado-veneza.pdf",
