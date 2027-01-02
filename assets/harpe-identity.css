@@ -1,0 +1,45 @@
+/* HARPe — identidade visual oficial inspirada no emblema da águia, onça e serpente. */
+:root{
+ --ui-bg:#f3f0e9;--ui-surface:#fffdf8;--ui-surface-2:#e9e5dc;--ui-text:#24242b;--ui-muted:#686873;--ui-line:#d6d0c5;--ui-accent:#6840a4;--ui-accent-soft:#eee7f7;--ui-header:#17151d;
+ --harpe-purple:#713ca8;--harpe-green:#087b61;--harpe-gold:#c39a35;--harpe-silver:#aeb4c0;--harpe-black:#111116;
+}
+:root[data-theme="dark"]{
+ color-scheme:dark;--ui-bg:#101015;--ui-surface:#1b1a22;--ui-surface-2:#25232d;--ui-text:#eeedf2;--ui-muted:#b5b1bf;--ui-line:#393542;--ui-accent:#b18be7;--ui-accent-soft:#332744;--ui-header:#121117;
+}
+html,body{background:var(--ui-bg)!important;color:var(--ui-text)}
+body{font-family:Inter,Manrope,system-ui,sans-serif}
+.topbar,.nav{background:var(--ui-header)!important;border-color:#393342!important;color:#f4f1f7!important}
+.brand,.logo{color:#f4f1f7!important}
+.brand small,.logo small{color:#c3b9d2!important}
+.brand-mark{background:linear-gradient(145deg,var(--harpe-purple),var(--harpe-green))!important;color:#fff!important;border:1px solid #c39a35!important}
+.brand-emblem{display:block;width:58px;height:58px;object-fit:contain;flex:0 0 auto;filter:drop-shadow(0 3px 10px #0009)}
+.logo{gap:8px}.logo .brand-emblem{width:66px;height:66px}
+.nav-links,.nav-links a{color:#d7d0e0!important}.nav-links a:hover{color:#d8b65d!important}
+.nav-cta{border-color:#8c6ab8!important;color:#e1c5ff!important}
+.harpe-home-link{color:#e0c36d!important;border-color:#8c6b36!important}
+.hero h1 em,.kicker,.eyebrow{color:var(--harpe-purple)!important}
+.hero .hero-copy>p,.hero>div>p{color:var(--ui-muted)!important}
+.primary,.actions a,.book-actions a.pdf{background:linear-gradient(110deg,#6840a4,#087b61)!important;color:#fff!important;box-shadow:0 8px 22px #4b2c751c!important}
+.primary:hover{filter:brightness(1.12)}
+.secondary,.library-tab,.book-links a{background:var(--ui-accent-soft)!important;color:var(--ui-accent)!important;border-color:var(--ui-line)!important}
+.hero-card,.library-hero,.collection-wrap .hero{background:linear-gradient(125deg,#17151d 0%,#332047 54%,#123d35 100%)!important;color:#f5f1f8!important;border:1px solid #76569b}
+.hero-card p,.library-hero p,.collection-wrap .hero p{color:#d4cbdc!important}
+.subject-card,.exam-card,.book-card,.author-card,.book,.profile,.weekly-report,.quiz-section,.history-row,.infinite-note,.empty-state{background:var(--ui-surface)!important;color:var(--ui-text)!important;border-color:var(--ui-line)!important}
+.section-head h2,.subject-card h3,.exam-card h3,.book-card h3,.author-info h3,.book h3,.profile h1,.section-heading h2{color:var(--ui-text)!important}
+.subject-card p,.exam-card p,.author-info p,.author-years,.book .author-note,.book-card p,.section-head>p,.section-heading p,.trust-note{color:var(--ui-muted)!important}
+.book-icon,.subject-symbol,.pill,.book-tag{background:var(--ui-accent-soft)!important;color:var(--ui-accent)!important}
+.exam-section,.disclaimer,.plan-note,.library-footnote,.note,.facts{background:var(--ui-surface-2)!important;color:var(--ui-muted)!important}
+.search,.library-search,.collection-wrap .search{background:var(--ui-surface)!important;color:var(--ui-text)!important;border-color:var(--ui-line)!important}
+.library-tab[aria-selected="true"]{background:linear-gradient(110deg,#6840a4,#087b61)!important;color:#fff!important}
+.footer,footer{background:var(--ui-header)!important;color:#bcb5c7!important;border-color:#393342!important}
+.footer span,footer span:first-child{color:#e4c76f!important}
+.core{background:transparent!important;border:0!important;box-shadow:none!important;transform:none!important}
+.core .hero-emblem{width:min(100%,310px);height:auto;object-fit:contain;filter:drop-shadow(0 16px 35px #000b);animation:harpe-float 6s ease-in-out infinite}
+.orbit{border-color:#9870bb44!important}.orbit:before{background:var(--harpe-gold)!important;box-shadow:0 0 22px var(--harpe-gold)!important}.orbit:after{background:var(--harpe-green)!important;box-shadow:0 0 22px var(--harpe-green)!important}
+.logo-mark{display:none}
+.profile .portrait{border:1px solid var(--ui-line);box-shadow:0 8px 24px #0002}
+a:hover{ text-decoration-color:var(--harpe-gold)}
+:focus-visible{outline:3px solid var(--harpe-gold)!important;outline-offset:3px}
+@keyframes harpe-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+@media(max-width:800px){.brand-emblem{width:46px;height:46px}.logo .brand-emblem{width:52px;height:52px}.nav{padding-inline:18px}.topbar{padding-inline:16px}}
+@media(prefers-reduced-motion:reduce){.core .hero-emblem{animation:none}}
