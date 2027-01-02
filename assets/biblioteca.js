@@ -24,8 +24,7 @@ window.IBGELibrary = {
  {slug:"simone-de-beauvoir",name:"Simone de Beauvoir",wiki:"Simone_de_Beauvoir",years:"1908–1986",description:"Filosofia existencialista, romances, memórias e ensaios.",books:["A Convidada","A Força das Coisas","A Força da Idade","A Mulher Desiludida","A Velhice","As Belas Imagens","O Sangue dos Outros","Os Mandarins","O Segundo Sexo","Uma Morte Muito Suave","Todos os Homens São Mortais"]},
  {slug:"virginia-woolf",name:"Virginia Woolf",wiki:"Virginia_Woolf",years:"1882–1941",description:"Romances modernistas, contos, ensaios e diários.",books:["A Marca na Parede","A Senhora Dalloway","Ao Farol","As Ondas","Entre os Atos","Flush","Jacob's Room","Noite e Dia","Orlando","Os Anos","Os Contos de Kew Gardens","Um Teto Todo Seu","Um Quarto Só Seu","Uma Viagem ao Farol","A Viagem"]},
  {slug:"william-shakespeare",name:"William Shakespeare",wiki:"William_Shakespeare",years:"1564–1616",description:"Peças históricas, tragédias, comédias e sonetos.",books:["A Comédia dos Erros","A Megera Domada","A Tempestade","Hamlet","Júlio César","Macbeth","Muito Barulho por Nada","Otelo","Rei Lear","Ricardo III","Romeu e Julieta","Sonho de uma Noite de Verão","Sonetos","O Mercador de Veneza","Noite de Reis"]},
- {slug:"dante-alighieri",name:"Dante Alighieri",wiki:"Dante_Alighieri",years:"1265–1321",description:"Poesia, filosofia e literatura medieval italiana.",books:["A Divina Comédia","A Vida Nova","As Rimas","Convívio","De Monarchia","Éclogas","Epístolas"]}
- ],
+],
  pdfs: {
   "machado-de-assis|Dom Casmurro|pt":"https://commons.wikimedia.org/wiki/File:Dom_Casmurro-1899.pdf",
   "machado-de-assis|Memórias Póstumas de Brás Cubas|pt":"https://pt.wikisource.org/wiki/Mem%C3%B3rias_P%C3%B3stumas_de_Br%C3%A1s_Cubas",
