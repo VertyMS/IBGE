@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#202833">
+<meta name="description" content="Leitor de livros em PDF da Biblioteca IBGE Aprovação.">
+<title>Leitor de livros | HARPe</title>
+<link rel="stylesheet" href="../assets/theme.css?v=20270102-themes1">
+<link rel="stylesheet" href="../assets/leitor.css?v=20270102-reader1">
+</head>
+<body class="reader-page">
+<header class="reader-top">
+<a class="reader-back" href="livros.html">← Biblioteca</a>
+<div class="reader-heading"><strong id="bookTitle">Leitor de livros</strong><span id="readerStatus">Preparando documento…</span></div>
+<a id="downloadPdf" class="reader-download" href="#" target="_blank" rel="noopener" hidden>Baixar PDF ↗</a>
+</header>
+<main class="reader-shell">
+<section class="reader-toolbar" aria-label="Controles do leitor">
+<div class="reader-group"><button id="prevPage" type="button" disabled>‹</button><label for="pageNumber">Página</label><input id="pageNumber" type="number" min="1" value="1" disabled><span id="pageCount">/ —</span><button id="nextPage" type="button" disabled>›</button></div>
+<div class="reader-group"><button id="zoomOut" type="button" disabled>−</button><span id="zoomLabel">100%</span><button id="zoomIn" type="button" disabled>+</button><button id="fitWidth" type="button" disabled>Ajustar</button></div>
+<div class="reader-group"><input id="searchText" type="search" placeholder="Buscar no livro" aria-label="Buscar no livro"><button id="findNext" type="button" disabled>Buscar</button><span id="searchStatus" aria-live="polite"></span></div>
+<button id="fullscreen" type="button">Tela cheia</button>
+</section>
+<section id="documentArea" class="document-area">
+<div id="loading" class="reader-message">Carregando o livro…</div>
+<canvas id="pdfCanvas" aria-label="Página do livro em PDF"></canvas><iframe id="fallbackFrame" title="Visualizador de PDF original" hidden></iframe>
+<div id="readerError" class="reader-message" hidden></div>
+</section>
+<p class="reader-footnote">Se o documento não carregar, a fonte pode bloquear a leitura incorporada. Use “Abrir PDF original” para acessar o arquivo na instituição de origem.</p>
+</main>
+<script src="../assets/theme.js?v=20270102-themes1"></script>
+<script type="module" src="../assets/leitor.js?v=20270102-reader1"></script>
+</body></html>
