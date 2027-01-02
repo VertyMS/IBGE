@@ -208,7 +208,11 @@ def main():
         for index, title in enumerate(author.get("books", []), 1):
             existing = author_covers.get(title)
             if existing and (ROOT / existing.get("path", "")).is_file():
-                if existing.get("generated") or existing.get("match_score") == 1.0:
+                # Preserve a real catalog cover, but never treat a generated
+                # title placeholder as a successful match. Retry those on each
+                # run so newly available Google Books/Open Library records can
+                # replace them with an actual edition cover.
+                if not existing.get("generated"):
                     skipped += 1
                     continue
                 try:
