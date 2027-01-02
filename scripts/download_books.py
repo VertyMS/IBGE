@@ -89,23 +89,23 @@ def download(name: str, url: str) -> None:
     })
     data = None
     content_type = ""
-    for attempt in range(4):
+    for attempt in range(2):
         try:
-            with urlopen(request, timeout=90) as response:
+            with urlopen(request, timeout=25) as response:
                 content_type = response.headers.get("Content-Type", "").lower()
                 data = response.read(MAX_BYTES + 1)
             break
         except HTTPError as exc:
             retryable = exc.code == 429 or 500 <= exc.code <= 599
-            if retryable and attempt < 3:
-                delay = 5 * (attempt + 1)
+            if retryable and attempt < 1:
+                delay = 3 * (attempt + 1)
                 print(f"Limite/instabilidade da fonte para {name}; nova tentativa em {delay}s.")
                 time.sleep(delay)
                 continue
             print(f"PDF indisponível nesta fonte; seguindo para os demais: {name}: {exc}")
             return False
         except Exception as exc:
-            if attempt < 3:
+            if attempt < 1:
                 delay = 3 * (attempt + 1)
                 print(f"Falha temporária em {name}; nova tentativa em {delay}s: {exc}")
                 time.sleep(delay)
