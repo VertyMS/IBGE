@@ -227,10 +227,13 @@ for (const page of libraryPages) {
 const booksPage = fs.readFileSync("livros.html", "utf8");
 if (!booksPage.includes('author.books.join(" ")')) throw new Error("A busca da biblioteca não indexa os títulos das obras.");
 if (!html.includes("Edital nº 03/2026") || !html.includes("Conhecimentos Técnicos") || !html.includes("Checklist para o dia da prova")) throw new Error("Área IBGE sem os conteúdos e materiais de estudo essenciais.");
-for (const id of ["authorGrid", "authorSearch", "authorCount", "authorEmpty", "materialGrid", "materialSearch", "materialCount", "materialEmpty"]) {
-  if (!booksPage.includes('id="' + id + '"')) throw new Error("Elemento da biblioteca ausente: " + id);
+for (const id of ["authorGrid", "authorSearch", "authorCount", "authorEmpty"]) {
+  if (!booksPage.includes('id="' + id + '"')) throw new Error("Elemento da lista de autores ausente: " + id);
 }
 const collectionPage = fs.readFileSync("colecao.html", "utf8");
+for (const id of ["filter", "resultCount", "featuredBooks", "otherBooks", "empty"]) {
+  if (!collectionPage.includes('id="' + id + '"')) throw new Error("Elemento da coleção de livros ausente: " + id);
+}
 if (!collectionPage.includes("assets/covers/manifest.json") || !collectionPage.includes("coverManifest.covers")) {
   throw new Error("A coleção precisa carregar as capas locais do manifesto.");
 }

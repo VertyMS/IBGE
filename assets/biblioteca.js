@@ -1,4 +1,4 @@
-/* Catálogo editorial da Biblioteca IBGE Aprovação.
+/* Catálogo editorial da Biblioteca HARP.
    Links externos são de acervos/catálogos; somente URLs em pdfs são PDFs identificados. */
 window.IBGELibrary = {
  localPdfs: {
@@ -48,7 +48,16 @@ window.IBGELibrary = {
   "mary-shelley|Frankenstein|en": "assets/books/mary-shelley-frankenstein-en.pdf",
   "lewis-carroll|Alice no País das Maravilhas|en": "assets/books/lewis-carroll-alices-adventures-in-wonderland-en.pdf",
   "arthur-conan-doyle|As Aventuras de Sherlock Holmes|en": "assets/books/arthur-conan-doyle-adventures-sherlock-holmes-en.pdf",
-  "mark-twain|As Aventuras de Tom Sawyer|en": "assets/books/mark-twain-adventures-tom-sawyer-en.pdf"
+  "mark-twain|As Aventuras de Tom Sawyer|en": "assets/books/mark-twain-adventures-tom-sawyer-en.pdf",
+  "aluisio-azevedo|Casa de Pensão|pt": "assets/books/aluisio-azevedo-casa-de-pensao-pt.pdf",
+  "aluisio-azevedo|O Coruja|pt": "assets/books/aluisio-azevedo-o-coruja-pt.pdf",
+  "aluisio-azevedo|O Homem|pt": "assets/books/aluisio-azevedo-o-homem-pt.pdf",
+  "euclides-da-cunha|Os Sertões|pt": "assets/books/euclides-da-cunha-os-sertoes-pt.pdf",
+  "jose-de-alencar|Lucíola|pt": "assets/books/jose-de-alencar-luciola-pt.pdf",
+  "jose-de-alencar|Ubirajara|pt": "assets/books/jose-de-alencar-ubirajara-pt.pdf",
+  "victor-hugo|Os Trabalhadores do Mar|pt": "assets/books/victor-hugo-os-trabalhadores-do-mar-pt.pdf",
+  "castro-alves|A Cachoeira de Paulo Afonso|pt": "assets/books/castro-alves-a-cachoeira-de-paulo-afonso-pt.pdf",
+  "castro-alves|Gonzaga, ou a Revolução de Minas|pt": "assets/books/castro-alves-gonzaga-revolucao-de-minas-pt.pdf"
 },
  authors: [
  {slug:"clarice-lispector",name:"Clarice Lispector",wiki:"Clarice_Lispector",years:"1920–1977",description:"Romances, contos, crônicas e literatura introspectiva.",biography:"Clarice Lispector (1920–1977), nascida em Tchechelnik, na então Ucrânia, chegou ao Brasil com a família em 1922. De origem judaica, cresceu no Nordeste: viveu em Maceió e passou parte decisiva da infância no Recife, cidade que mais tarde associaria à descoberta de sua vida brasileira. Após a morte da mãe, mudou-se com o pai e as irmãs para o Rio de Janeiro, em 1935. Ainda jovem, começou a escrever e, em 1939, ingressou na Faculdade de Direito. No ano seguinte iniciou sua trajetória na imprensa, trabalhando como repórter e redatora; também publicou contos e colaborou com jornais e revistas ao longo de toda a carreira. Em 1943, casou-se com o diplomata Maury Gurgel Valente e lançou Perto do Coração Selvagem. O romance chamou a atenção pela linguagem ousada, pela narrativa não linear e pela investigação da consciência de sua protagonista; recebeu o Prêmio Graça Aranha em 1944 e estabeleceu Clarice como uma autora de grande originalidade. Durante os anos seguintes, acompanhou o marido em missões diplomáticas e viveu em Nápoles, Berna, Torquay e Washington. Mesmo longe do Brasil, continuou escrevendo, publicou romances e contos e teve dois filhos, Pedro e Paulo. Em 1959, separou-se e voltou ao Rio de Janeiro, onde retomou de forma intensa o trabalho jornalístico, usando também pseudônimos em colunas femininas. Entre seus livros mais conhecidos estão O Lustre, A Cidade Sitiada, Laços de Família, A Legião Estrangeira, A Maçã no Escuro, A Paixão Segundo G.H., Uma Aprendizagem ou o Livro dos Prazeres, Água Viva e A Hora da Estrela. Sua produção inclui ainda crônicas, entrevistas, literatura infantil e textos publicados postumamente, como Um Sopro de Vida. Em sua ficção, acontecimentos cotidianos frequentemente abrem caminho para experiências interiores profundas: suas personagens confrontam desejos, medos, relações familiares, identidade, liberdade e a dificuldade de expressar o que sentem. A escrita alterna introspecção, reflexão filosófica, imagens poéticas e experimentação formal, sem se limitar a uma única escola literária. Em A Hora da Estrela, publicado em 1977, a trajetória de Macabéa também expõe questões de pobreza, desigualdade e invisibilidade social. Clarice morreu no Rio de Janeiro em 9 de dezembro de 1977, um dia antes de completar 57 anos. Hoje é reconhecida como uma das autoras fundamentais da literatura brasileira, com obra traduzida e estudada internacionalmente.",featured:["A Hora da Estrela","A Paixão Segundo G.H.","Laços de Família","Perto do Coração Selvagem","Água Viva"],books:["A Hora da Estrela","A Maçã no Escuro","A Paixão Segundo G.H.","Água Viva","Aprendendo a Viver","A Descoberta do Mundo","A Legião Estrangeira","A Via Crucis do Corpo","Felicidade Clandestina","Laços de Família","Onde Estivestes de Noite","Perto do Coração Selvagem","Um Sopro de Vida","Uma Aprendizagem ou o Livro dos Prazeres"]},
@@ -171,12 +180,50 @@ window.IBGELibrary = {
   "machado-de-assis|Dom Casmurro|pt":"https://commons.wikimedia.org/wiki/Special:Redirect/file/Dom_Casmurro-1899.pdf",
   "machado-de-assis|Quincas Borba|pt":"https://machado.mec.gov.br/obra-completa-lista/item/download/14_7bbc6c42393beeac1fd963c16d935f40",
   "william-shakespeare|Hamlet|pt":"https://pt.wikisource.org/wiki/Special:Redirect/file/Hamlet_-_drama_em_cinco_actos.pdf",
-  "william-shakespeare|Rei Lear|pt":"https://pt.wikisource.org/wiki/Special:Redirect/file/William_Shakespeare_-_Rei_Lear_(trad._Domingos_Ramos,_1919).pdf"
+  "william-shakespeare|Rei Lear|pt":"https://pt.wikisource.org/wiki/Special:Redirect/file/William_Shakespeare_-_Rei_Lear_(trad._Domingos_Ramos,_1919).pdf",
+  "alvares-de-azevedo|Lira dos Vinte Anos|pt": "https://objdigital.bn.br/objdigital2/Acervo_Digital/Livros_eletronicos/Lira%20dos%20Vinte%20Anos.pdf",
+  "charles-dickens|David Copperfield|en": "https://biblioteca.aeviternitas.com/pdf/charles-dickens-david-copperfield.pdf",
+  "charles-dickens|Grandes Esperanças|en": "https://biblioteca.aeviternitas.com/pdf/charles-dickens-grandes-esperancas.pdf",
+  "eca-de-queiros|A Cidade e as Serras|pt": "https://biblioteca.aeviternitas.com/pdf/eca-de-queiros-a-cidade-e-as-serras.pdf",
+  "eca-de-queiros|A Ilustre Casa de Ramires|pt": "https://biblioteca.aeviternitas.com/pdf/eca-de-queiros-a-ilustre-casa-de-ramires.pdf",
+  "eca-de-queiros|A Relíquia|pt": "https://biblioteca.aeviternitas.com/pdf/eca-de-queiros-a-reliquia.pdf",
+  "eca-de-queiros|O Crime do Padre Amaro|pt": "https://biblioteca.aeviternitas.com/pdf/eca-de-queiros-o-crime-do-padre-amaro.pdf",
+  "eca-de-queiros|O Primo Basílio|pt": "https://biblioteca.aeviternitas.com/pdf/eca-de-queiros-o-primo-basilio.pdf",
+  "eca-de-queiros|Os Maias|pt": "https://biblioteca.aeviternitas.com/pdf/eca-de-queiros-os-maias.pdf",
+  "fiodor-dostoievski|Memórias do Subsolo|en": "https://biblioteca.aeviternitas.com/pdf/fiodor-dostoievski-memorias-do-subsolo.pdf",
+  "fiodor-dostoievski|Os Demônios|en": "https://biblioteca.aeviternitas.com/pdf/fiodor-dostoievski-os-demonios.pdf",
+  "fiodor-dostoievski|Os Irmãos Karamázov|en": "https://biblioteca.aeviternitas.com/pdf/fiodor-dostoievski-os-irmaos-karamazov.pdf",
+  "friedrich-nietzsche|Além do Bem e do Mal|en": "https://biblioteca.aeviternitas.com/pdf/friedrich-nietzsche-alem-do-bem-e-do-mal.pdf",
+  "friedrich-nietzsche|Genealogia da Moral|en": "https://biblioteca.aeviternitas.com/pdf/friedrich-nietzsche-genealogia-da-moral.pdf",
+  "friedrich-nietzsche|Humano, Demasiado Humano|en": "https://biblioteca.aeviternitas.com/pdf/friedrich-nietzsche-humano-demasiado-humano.pdf",
+  "john-locke|Carta sobre a Tolerância|en": "https://biblioteca.aeviternitas.com/pdf/john-locke-carta-sobre-a-tolerancia.pdf",
+  "lewis-carroll|A Caça ao Snark|en": "https://biblioteca.aeviternitas.com/pdf/lewis-carroll-a-caca-ao-snark.pdf",
+  "lewis-carroll|Alice no País das Maravilhas|pt": "https://biblioteca.aeviternitas.com/pdf/lewis-carroll-alice-no-pais-das-maravilhas.pdf",
+  "lewis-carroll|Através do Espelho|en": "https://biblioteca.aeviternitas.com/pdf/lewis-carroll-atraves-do-espelho.pdf",
+  "liev-tolstoi|A Morte de Ivan Ilitch|en": "https://biblioteca.aeviternitas.com/pdf/liev-tolstoi-a-morte-de-ivan-ilitch.pdf",
+  "lima-barreto|Clara dos Anjos|pt": "https://biblioteca.aeviternitas.com/pdf/lima-barreto-clara-dos-anjos.pdf",
+  "lima-barreto|Os Bruzundangas|pt": "https://biblioteca.aeviternitas.com/pdf/lima-barreto-os-bruzundangas.pdf",
+  "lima-barreto|Recordações do Escrivão Isaías Caminha|pt": "https://biblioteca.aeviternitas.com/pdf/lima-barreto-recordacoes-do-escrivao-isaias-caminha.pdf",
+  "monteiro-lobato|Cidades Mortas|pt": "https://biblioteca.aeviternitas.com/pdf/monteiro-lobato-cidades-mortas.pdf",
+  "monteiro-lobato|Negrinha|pt": "https://biblioteca.aeviternitas.com/pdf/monteiro-lobato-negrinha.pdf",
+  "nicolau-maquiavel|Discursos sobre a Primeira Década de Tito Lívio|en": "https://biblioteca.aeviternitas.com/pdf/nicolau-maquiavel-discursos-sobre-a-primeira-decada-de-tito-livio.pdf",
+  "oscar-wilde|De Profundis|en": "https://biblioteca.aeviternitas.com/pdf/oscar-wilde-de-profundis.pdf",
+  "oscar-wilde|O Retrato de Dorian Gray|pt": "https://biblioteca.aeviternitas.com/pdf/oscar-wilde-o-retrato-de-dorian-gray.pdf",
+  "santo-agostinho|A Cidade de Deus|en": "https://biblioteca.aeviternitas.com/pdf/santo-agostinho-a-cidade-de-deus.pdf",
+  "victor-hugo|Os Miseráveis|pt": "https://biblioteca.aeviternitas.com/pdf/victor-hugo-os-miseraveis.pdf",
+  "william-shakespeare|A Tempestade|en": "https://biblioteca.aeviternitas.com/pdf/william-shakespeare-a-tempestade.pdf",
+  "william-shakespeare|Macbeth|en": "https://biblioteca.aeviternitas.com/pdf/william-shakespeare-macbeth.pdf",
+  "william-shakespeare|Rei Lear|en": "https://biblioteca.aeviternitas.com/pdf/william-shakespeare-rei-lear.pdf",
+  "william-shakespeare|Sonetos|en": "https://biblioteca.aeviternitas.com/pdf/william-shakespeare-sonetos.pdf"
  },
  pdfParts: {
   "santo-agostinho|A Cidade de Deus|pt":[
    {label:"PDF Português · Volume I",url:"https://archivepublicdomain.com/files/2026/09/cidade-de-deus.pdf"},
    {label:"PDF Português · Volume II",url:"https://archivepublicdomain.com/files/2026/09/cidade-de-deus-vol-ii.pdf"}
+  ],
+  "jose-de-alencar|Senhora|pt":[
+   {label:"PDF Português · Volume I",url:"https://digital.bbm.usp.br/bitstream/bbm/4646/1/001813-1_COMPLETO.pdf"},
+   {label:"PDF Português · Volume II",url:"https://digital.bbm.usp.br/bitstream/bbm/4645/4/45000018493_Output.o.pdf"}
   ]
  },
  editions: {
