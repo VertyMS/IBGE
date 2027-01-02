@@ -27,6 +27,7 @@ window.IBGELibrary = {
 ],
  pdfs: {
   "machado-de-assis|Dom Casmurro|pt":"https://commons.wikimedia.org/wiki/File:Dom_Casmurro-1899.pdf",
+  "machado-de-assis|Quincas Borba|pt":"https://pt.wikisource.org/wiki/Ficheiro:Quincas_Borba.pdf",
   "william-shakespeare|Hamlet|pt":"https://pt.wikisource.org/wiki/Ficheiro:Hamlet_-_drama_em_cinco_actos.pdf",
   "william-shakespeare|Rei Lear|pt":"https://pt.wikisource.org/wiki/Ficheiro:William_Shakespeare_-_Rei_Lear_(trad._Domingos_Ramos,_1919).pdf"
  },
