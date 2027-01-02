@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated_at": "2027-01-02T16:50:27.173107+00:00",
+  "generated_at": "2027-01-02T16:54:16.527759+00:00",
   "covers": {
     "clarice-lispector": {
       "A Hora da Estrela": {
@@ -2307,68 +2307,19 @@
       "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Raul_Pompeia.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "page": "Raul_Pompéia"
     },
-    "lima-barreto": {
-      "path": "assets/covers/lima-barreto-892e76f9b4a7.svg",
-      "provider": "HARP — retrato ilustrativo",
-      "generated": true
-    },
     "sun-tzu": {
       "path": "assets/covers/sun-tzu-ca395c64f546.jpg",
       "provider": "Wikipedia",
       "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/%E5%90%B4%E5%8F%B8%E9%A9%AC%E5%AD%99%E6%AD%A6.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "page": "Sun_Tzu"
+    },
+    "lima-barreto": {
+      "path": "assets/covers/lima-barreto-892e76f9b4a7.svg",
+      "provider": "HARP — retrato ilustrativo",
+      "generated": true
     }
   },
-  "missing": [
-    {
-      "author": "Machado de Assis",
-      "slug": "machado-de-assis",
-      "title": "A Carteira",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Machado de Assis",
-      "slug": "machado-de-assis",
-      "title": "O Empréstimo",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Machado de Assis",
-      "slug": "machado-de-assis",
-      "title": "O Velho Senado",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "José de Alencar",
-      "slug": "jose-de-alencar",
-      "title": "Cinco Minutos",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "José de Alencar",
-      "slug": "jose-de-alencar",
-      "title": "O Garatuja",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "José de Alencar",
-      "slug": "jose-de-alencar",
-      "title": "O Gaúcho",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "José de Alencar",
-      "slug": "jose-de-alencar",
-      "title": "O Sertanejo",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Sun Tzu",
-      "slug": "sun-tzu",
-      "title": "A Arte da Guerra",
-      "fallback": "generated typographic thumbnail"
-    }
-  ],
+  "missing": [],
   "missing_portraits": [
     {
       "author": "Lima Barreto",
