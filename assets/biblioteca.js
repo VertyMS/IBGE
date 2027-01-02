@@ -10,6 +10,10 @@ window.IBGELibrary = {
   "machado-de-assis|Helena|pt":"assets/books/machado-de-assis-helena.pdf",
   "machado-de-assis|Iaiá Garcia|pt":"assets/books/machado-de-assis-iaia-garcia.pdf",
   "machado-de-assis|Dom Casmurro|pt":"assets/books/machado-de-assis-dom-casmurro.pdf",
+  "jane-austen|Orgulho e Preconceito|en":"assets/books/jane-austen-pride-and-prejudice-en.pdf",
+  "jane-austen|Emma|en":"assets/books/jane-austen-emma-en.pdf",
+  "jane-austen|Razão e Sensibilidade|en":"assets/books/jane-austen-sense-and-sensibility-en.pdf",
+  "jane-austen|Mansfield Park|en":"assets/books/jane-austen-mansfield-park-en.pdf",
 
 
 
