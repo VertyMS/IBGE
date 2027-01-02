@@ -187,8 +187,14 @@ def main():
     for author in library["authors"]:
         slug = author["slug"]
         current = portraits.get(slug)
-        if current and (ROOT / current.get("path", "")).is_file():
+        if current and (ROOT / current.get("path", "")).is_file() and not current.get("generated"):
             continue
+        if current and current.get("generated"):
+            try:
+                (ROOT / current["path"]).unlink()
+            except OSError:
+                pass
+            portraits.pop(slug, None)
         try:
             portraits[slug] = download_author_portrait(author)
             print("Portrait saved:", author["name"])
