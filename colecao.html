@@ -42,7 +42,7 @@ body{background:#f1eee6;color:#34342f}
 <p id="empty" class="empty">Nenhuma obra corresponde à busca.</p>
 <div class="note"><b>Sobre os arquivos:</b> o botão em português abre diretamente um PDF integral quando há uma edição legal identificada. Obras sem PDF confirmado ficam sinalizadas, sem redirecionamento para buscas ou catálogos. A equipe está ampliando o acervo.</div>
 </main>
-<script src="assets/biblioteca.js?v=20270102-pdfpt3"></script>
+<script src="assets/biblioteca.js?v=20270102-localpdf1"></script>
 <script>
 (function(){
  const byId=id=>document.getElementById(id);
@@ -60,9 +60,7 @@ body{background:#f1eee6;color:#34342f}
   byId("authorBio").textContent=author.biography||author.description||"Obras selecionadas deste autor.";
   byId("featuredCount").textContent=featured.length+" obras famosas";
   byId("allCount").textContent=author.books.length+" obras no catálogo";
-  const pdfs=catalog.pdfs||{},pdfParts=catalog.pdfParts||{},editions=catalog.editions||{};
-  const google=(title,lang)=>"https://books.google.com/books?lr="+(lang==="pt"?"lang_pt":"lang_en")+"&q="+encodeURIComponent(title+" "+author.name);
-  const url=(title,lang)=>pdfs[author.slug+"|"+title+"|"+lang]||editions[author.slug+"|"+title+"|"+lang]||google(title,lang);
+  const localPdfs=catalog.localPdfs||{};
   let coverManifest={covers:{}};
   function loadCover(img,title,fallback){
    const item=coverManifest.covers?.[author.slug]?.[title];
@@ -81,13 +79,15 @@ body{background:#f1eee6;color:#34342f}
    const image=document.createElement("img");image.className="book-cover-image";image.alt="Capa de "+title;image.loading="lazy";image.decoding="async";image.onerror=()=>{image.style.display="none";fallback.style.display="grid";};cover.append(image,fallback);
    const h=document.createElement("h3");
    const ptKey=author.slug+"|"+title+"|pt";
-   const directPdf=pdfs[ptKey]||pdfParts[ptKey]?.[0]?.url;
-   if(directPdf){const bookLink=document.createElement("a");bookLink.href="leitor.html?src="+encodeURIComponent(directPdf)+"&title="+encodeURIComponent(title+" — "+author.name);bookLink.textContent=title;bookLink.title="Ler livro em português";h.append(bookLink);h.classList.add("book-title-link");}
+   const directPdf=localPdfs[ptKey];
+   if(directPdf){const bookLink=document.createElement("a");bookLink.href=directPdf;bookLink.target="_blank";bookLink.rel="noopener";bookLink.textContent=title;bookLink.title="Abrir PDF hospedado nesta biblioteca";h.append(bookLink);h.classList.add("book-title-link");}
    else h.textContent=title;
    const content=document.createElement("div");content.className="book-content";
-   const note=document.createElement("div");note.className="author-note";note.textContent=pdfParts[author.slug+"|"+title+"|pt"]?.length?"Obra completa dividida em dois PDFs.":"Edições e formatos disponíveis nos catálogos indicados.";
+   const note=document.createElement("div");note.className="author-note";note.textContent=directPdf?"PDF integral hospedado nesta biblioteca.":"PDF ainda não hospedado nesta biblioteca.";
    const actions=document.createElement("div");actions.className="book-actions";
-   [["Português","pt"],["English","en"]].forEach(([label,lang])=>{const key=author.slug+"|"+title+"|"+lang;const parts=lang==="pt"?pdfParts[key]:null;if(parts?.length){parts.forEach(part=>{const a=document.createElement("a");a.href="leitor.html?src="+encodeURIComponent(part.url)+"&title="+encodeURIComponent(title+" — "+author.name+" · "+part.label);a.target="_blank";a.rel="noopener";a.textContent=part.label+" ↗";a.className="pdf";actions.append(a)});return;}if(lang==="pt"&&!pdfs[key]&&!editions[key]){const unavailable=document.createElement("span");unavailable.className="edition-unavailable";unavailable.textContent="Edição em português não localizada";unavailable.title="Este livro ainda não tem PDF ou texto integral em português confirmado no acervo.";actions.append(unavailable);return;}const a=document.createElement("a");a.href=lang==="pt"?(pdfs[key]?"leitor.html?src="+encodeURIComponent(pdfs[key])+"&title="+encodeURIComponent(title+" — "+author.name):url(title,lang)):url(title,lang);a.target="_blank";a.rel="noopener";a.textContent=(lang==="pt"?(pdfs[key]?"PDF Português":"Ler em português"):(editions[key]?"Ler em inglês":"Buscar em inglês"))+" ↗";if(lang==="pt"&&pdfs[key])a.className="pdf";actions.append(a)});
+   if(directPdf){const a=document.createElement("a");a.href=directPdf;a.target="_blank";a.rel="noopener";a.textContent="Abrir PDF em português ↗";a.className="pdf";actions.append(a);}
+   else {const unavailable=document.createElement("span");unavailable.className="edition-unavailable";unavailable.textContent="PDF em português ainda não disponível";unavailable.title="O livro só ficará clicável quando o arquivo PDF estiver hospedado no próprio site.";actions.append(unavailable);}
+   const english=document.createElement("span");english.className="edition-unavailable";english.textContent="PDF em inglês ainda não hospedado";actions.append(english);
    content.append(h,note,actions);card.append(cover,content);loadCover(image,title,fallback,cover);return card;
   }
   function render(){
