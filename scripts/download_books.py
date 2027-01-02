@@ -3,6 +3,7 @@
 from pathlib import Path
 from urllib.request import Request, urlopen
 from urllib.parse import urlencode
+from urllib.error import HTTPError
 import json
 import re
 import subprocess
@@ -56,14 +57,35 @@ def download(name: str, url: str) -> None:
     if valid_pdf(target):
         print(f"PDF já verificado: {target.relative_to(ROOT)}")
         return
-    request = Request(url, headers={"User-Agent": "IBGE-Aprovacao-Library/1.0 (public-domain preservation)"})
-    try:
-        with urlopen(request, timeout=90) as response:
-            content_type = response.headers.get("Content-Type", "").lower()
-            data = response.read(MAX_BYTES + 1)
-    except Exception as exc:
-        print(f"PDF indisponível nesta fonte; seguindo para os demais: {name}: {exc}")
-        return False
+    request = Request(url, headers={
+        "User-Agent": "HARPe public-domain library bot/1.0 (+https://github.com/VertyMS/IBGE)",
+        "Accept": "application/pdf,application/octet-stream;q=0.9,*/*;q=0.5"
+    })
+    data = None
+    content_type = ""
+    for attempt in range(4):
+        try:
+            with urlopen(request, timeout=90) as response:
+                content_type = response.headers.get("Content-Type", "").lower()
+                data = response.read(MAX_BYTES + 1)
+            break
+        except HTTPError as exc:
+            retryable = exc.code == 429 or 500 <= exc.code <= 599
+            if retryable and attempt < 3:
+                delay = 5 * (attempt + 1)
+                print(f"Limite/instabilidade da fonte para {name}; nova tentativa em {delay}s.")
+                time.sleep(delay)
+                continue
+            print(f"PDF indisponível nesta fonte; seguindo para os demais: {name}: {exc}")
+            return False
+        except Exception as exc:
+            if attempt < 3:
+                delay = 3 * (attempt + 1)
+                print(f"Falha temporária em {name}; nova tentativa em {delay}s: {exc}")
+                time.sleep(delay)
+                continue
+            print(f"PDF indisponível nesta fonte; seguindo para os demais: {name}: {exc}")
+            return False
     if len(data) > MAX_BYTES or len(data) < 1024 or not data.startswith(b"%PDF-") or b"%%EOF" not in data[-2048:]:
         print(f"Resposta inválida; PDF ignorado e demais fontes serão processadas: {name} (Content-Type: {content_type}; bytes: {len(data)})")
         return False
@@ -243,6 +265,7 @@ if __name__ == "__main__":
     DEST.mkdir(parents=True, exist_ok=True)
     for filename, source in SOURCES.items():
         download(filename, source)
+        time.sleep(2)
     if os.environ.get("HARPE_SEARCH_CATALOG_PDFS") == "1":
         download_public_domain_catalog()
     sync_local_pdf_map()
