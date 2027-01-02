@@ -41,7 +41,7 @@ window.IBGELibrary = {
   "santo-agostinho|A Doutrina Cristã|pt":"https://archivepublicdomain.com/files/2026/12/a-doutrina-crista.pdf",
   "santo-agostinho|A Trindade|pt":"https://archivepublicdomain.com/files/2026/12/a-trindade.pdf",
   "sao-tomas-de-aquino|Suma contra os Gentios|pt":"https://archivepublicdomain.com/files/2026/12/suma-contra-os-gentios.pdf",
-  "machado-de-assis|A Mão e a Luva|pt":"https://digital.bbm.usp.br/bitstream/bbm/4730/4/45000018571_Output.o.pdf",
+  "machado-de-assis|A Mão e a Luva|pt":"https://digital.bbm.usp.br/bitstream/bbm/7819/1/45000018604_Output.o.pdf",
   "machado-de-assis|Histórias da Meia-Noite|pt":"https://machado.mec.gov.br/obra-completa-lista/item/download/30_8e623caa384980ca20f48a66e691074f",
   "machado-de-assis|Iaiá Garcia|pt":"https://machado.mec.gov.br/obra-completa-lista/item/download/17_bff5cb6c81c213a22c492d69505ac411",
   "machado-de-assis|Memorial de Aires|pt":"https://digital.bbm.usp.br/bitstream/bbm/4707/4/45000018570_Output.o.pdf",
