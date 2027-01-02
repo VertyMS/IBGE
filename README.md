@@ -2,32 +2,32 @@
 
 **HARPe — Learn · Practice · Evolve**
 
-Uma plataforma de estudo, provas e leitura. O projeto começa com uma área exclusiva para preparação do IBGE e uma arquitetura preparada para receber novas áreas.
+HARPe é a plataforma principal: uma experiência independente para organizar áreas de aprendizagem, prática e leitura.
 
 ## Acessos
 
-- **Página principal:** https://vertyms.github.io/IBGE/
+- **HARPe:** https://vertyms.github.io/IBGE/
 - **Área IBGE:** https://vertyms.github.io/IBGE/ibge/
-- **Biblioteca IBGE:** https://vertyms.github.io/IBGE/ibge/livros.html
 
 ## Área IBGE
 
-A área dedicada reúne:
+A área do IBGE é independente da identidade principal do HARPe e concentra exclusivamente os recursos relacionados ao processo seletivo e aos materiais de estudo:
 - Plano de estudos e acompanhamento;
-- Matérias e questões;
-- Simulados e desempenho;
+- Matérias, questões e simulados;
+- Desempenho e histórico;
 - Biblioteca por autores e coleções;
-- Leitor de PDFs hospedados localmente.
+- Leitor de PDFs hospedados localmente;
+- Editais, provas e materiais de referência.
 
 ## Estrutura
 
-- `index.html`: entrada principal do HARPe;
-- `ibge/`: páginas da área exclusiva do IBGE;
+- `index.html`: página principal e identidade HARPe;
+- `ibge/`: área independente dedicada ao IBGE;
 - `assets/`: estilos, scripts, capas e documentos;
 - `scripts/`: rotinas de validação e aquisição de materiais.
 
 ## Publicação
 
-O site é publicado no GitHub Pages. O workflow valida os scripts, verifica o catálogo e publica os arquivos da plataforma.
+O site é publicado pelo GitHub Pages. Os fluxos automatizados validam os materiais e publicam a plataforma.
 
 HARPe — Aprender, praticar, avançar.
