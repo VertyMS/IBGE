@@ -135,8 +135,64 @@ if (!readme.includes(counts["Raciocínio Lógico"] + " questões complementares 
   throw new Error("Inventário do README desatualizado para Raciocínio Lógico.");
 }
 
+
+const librarySource = fs.readFileSync("assets/biblioteca.js", "utf8");
+const libraryContext = { window: {} };
+vm.runInNewContext(librarySource, libraryContext);
+const library = libraryContext.window.IBGELibrary;
+if (!library || !Array.isArray(library.authors)) {
+  throw new Error("Catálogo da biblioteca não foi carregado.");
+}
+if (library.authors.length !== 22) {
+  throw new Error("A biblioteca deve manter os 22 autores cadastrados.");
+}
+const authorSlugs = new Set();
+let libraryBookCount = 0;
+for (const author of library.authors) {
+  if (!author.slug || !author.name || !author.biography || !Array.isArray(author.books) || !author.books.length) {
+    throw new Error("Cadastro incompleto de autor: " + (author.slug || author.name || "sem identificação"));
+  }
+  if (authorSlugs.has(author.slug)) throw new Error("Slug de autor duplicado: " + author.slug);
+  authorSlugs.add(author.slug);
+  if (new Set(author.books).size !== author.books.length) throw new Error("Obras duplicadas em " + author.name);
+  for (const title of author.featured || []) {
+    if (!author.books.includes(title)) throw new Error("Obra famosa fora da coleção de " + author.name + ": " + title);
+  }
+  libraryBookCount += author.books.length;
+}
+for (const [kind, links] of [["PDF", library.pdfs || {}], ["edição", library.editions || {}]]) {
+  for (const key of Object.keys(links)) {
+    const [slug, title, language, ...extra] = key.split("|");
+    const author = library.authors.find(item => item.slug === slug);
+    if (!author || !author.books.includes(title) || !["pt", "en"].includes(language) || extra.length) {
+      throw new Error("Link de " + kind + " sem obra/autoria/idioma válidos: " + key);
+    }
+    if (!/^https:\/\//.test(links[key])) throw new Error("Link externo inválido: " + key);
+  }
+}
+const libraryPages = ["livros.html", "autor.html", "colecao.html"];
+for (const page of libraryPages) {
+  const source = fs.readFileSync(page, "utf8");
+  const ids = [...source.matchAll(/\\bid="([^"]+)"/g)].map(match => match[1]);
+  if (ids.some((id, index) => ids.indexOf(id) !== index)) throw new Error("IDs HTML duplicados em " + page);
+  if (!source.includes("assets/biblioteca.js")) throw new Error("Catálogo não incluído em " + page);
+}
+const booksPage = fs.readFileSync("livros.html", "utf8");
+for (const id of ["authorGrid", "authorSearch", "authorCount", "authorEmpty", "materialGrid", "materialSearch", "materialCount", "materialEmpty"]) {
+  if (!booksPage.includes('id="' + id + '"')) throw new Error("Elemento da biblioteca ausente: " + id);
+}
+const collectionPage = fs.readFileSync("colecao.html", "utf8");
+if (!collectionPage.includes("openlibrary.org/search.json") || !collectionPage.includes("googleapis.com/books/v1/volumes") || !collectionPage.includes("IntersectionObserver") || !collectionPage.includes("activeCoverLookups<3")) {
+  throw new Error("Busca resiliente, fallback ou limite de concorrência das capas ausente.");
+}
+const authorPage = fs.readFileSync("autor.html", "utf8");
+if (!authorPage.includes("catalog?.authors?") || !authorPage.includes("img.onerror=null")) {
+  throw new Error("O perfil do autor precisa tratar catálogo ausente e falha no retrato.");
+}
+
 console.log("Validação concluída.");
 console.log("Banco:", total, "questões", JSON.stringify(counts));
 console.log("Matriz oficial disponível:", JSON.stringify(officialCounts));
 console.log("Plano:", plan.length, "dias");
+console.log("Biblioteca:", library.authors.length, "autores e", libraryBookCount, "obras; links e rotas validados.");
 console.log("Questões inválidas: 0 | Enunciados duplicados: 0 | IDs HTML duplicados: 0");
