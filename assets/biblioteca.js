@@ -46,8 +46,6 @@ window.IBGELibrary = {
   "alvares-de-azevedo|Noite na Taverna|pt": "assets/books/alvares-de-azevedo-noite-na-taverna-pt.pdf",
   "monteiro-lobato|Urupês|pt": "assets/books/monteiro-lobato-urupes-pt.pdf",
   "raul-pompeia|O Ateneu|pt": "assets/books/raul-pompeia-o-ateneu-pt.pdf",
-  "charles-dickens|Oliver Twist|en": "assets/books/charles-dickens-oliver-twist-en.pdf",
-  "oscar-wilde|O Retrato de Dorian Gray|en": "assets/books/oscar-wilde-picture-of-dorian-gray-en.pdf",
   "mary-shelley|Frankenstein|en": "assets/books/mary-shelley-frankenstein-en.pdf",
   "lewis-carroll|Alice no País das Maravilhas|en": "assets/books/lewis-carroll-alices-adventures-in-wonderland-en.pdf",
   "arthur-conan-doyle|As Aventuras de Sherlock Holmes|en": "assets/books/arthur-conan-doyle-adventures-sherlock-holmes-en.pdf",
