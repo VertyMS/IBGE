@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated_at": "2027-01-02T13:57:43.702019+00:00",
+  "generated_at": "2027-01-02T14:38:48.388712+00:00",
   "covers": {
     "clarice-lispector": {
       "A Hora da Estrela": {
@@ -1610,6 +1610,412 @@
         "provider": "IBGE Aprovação — miniatura tipográfica",
         "generated": true
       }
+    },
+    "aluisio-azevedo": {
+      "Casa de Pensão": {
+        "path": "assets/covers/aluisio-azevedo-776e1d57d793.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "O Coruja": {
+        "path": "assets/covers/aluisio-azevedo-7d26edbfd033.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "O Cortiço": {
+        "path": "assets/covers/aluisio-azevedo-276f0f309864.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "O Homem": {
+        "path": "assets/covers/aluisio-azevedo-066357f22a63.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "O Mulato": {
+        "path": "assets/covers/aluisio-azevedo-84fab3ed98de.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      }
+    },
+    "alvares-de-azevedo": {
+      "Lira dos Vinte Anos": {
+        "path": "assets/covers/alvares-de-azevedo-ddcd31bf0825.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Macário": {
+        "path": "assets/covers/alvares-de-azevedo-adcb7eed8ea2.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Noite na Taverna": {
+        "path": "assets/covers/alvares-de-azevedo-c77919267200.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "O Conde Lopo": {
+        "path": "assets/covers/alvares-de-azevedo-4aeab83926f3.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      }
+    },
+    "arthur-conan-doyle": {
+      "As Aventuras de Sherlock Holmes": {
+        "path": "assets/covers/arthur-conan-doyle-cf5156cb0ff0.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "O Cão dos Baskerville": {
+        "path": "assets/covers/arthur-conan-doyle-7a7ffa5af144.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "O Signo dos Quatro": {
+        "path": "assets/covers/arthur-conan-doyle-a3b87a9daea7.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Um Estudo em Vermelho": {
+        "path": "assets/covers/arthur-conan-doyle-cfa2e459c3c6.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      }
+    },
+    "alexandre-dumas": {
+      "O Conde de Monte Cristo": {
+        "path": "assets/covers/alexandre-dumas-f109c73aa35b.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "O Homem da Máscara de Ferro": {
+        "path": "assets/covers/alexandre-dumas-ddfa17774f72.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Os Três Mosqueteiros": {
+        "path": "assets/covers/alexandre-dumas-bf7dfde399c3.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Vinte Anos Depois": {
+        "path": "assets/covers/alexandre-dumas-97d5180d364d.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      }
+    },
+    "castro-alves": {
+      "A Cachoeira de Paulo Afonso": {
+        "path": "assets/covers/castro-alves-1bc211b8e3c6.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Espumas Flutuantes": {
+        "path": "assets/covers/castro-alves-56dd0a61211a.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Gonzaga, ou a Revolução de Minas": {
+        "path": "assets/covers/castro-alves-1ba59b5de678.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Os Escravos": {
+        "path": "assets/covers/castro-alves-054fb3f280ba.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      }
+    },
+    "charles-dickens": {
+      "David Copperfield": {
+        "path": "assets/covers/charles-dickens-9c50cfdd7252.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Grandes Esperanças": {
+        "path": "assets/covers/charles-dickens-13b061668634.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Oliver Twist": {
+        "path": "assets/covers/charles-dickens-54feeb0d7550.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Um Conto de Duas Cidades": {
+        "path": "assets/covers/charles-dickens-ea539f4682a9.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Um Conto de Natal": {
+        "path": "assets/covers/charles-dickens-38f587a690d2.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      }
+    },
+    "edgar-allan-poe": {
+      "A Queda da Casa de Usher": {
+        "path": "assets/covers/edgar-allan-poe-c16c6d3b7704.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Contos de Mistério e Imaginação": {
+        "path": "assets/covers/edgar-allan-poe-98b55e7955bf.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "O Coração Delator": {
+        "path": "assets/covers/edgar-allan-poe-b15029d82037.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "O Corvo": {
+        "path": "assets/covers/edgar-allan-poe-2fc6ddab9375.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      }
+    },
+    "euclides-da-cunha": {
+      "À Margem da História": {
+        "path": "assets/covers/euclides-da-cunha-61530687977c.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Contrastes e Confrontos": {
+        "path": "assets/covers/euclides-da-cunha-6005086111bd.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Os Sertões": {
+        "path": "assets/covers/euclides-da-cunha-ecf2eb157877.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      }
+    },
+    "jose-de-alencar": {
+      "Iracema": {
+        "path": "assets/covers/jose-de-alencar-51c9b2d13456.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Lucíola": {
+        "path": "assets/covers/jose-de-alencar-ac5f86f32dab.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "O Guarani": {
+        "path": "assets/covers/jose-de-alencar-9013eba4addc.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Senhora": {
+        "path": "assets/covers/jose-de-alencar-58ed32c8dd9d.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Ubirajara": {
+        "path": "assets/covers/jose-de-alencar-cd67af43581b.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      }
+    },
+    "lewis-carroll": {
+      "A Caça ao Snark": {
+        "path": "assets/covers/lewis-carroll-c98be9a2b90d.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Através do Espelho": {
+        "path": "assets/covers/lewis-carroll-3f619becfa94.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Alice no País das Maravilhas": {
+        "path": "assets/covers/lewis-carroll-0717bbaeb813.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Sylvie e Bruno": {
+        "path": "assets/covers/lewis-carroll-02600a0da144.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      }
+    },
+    "lima-barreto": {
+      "Clara dos Anjos": {
+        "path": "assets/covers/lima-barreto-1415ba6864ec.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Numa e a Ninfa": {
+        "path": "assets/covers/lima-barreto-a53bd6dbfd85.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Os Bruzundangas": {
+        "path": "assets/covers/lima-barreto-d7c78ee02794.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Recordações do Escrivão Isaías Caminha": {
+        "path": "assets/covers/lima-barreto-160a1ecf6435.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Triste Fim de Policarpo Quaresma": {
+        "path": "assets/covers/lima-barreto-d66e606c4d73.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      }
+    },
+    "mark-twain": {
+      "As Aventuras de Huckleberry Finn": {
+        "path": "assets/covers/mark-twain-a8504e11752a.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "As Aventuras de Tom Sawyer": {
+        "path": "assets/covers/mark-twain-5dacd4a944ba.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "O Príncipe e o Mendigo": {
+        "path": "assets/covers/mark-twain-10bd62f83797.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Um Ianque na Corte do Rei Artur": {
+        "path": "assets/covers/mark-twain-62ebc152bccf.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      }
+    },
+    "mary-shelley": {
+      "Frankenstein": {
+        "path": "assets/covers/mary-shelley-f715f3017323.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Mathilda": {
+        "path": "assets/covers/mary-shelley-f4679f52de59.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "O Último Homem": {
+        "path": "assets/covers/mary-shelley-1be95f8005a2.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Valperga": {
+        "path": "assets/covers/mary-shelley-4946709e0d00.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      }
+    },
+    "monteiro-lobato": {
+      "Cidades Mortas": {
+        "path": "assets/covers/monteiro-lobato-77ae840455c9.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Negrinha": {
+        "path": "assets/covers/monteiro-lobato-e607ac17beec.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "O Picapau Amarelo": {
+        "path": "assets/covers/monteiro-lobato-8d0b67259236.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Reinações de Narizinho": {
+        "path": "assets/covers/monteiro-lobato-8dddab542693.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Urupês": {
+        "path": "assets/covers/monteiro-lobato-aaab35e8a65c.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      }
+    },
+    "oscar-wilde": {
+      "A Importância de Ser Prudente": {
+        "path": "assets/covers/oscar-wilde-95dd68e0eade.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "De Profundis": {
+        "path": "assets/covers/oscar-wilde-d24a3aa0bf37.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "O Príncipe Feliz": {
+        "path": "assets/covers/oscar-wilde-95349cfe819b.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "O Retrato de Dorian Gray": {
+        "path": "assets/covers/oscar-wilde-cc44208d0368.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      }
+    },
+    "raul-pompeia": {
+      "Canções sem Metro": {
+        "path": "assets/covers/raul-pompeia-a154053b0115.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "O Ateneu": {
+        "path": "assets/covers/raul-pompeia-39da7ad54af5.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      }
+    },
+    "victor-hugo": {
+      "Os Miseráveis": {
+        "path": "assets/covers/victor-hugo-46a5ad49240c.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "O Corcunda de Notre-Dame": {
+        "path": "assets/covers/victor-hugo-8adc34903da3.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "O Homem que Ri": {
+        "path": "assets/covers/victor-hugo-8012bb78e7a3.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Os Trabalhadores do Mar": {
+        "path": "assets/covers/victor-hugo-3bb8ac422b02.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      }
+    },
+    "jules-verne": {
+      "A Ilha Misteriosa": {
+        "path": "assets/covers/jules-verne-fba5463ab9d5.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "A Volta ao Mundo em Oitenta Dias": {
+        "path": "assets/covers/jules-verne-93e8e34d76a9.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Viagem ao Centro da Terra": {
+        "path": "assets/covers/jules-verne-4a376a3593bb.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Vinte Mil Léguas Submarinas": {
+        "path": "assets/covers/jules-verne-e478a3b30adf.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      }
     }
   },
   "portraits": {
@@ -1756,8 +2162,592 @@
       "provider": "Wikipedia",
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Camilo_Castelo_Branco_Bohemia_do_Espirito.png/330px-Camilo_Castelo_Branco_Bohemia_do_Espirito.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "page": "Camilo_Castelo_Branco"
+    },
+    "aluisio-azevedo": {
+      "path": "assets/covers/aluisio-azevedo-d1ac99cabd15.jpg",
+      "provider": "Wikipedia",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Aluisio_Azevedo.jpg/330px-Aluisio_Azevedo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "page": "Aluísio_Azevedo"
+    },
+    "alvares-de-azevedo": {
+      "path": "assets/covers/alvares-de-azevedo-33739841272b.jpg",
+      "provider": "Wikipedia",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/%C3%81lvares_de_Azevedo.jpg/330px-%C3%81lvares_de_Azevedo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "page": "Álvares_de_Azevedo"
+    },
+    "arthur-conan-doyle": {
+      "path": "assets/covers/arthur-conan-doyle-ad4476c55db5.png",
+      "provider": "Wikipedia",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Arthur_Conan_Doyle_by_Walter_Benington%2C_1914.png/330px-Arthur_Conan_Doyle_by_Walter_Benington%2C_1914.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "page": "Arthur_Conan_Doyle"
+    },
+    "alexandre-dumas": {
+      "path": "assets/covers/alexandre-dumas-2666f0584c89.jpg",
+      "provider": "Wikipedia",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Nadar_-_Alexander_Dumas_p%C3%A8re_%281802-1870%29_-_Google_Art_Project_2.jpg/330px-Nadar_-_Alexander_Dumas_p%C3%A8re_%281802-1870%29_-_Google_Art_Project_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "page": "Alexandre_Dumas"
+    },
+    "castro-alves": {
+      "path": "assets/covers/castro-alves-bbc258795095.png",
+      "provider": "Wikipedia",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Castro_Alves_1865.png/330px-Castro_Alves_1865.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "page": "Castro_Alves"
+    },
+    "charles-dickens": {
+      "path": "assets/covers/charles-dickens-0d3cf6a8f27f.jpg",
+      "provider": "Wikipedia",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Dickens_Gurney_head.jpg/330px-Dickens_Gurney_head.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "page": "Charles_Dickens"
+    },
+    "edgar-allan-poe": {
+      "path": "assets/covers/edgar-allan-poe-e883444c2f84.jpg",
+      "provider": "Wikipedia",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Edgar_Allan_Poe%2C_circa_1849%2C_restored%2C_squared_off.jpg/330px-Edgar_Allan_Poe%2C_circa_1849%2C_restored%2C_squared_off.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "page": "Edgar_Allan_Poe"
+    },
+    "euclides-da-cunha": {
+      "path": "assets/covers/euclides-da-cunha-3fca06fd3457.jpg",
+      "provider": "Wikipedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Euclides_da_Cunha.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "page": "Euclides_da_Cunha"
+    },
+    "jose-de-alencar": {
+      "path": "assets/covers/jose-de-alencar-9c28fde59ed8.png",
+      "provider": "Wikipedia",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Jose_de_Alencar.png/330px-Jose_de_Alencar.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "page": "José_de_Alencar"
+    },
+    "lewis-carroll": {
+      "path": "assets/covers/lewis-carroll-3b2091adfa15.jpg",
+      "provider": "Wikipedia",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/LewisCarrollSelfPhoto.jpg/330px-LewisCarrollSelfPhoto.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "page": "Lewis_Carroll"
+    },
+    "lima-barreto": {
+      "path": "assets/covers/lima-barreto-892e76f9b4a7.svg",
+      "provider": "IBGE Aprovação — retrato ilustrativo",
+      "generated": true
+    },
+    "mark-twain": {
+      "path": "assets/covers/mark-twain-68495b1c42b8.svg",
+      "provider": "IBGE Aprovação — retrato ilustrativo",
+      "generated": true
+    },
+    "mary-shelley": {
+      "path": "assets/covers/mary-shelley-9a6630b31608.svg",
+      "provider": "IBGE Aprovação — retrato ilustrativo",
+      "generated": true
+    },
+    "monteiro-lobato": {
+      "path": "assets/covers/monteiro-lobato-055cf32323e4.svg",
+      "provider": "IBGE Aprovação — retrato ilustrativo",
+      "generated": true
+    },
+    "oscar-wilde": {
+      "path": "assets/covers/oscar-wilde-b17d31ede06c.svg",
+      "provider": "IBGE Aprovação — retrato ilustrativo",
+      "generated": true
+    },
+    "raul-pompeia": {
+      "path": "assets/covers/raul-pompeia-9b713666fecf.svg",
+      "provider": "IBGE Aprovação — retrato ilustrativo",
+      "generated": true
+    },
+    "victor-hugo": {
+      "path": "assets/covers/victor-hugo-4a4f383a5eab.jpg",
+      "provider": "Wikipedia",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Victor_Hugo_by_%C3%89tienne_Carjat_1876_-_full.jpg/330px-Victor_Hugo_by_%C3%89tienne_Carjat_1876_-_full.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "page": "Victor_Hugo"
+    },
+    "jules-verne": {
+      "path": "assets/covers/jules-verne-55f36e8243a2.jpg",
+      "provider": "Wikipedia",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Jules_Verne_by_%C3%89tienne_Carjat.jpg/330px-Jules_Verne_by_%C3%89tienne_Carjat.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "page": "Jules_Verne"
     }
   },
-  "missing": [],
-  "missing_portraits": []
+  "missing": [
+    {
+      "author": "Aluísio Azevedo",
+      "slug": "aluisio-azevedo",
+      "title": "Casa de Pensão",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Aluísio Azevedo",
+      "slug": "aluisio-azevedo",
+      "title": "O Coruja",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Aluísio Azevedo",
+      "slug": "aluisio-azevedo",
+      "title": "O Cortiço",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Aluísio Azevedo",
+      "slug": "aluisio-azevedo",
+      "title": "O Homem",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Aluísio Azevedo",
+      "slug": "aluisio-azevedo",
+      "title": "O Mulato",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Álvares de Azevedo",
+      "slug": "alvares-de-azevedo",
+      "title": "Lira dos Vinte Anos",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Álvares de Azevedo",
+      "slug": "alvares-de-azevedo",
+      "title": "Macário",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Álvares de Azevedo",
+      "slug": "alvares-de-azevedo",
+      "title": "Noite na Taverna",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Álvares de Azevedo",
+      "slug": "alvares-de-azevedo",
+      "title": "O Conde Lopo",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Arthur Conan Doyle",
+      "slug": "arthur-conan-doyle",
+      "title": "As Aventuras de Sherlock Holmes",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Arthur Conan Doyle",
+      "slug": "arthur-conan-doyle",
+      "title": "O Cão dos Baskerville",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Arthur Conan Doyle",
+      "slug": "arthur-conan-doyle",
+      "title": "O Signo dos Quatro",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Arthur Conan Doyle",
+      "slug": "arthur-conan-doyle",
+      "title": "Um Estudo em Vermelho",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Alexandre Dumas",
+      "slug": "alexandre-dumas",
+      "title": "O Conde de Monte Cristo",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Alexandre Dumas",
+      "slug": "alexandre-dumas",
+      "title": "O Homem da Máscara de Ferro",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Alexandre Dumas",
+      "slug": "alexandre-dumas",
+      "title": "Os Três Mosqueteiros",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Alexandre Dumas",
+      "slug": "alexandre-dumas",
+      "title": "Vinte Anos Depois",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Castro Alves",
+      "slug": "castro-alves",
+      "title": "A Cachoeira de Paulo Afonso",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Castro Alves",
+      "slug": "castro-alves",
+      "title": "Espumas Flutuantes",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Castro Alves",
+      "slug": "castro-alves",
+      "title": "Gonzaga, ou a Revolução de Minas",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Castro Alves",
+      "slug": "castro-alves",
+      "title": "Os Escravos",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Charles Dickens",
+      "slug": "charles-dickens",
+      "title": "David Copperfield",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Charles Dickens",
+      "slug": "charles-dickens",
+      "title": "Grandes Esperanças",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Charles Dickens",
+      "slug": "charles-dickens",
+      "title": "Oliver Twist",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Charles Dickens",
+      "slug": "charles-dickens",
+      "title": "Um Conto de Duas Cidades",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Charles Dickens",
+      "slug": "charles-dickens",
+      "title": "Um Conto de Natal",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Edgar Allan Poe",
+      "slug": "edgar-allan-poe",
+      "title": "A Queda da Casa de Usher",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Edgar Allan Poe",
+      "slug": "edgar-allan-poe",
+      "title": "Contos de Mistério e Imaginação",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Edgar Allan Poe",
+      "slug": "edgar-allan-poe",
+      "title": "O Coração Delator",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Edgar Allan Poe",
+      "slug": "edgar-allan-poe",
+      "title": "O Corvo",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Euclides da Cunha",
+      "slug": "euclides-da-cunha",
+      "title": "À Margem da História",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Euclides da Cunha",
+      "slug": "euclides-da-cunha",
+      "title": "Contrastes e Confrontos",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Euclides da Cunha",
+      "slug": "euclides-da-cunha",
+      "title": "Os Sertões",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "José de Alencar",
+      "slug": "jose-de-alencar",
+      "title": "Iracema",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "José de Alencar",
+      "slug": "jose-de-alencar",
+      "title": "Lucíola",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "José de Alencar",
+      "slug": "jose-de-alencar",
+      "title": "O Guarani",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "José de Alencar",
+      "slug": "jose-de-alencar",
+      "title": "Senhora",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "José de Alencar",
+      "slug": "jose-de-alencar",
+      "title": "Ubirajara",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Lewis Carroll",
+      "slug": "lewis-carroll",
+      "title": "A Caça ao Snark",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Lewis Carroll",
+      "slug": "lewis-carroll",
+      "title": "Através do Espelho",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Lewis Carroll",
+      "slug": "lewis-carroll",
+      "title": "Alice no País das Maravilhas",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Lewis Carroll",
+      "slug": "lewis-carroll",
+      "title": "Sylvie e Bruno",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Lima Barreto",
+      "slug": "lima-barreto",
+      "title": "Clara dos Anjos",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Lima Barreto",
+      "slug": "lima-barreto",
+      "title": "Numa e a Ninfa",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Lima Barreto",
+      "slug": "lima-barreto",
+      "title": "Os Bruzundangas",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Lima Barreto",
+      "slug": "lima-barreto",
+      "title": "Recordações do Escrivão Isaías Caminha",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Lima Barreto",
+      "slug": "lima-barreto",
+      "title": "Triste Fim de Policarpo Quaresma",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Mark Twain",
+      "slug": "mark-twain",
+      "title": "As Aventuras de Huckleberry Finn",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Mark Twain",
+      "slug": "mark-twain",
+      "title": "As Aventuras de Tom Sawyer",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Mark Twain",
+      "slug": "mark-twain",
+      "title": "O Príncipe e o Mendigo",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Mark Twain",
+      "slug": "mark-twain",
+      "title": "Um Ianque na Corte do Rei Artur",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Mary Shelley",
+      "slug": "mary-shelley",
+      "title": "Frankenstein",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Mary Shelley",
+      "slug": "mary-shelley",
+      "title": "Mathilda",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Mary Shelley",
+      "slug": "mary-shelley",
+      "title": "O Último Homem",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Mary Shelley",
+      "slug": "mary-shelley",
+      "title": "Valperga",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Monteiro Lobato",
+      "slug": "monteiro-lobato",
+      "title": "Cidades Mortas",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Monteiro Lobato",
+      "slug": "monteiro-lobato",
+      "title": "Negrinha",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Monteiro Lobato",
+      "slug": "monteiro-lobato",
+      "title": "O Picapau Amarelo",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Monteiro Lobato",
+      "slug": "monteiro-lobato",
+      "title": "Reinações de Narizinho",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Monteiro Lobato",
+      "slug": "monteiro-lobato",
+      "title": "Urupês",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Oscar Wilde",
+      "slug": "oscar-wilde",
+      "title": "A Importância de Ser Prudente",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Oscar Wilde",
+      "slug": "oscar-wilde",
+      "title": "De Profundis",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Oscar Wilde",
+      "slug": "oscar-wilde",
+      "title": "O Príncipe Feliz",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Oscar Wilde",
+      "slug": "oscar-wilde",
+      "title": "O Retrato de Dorian Gray",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Raul Pompeia",
+      "slug": "raul-pompeia",
+      "title": "Canções sem Metro",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Raul Pompeia",
+      "slug": "raul-pompeia",
+      "title": "O Ateneu",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Victor Hugo",
+      "slug": "victor-hugo",
+      "title": "Os Miseráveis",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Victor Hugo",
+      "slug": "victor-hugo",
+      "title": "O Corcunda de Notre-Dame",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Victor Hugo",
+      "slug": "victor-hugo",
+      "title": "O Homem que Ri",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Victor Hugo",
+      "slug": "victor-hugo",
+      "title": "Os Trabalhadores do Mar",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Júlio Verne",
+      "slug": "jules-verne",
+      "title": "A Ilha Misteriosa",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Júlio Verne",
+      "slug": "jules-verne",
+      "title": "A Volta ao Mundo em Oitenta Dias",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Júlio Verne",
+      "slug": "jules-verne",
+      "title": "Viagem ao Centro da Terra",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Júlio Verne",
+      "slug": "jules-verne",
+      "title": "Vinte Mil Léguas Submarinas",
+      "fallback": "generated typographic thumbnail"
+    }
+  ],
+  "missing_portraits": [
+    {
+      "author": "Lima Barreto",
+      "slug": "lima-barreto",
+      "error": "HTTP Error 429: Too Many Requests",
+      "fallback": "generated illustration"
+    },
+    {
+      "author": "Mark Twain",
+      "slug": "mark-twain",
+      "error": "HTTP Error 429: Too Many Requests",
+      "fallback": "generated illustration"
+    },
+    {
+      "author": "Mary Shelley",
+      "slug": "mary-shelley",
+      "error": "HTTP Error 429: Too Many Requests",
+      "fallback": "generated illustration"
+    },
+    {
+      "author": "Monteiro Lobato",
+      "slug": "monteiro-lobato",
+      "error": "HTTP Error 429: Too Many Requests",
+      "fallback": "generated illustration"
+    },
+    {
+      "author": "Oscar Wilde",
+      "slug": "oscar-wilde",
+      "error": "HTTP Error 429: Too Many Requests",
+      "fallback": "generated illustration"
+    },
+    {
+      "author": "Raul Pompeia",
+      "slug": "raul-pompeia",
+      "error": "HTTP Error 429: Too Many Requests",
+      "fallback": "generated illustration"
+    }
+  ]
 }
