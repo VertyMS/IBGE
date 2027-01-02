@@ -96,7 +96,7 @@ body.reading-library{background:#f1eee6;color:#34342f}
 </section>
 <div class="hero-actions" style="margin-top:30px"><a class="primary" href="index.html#plano">Voltar ao plano de estudos →</a><a class="text-link" href="index.html">Página inicial</a></div>
 </main>
-<script src="assets/biblioteca.js?v=20270102-bios2"></script>
+<script src="assets/biblioteca.js?v=20270102-biblioteca3"></script>
 <script>
 const tabs=[document.getElementById("tabBooks"),document.getElementById("tabStudy")],panels=[document.getElementById("booksPanel"),document.getElementById("studyPanel")];
 function showPanel(i){tabs.forEach((t,n)=>t.setAttribute("aria-selected",String(n===i)));panels.forEach((p,n)=>p.hidden=n!==i)}
@@ -104,6 +104,7 @@ tabs.forEach((t,i)=>t.addEventListener("click",()=>showPanel(i)));
 const authorGrid=document.getElementById("authorGrid");
 const fallbackPortrait='data:image/svg+xml;charset=UTF-8,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 96"><rect width="80" height="96" rx="8" fill="#e4e9df"/><circle cx="40" cy="31" r="16" fill="#9aa99b"/><path d="M12 88c2-20 13-31 28-31s26 11 28 31" fill="#9aa99b"/></svg>');
 function renderAuthors(){
+ if(!window.IBGELibrary||!Array.isArray(window.IBGELibrary.authors)){document.getElementById("authorCount").textContent="Catálogo indisponível";return;}
  const authors=[...window.IBGELibrary.authors].sort((a,b)=>a.name.localeCompare(b.name,"pt-BR",{sensitivity:"base"}));
  authorGrid.replaceChildren();
  authors.forEach(author=>{
