@@ -1,7 +1,7 @@
 import * as pdfjsLib from "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.10.38/pdf.min.mjs";
 pdfjsLib.GlobalWorkerOptions.workerSrc="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.10.38/pdf.worker.min.mjs";
 const $=id=>document.getElementById(id),params=new URLSearchParams(location.search),src=params.get("src"),title=params.get("title")||"Leitura do livro";
-$("bookTitle").textContent=title;document.title=title+" | Biblioteca IBGE Aprovação";
+$("bookTitle").textContent=title;document.title=title+" | Biblioteca HARP";
 const canvas=$("pdfCanvas"),ctx=canvas.getContext("2d");let pdf=null,page=1,scale=1,renderTask=null,searchHits=[],hitIndex=-1;
 if(src){$("downloadPdf").href=src;$("downloadPdf").hidden=false;}else fail("Nenhum PDF foi informado. Volte à biblioteca e escolha uma obra.");
 function fail(msg){$("loading").hidden=true;$("readerError").hidden=false;$("readerError").innerHTML=msg+"<br><br>"+(src?'<a href="'+escapeAttr(src)+'" target="_blank" rel="noopener">Abrir PDF original ↗</a>':"");if(src){$("fallbackFrame").src=src;$("fallbackFrame").hidden=false;}canvas.hidden=true;$("readerStatus").textContent="Leitor alternativo";}
