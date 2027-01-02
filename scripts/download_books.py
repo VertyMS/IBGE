@@ -26,6 +26,9 @@ SOURCES = {
     "jane-austen-emma-en.pdf": "https://archive.org/download/ost-english-158-pdf/158-pdf.pdf",
     "jane-austen-sense-and-sensibility-en.pdf": "https://archive.org/download/sensesensibility131aust/sensesensibility131aust.pdf",
     "jane-austen-mansfield-park-en.pdf": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Mansfield_Park_%28Chapman_%26_Hall%2C_1872%29.pdf",
+    "dostoevsky-crime-and-punishment-en.pdf": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Crime_and_punishment._Fyodor_Dostoyevsky._1917_%28IA_crimepunishment1917dost%29.pdf",
+    "nietzsche-thus-spoke-zarathustra-en.pdf": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Thus_spake_Zarathustra_-_a_book_for_all_and_none_%28IA_thusspakezara00nietiala%29.pdf",
+    "kant-critique-of-pure-reason-en.pdf": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Critique_of_pure_reason_%28IA_critiqueofpurere00kan%29.pdf",
 
 }
 MAX_BYTES = 45 * 1024 * 1024
