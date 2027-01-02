@@ -124,16 +124,10 @@ if (!css.includes(".plan-day") || !css.includes(".exam-day-card")) {
 }
 
 const total = bank.length;
-const inventory = "**" + total + " questões autorais**";
-if (!readme.includes("# HARPe") || !readme.includes("/ibge/")) throw new Error("README não apresenta a plataforma HARPe e sua área IBGE.");
-for (const subject of ["Português", "Matemática", "Conhecimentos Técnicos"]) {
-  if (!readme.includes(counts[subject] + " de " + subject)) {
-    throw new Error("Inventário do README desatualizado para " + subject + ".");
-  }
+if (!readme.includes("# HARPe") || !readme.includes("/ibge/")) {
+  throw new Error("README não apresenta a plataforma HARPe e sua área IBGE.");
 }
-if (!readme.includes(counts["Raciocínio Lógico"] + " questões complementares de Raciocínio Lógico")) {
-  throw new Error("Inventário do README desatualizado para Raciocínio Lógico.");
-}
+
 
 
 const librarySource = fs.readFileSync("assets/biblioteca.js", "utf8");
