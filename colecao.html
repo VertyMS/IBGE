@@ -61,12 +61,12 @@ body{background:#f1eee6;color:#34342f}
   byId("authorBio").textContent=author.biography||author.description||"Obras selecionadas deste autor.";
   byId("featuredCount").textContent=featured.length+" obras famosas";
   byId("allCount").textContent=author.books.length+" obras no catálogo";
-  const localPdfs=Object.fromEntries(Object.entries(catalog.localPdfs||{}).map(([key,path])=>[key,"../"+path]));
+  const localPdfs=Object.fromEntries(Object.entries(catalog.localPdfs||{}).map(([key,path])=>[key,path]));
   let coverManifest={covers:{}};
   function loadCover(img,title,fallback){
    const item=coverManifest.covers?.[author.slug]?.[title];
    if(item?.path){
-    img.src=item.path.startsWith("../")?item.path:"../"+item.path;
+    img.src=item.path.startsWith("../")?item.path:item.path;
     img.alt="Capa de "+title+" — "+author.name;
     img.style.display="block";
     fallback.style.display="none";
@@ -83,7 +83,7 @@ body{background:#f1eee6;color:#34342f}
    const enKey=author.slug+"|"+title+"|en";
    const directPdf=localPdfs[ptKey];
    const directEnPdf=localPdfs[enKey];
-   const pdfHref=path=>path?(path.startsWith('../')?path:'../'+path):'';
+   const pdfHref=path=>path?(path.startsWith('../')?path:path):'';
    if(directPdf||directEnPdf){const bookLink=document.createElement("a");bookLink.href=pdfHref(directPdf||directEnPdf);bookLink.target="_blank";bookLink.rel="noopener";bookLink.textContent=title;bookLink.title=directPdf?"Abrir PDF em português hospedado nesta biblioteca":"Abrir PDF em inglês hospedado nesta biblioteca";h.append(bookLink);h.classList.add("book-title-link");}
    else h.textContent=title;
    const content=document.createElement("div");content.className="book-content";
