@@ -15,9 +15,9 @@ A área de estudos do IBGE é uma seção interna do HARP, com identidade visual
 - Plano de estudos e acompanhamento;
 - Matérias, questões e simulados;
 - Desempenho e histórico;
-- Biblioteca por autores e coleções;
-
 - Editais, provas e materiais de referência.
+
+A biblioteca literária geral fica fora da área IBGE, na seção Biblioteca do HARP.
 
 ## Estrutura
 
