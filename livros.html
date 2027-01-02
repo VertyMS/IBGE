@@ -96,7 +96,7 @@ body.reading-library{background:#f1eee6;color:#34342f}
 </section>
 <div class="hero-actions" style="margin-top:30px"><a class="primary" href="index.html#plano">Voltar ao plano de estudos →</a><a class="text-link" href="index.html">Página inicial</a></div>
 </main>
-<script src="assets/biblioteca.js?v=20270102-revisao"></script>
+<script src="assets/biblioteca.js?v=20270102-bios2"></script>
 <script>
 const tabs=[document.getElementById("tabBooks"),document.getElementById("tabStudy")],panels=[document.getElementById("booksPanel"),document.getElementById("studyPanel")];
 function showPanel(i){tabs.forEach((t,n)=>t.setAttribute("aria-selected",String(n===i)));panels.forEach((p,n)=>p.hidden=n!==i)}
@@ -115,7 +115,7 @@ function renderAuthors(){
   const years=document.createElement("span");years.className="author-years";years.textContent=author.years;
   const desc=document.createElement("p");desc.textContent=author.description;
   const links=document.createElement("div");links.className="book-links";
-  const collection=document.createElement("a");collection.href=link.href;collection.textContent="Ver coleção de livros →";links.append(collection);
+  const collection=document.createElement("a");collection.href="colecao.html?autor="+encodeURIComponent(author.slug);collection.textContent="Ver coleção de livros →";links.append(collection);
   info.append(h,years,desc,links);card.append(holder,info);authorGrid.append(card);
   const wikiUrl="https://en.wikipedia.org/api/rest_v1/page/summary/"+encodeURIComponent(author.wiki);
   fetch(wikiUrl,{headers:{accept:"application/json"}}).then(r=>{if(!r.ok)throw Error("portrait unavailable");return r.json()}).then(data=>{
