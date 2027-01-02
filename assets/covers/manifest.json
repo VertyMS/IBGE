@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated_at": "2027-01-02T12:11:00.043893+00:00",
+  "generated_at": "2027-01-02T12:17:14.382488+00:00",
   "covers": {
     "clarice-lispector": {
       "A Hora da Estrela": {
@@ -55,16 +55,6 @@
         ],
         "match_score": 1.0
       },
-      "A Legião Estrangeira": {
-        "path": "assets/covers/clarice-lispector-96b8039a1ac0.jpg",
-        "provider": "Open Library",
-        "source_url": "https://covers.openlibrary.org/b/id/598136-M.jpg?default=false",
-        "matched_title": "Legião Estrangeira",
-        "matched_authors": [
-          "Clarice Lispector"
-        ],
-        "match_score": 0.948
-      },
       "A Via Crucis do Corpo": {
         "path": "assets/covers/clarice-lispector-a100f85b4c0b.jpg",
         "provider": "Open Library",
@@ -95,16 +85,6 @@
         ],
         "match_score": 1.0
       },
-      "Perto do Coração Selvagem": {
-        "path": "assets/covers/clarice-lispector-d9fcc59f2e97.jpg",
-        "provider": "Open Library",
-        "source_url": "https://covers.openlibrary.org/b/id/13786858-M.jpg?default=false",
-        "matched_title": "PERTO DO CORAÇÃO SELVAGEM -(EURO 11.47)",
-        "matched_authors": [
-          "Clarice Lispector"
-        ],
-        "match_score": 0.948
-      },
       "Um Sopro de Vida": {
         "path": "assets/covers/clarice-lispector-2e921e8b42dc.jpg",
         "provider": "Open Library",
@@ -116,28 +96,33 @@
         ],
         "match_score": 1.0
       },
+      "Aprendendo a Viver": {
+        "path": "assets/covers/clarice-lispector-a840774704fa.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "A Legião Estrangeira": {
+        "path": "assets/covers/clarice-lispector-96b8039a1ac0.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Onde Estivestes de Noite": {
+        "path": "assets/covers/clarice-lispector-2e0e3ea5b70c.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Perto do Coração Selvagem": {
+        "path": "assets/covers/clarice-lispector-d9fcc59f2e97.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
       "Uma Aprendizagem ou o Livro dos Prazeres": {
-        "path": "assets/covers/clarice-lispector-03144a749c01.jpg",
-        "provider": "Open Library",
-        "source_url": "https://covers.openlibrary.org/b/id/8005536-M.jpg?default=false",
-        "matched_title": "Uma aprendizagem",
-        "matched_authors": [
-          "Clarice Lispector"
-        ],
-        "match_score": 0.948
+        "path": "assets/covers/clarice-lispector-03144a749c01.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
       }
     },
     "dante-alighieri": {
-      "A Divina Comédia": {
-        "path": "assets/covers/dante-alighieri-eb14c76e7aaf.jpg",
-        "provider": "Open Library",
-        "source_url": "https://covers.openlibrary.org/b/id/11621024-M.jpg?default=false",
-        "matched_title": "La Divina Commedia",
-        "matched_authors": [
-          "Dante Alighieri"
-        ],
-        "match_score": 0.962
-      },
       "Convívio": {
         "path": "assets/covers/dante-alighieri-fd8c288c4975.jpg",
         "provider": "Open Library",
@@ -158,15 +143,30 @@
         ],
         "match_score": 1.0
       },
+      "A Divina Comédia": {
+        "path": "assets/covers/dante-alighieri-eb14c76e7aaf.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "A Vida Nova": {
+        "path": "assets/covers/dante-alighieri-cfecc2003c2c.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "As Rimas": {
+        "path": "assets/covers/dante-alighieri-302b4dbc700b.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Éclogas": {
+        "path": "assets/covers/dante-alighieri-4f7286dfd7a2.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
       "Epístolas": {
-        "path": "assets/covers/dante-alighieri-1d8ff504b43a.jpg",
-        "provider": "Open Library",
-        "source_url": "https://covers.openlibrary.org/b/id/9618394-M.jpg?default=false",
-        "matched_title": "Epistola",
-        "matched_authors": [
-          "Dante Alighieri"
-        ],
-        "match_score": 0.948
+        "path": "assets/covers/dante-alighieri-1d8ff504b43a.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
       }
     },
     "fiodor-dostoievski": {
@@ -199,6 +199,71 @@
           "Fiódor Dostoievski"
         ],
         "match_score": 1.0
+      },
+      "A Aldeia de Stepántchikovo": {
+        "path": "assets/covers/fiodor-dostoievski-3638241c9340.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Crime e Castigo": {
+        "path": "assets/covers/fiodor-dostoievski-50b048571809.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Memórias da Casa dos Mortos": {
+        "path": "assets/covers/fiodor-dostoievski-96648f55e5de.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Memórias do Subsolo": {
+        "path": "assets/covers/fiodor-dostoievski-280342d424ac.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "O Adolescente": {
+        "path": "assets/covers/fiodor-dostoievski-bccd2a19c477.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "O Duplo": {
+        "path": "assets/covers/fiodor-dostoievski-645021e359cf.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "O Jogador": {
+        "path": "assets/covers/fiodor-dostoievski-fae127227a00.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Os Demônios": {
+        "path": "assets/covers/fiodor-dostoievski-f5668c38bedd.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Os Irmãos Karamázov": {
+        "path": "assets/covers/fiodor-dostoievski-1ca1601de42a.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Gente Pobre": {
+        "path": "assets/covers/fiodor-dostoievski-6c013ab5aaf7.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "O Eterno Marido": {
+        "path": "assets/covers/fiodor-dostoievski-72100f758eb2.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "O Senhor Prokhartchin": {
+        "path": "assets/covers/fiodor-dostoievski-38f617b38467.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Uma Criatura Dócil": {
+        "path": "assets/covers/fiodor-dostoievski-819cf24b24f1.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
       }
     },
     "franz-kafka": {
@@ -232,25 +297,45 @@
         ],
         "match_score": 1.0
       },
+      "A Colônia Penal": {
+        "path": "assets/covers/franz-kafka-3553098a7fe4.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Diários": {
+        "path": "assets/covers/franz-kafka-d32752bd3355.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Investigações de um Cão": {
+        "path": "assets/covers/franz-kafka-01a5bac50b7c.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Na Construção da Muralha da China": {
+        "path": "assets/covers/franz-kafka-cbb55b643d77.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "O Castelo": {
+        "path": "assets/covers/franz-kafka-c90eea34982c.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "O Desaparecido (América)": {
+        "path": "assets/covers/franz-kafka-e0aa5c464356.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
       "O Veredicto": {
-        "path": "assets/covers/franz-kafka-de5c5f65acac.jpg",
-        "provider": "Open Library",
-        "source_url": "https://covers.openlibrary.org/b/id/15249974-M.jpg?default=false",
-        "matched_title": "O Veredicto / Na Colônia Penal",
-        "matched_authors": [
-          "Franz Kafka"
-        ],
-        "match_score": 0.948
+        "path": "assets/covers/franz-kafka-de5c5f65acac.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
       },
       "Um Artista da Fome": {
-        "path": "assets/covers/franz-kafka-a4844c2d35b5.jpg",
-        "provider": "Open Library",
-        "source_url": "https://covers.openlibrary.org/b/id/15249984-M.jpg?default=false",
-        "matched_title": "Um Artista da Fome / A Construção",
-        "matched_authors": [
-          "Franz Kafka"
-        ],
-        "match_score": 0.948
+        "path": "assets/covers/franz-kafka-a4844c2d35b5.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
       }
     },
     "friedrich-nietzsche": {
@@ -306,16 +391,6 @@
         ],
         "match_score": 1.0
       },
-      "Genealogia da Moral": {
-        "path": "assets/covers/friedrich-nietzsche-0aaaf2fb44f0.jpg",
-        "provider": "Open Library",
-        "source_url": "https://covers.openlibrary.org/b/id/13345772-M.jpg?default=false",
-        "matched_title": "Genealogia Da Moral, Uma Polêmica",
-        "matched_authors": [
-          "Friedrich Nietzsche"
-        ],
-        "match_score": 0.948
-      },
       "Humano, Demasiado Humano": {
         "path": "assets/covers/friedrich-nietzsche-ecef3f2b11f1.jpg",
         "provider": "Open Library",
@@ -326,16 +401,6 @@
         ],
         "match_score": 1.0
       },
-      "O Anticristo": {
-        "path": "assets/covers/friedrich-nietzsche-bbefa309ef0c.jpg",
-        "provider": "Open Library",
-        "source_url": "https://covers.openlibrary.org/b/id/14925340-M.jpg?default=false",
-        "matched_title": "O Anticristo E Ditirambos De Dionísio",
-        "matched_authors": [
-          "Friedrich Nietzsche"
-        ],
-        "match_score": 0.948
-      },
       "O Nascimento da Tragédia": {
         "path": "assets/covers/friedrich-nietzsche-3dc8909f3500.jpg",
         "provider": "Open Library",
@@ -345,6 +410,36 @@
           "Friedrich Nietzsche"
         ],
         "match_score": 1.0
+      },
+      "A Vontade de Poder (compilação póstuma)": {
+        "path": "assets/covers/friedrich-nietzsche-aaba91d27107.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Considerações Extemporâneas": {
+        "path": "assets/covers/friedrich-nietzsche-2a20ce40d2b6.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Crepúsculo dos Ídolos": {
+        "path": "assets/covers/friedrich-nietzsche-f1f85d150b69.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Genealogia da Moral": {
+        "path": "assets/covers/friedrich-nietzsche-0aaaf2fb44f0.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "O Anticristo": {
+        "path": "assets/covers/friedrich-nietzsche-bbefa309ef0c.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "O Caso Wagner": {
+        "path": "assets/covers/friedrich-nietzsche-88011bc132a9.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
       }
     },
     "georg-wilhelm-friedrich-hegel": {
@@ -357,20 +452,56 @@
           "Georg Wilhelm Friedrich Hegel"
         ],
         "match_score": 1.0
+      },
+      "Ciência da Lógica": {
+        "path": "assets/covers/georg-wilhelm-friedrich-hegel-70d2ca3a5f4a.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Enciclopédia das Ciências Filosóficas": {
+        "path": "assets/covers/georg-wilhelm-friedrich-hegel-44d6e1b7f490.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Fé e Saber": {
+        "path": "assets/covers/georg-wilhelm-friedrich-hegel-2fe83504209e.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Filosofia da História": {
+        "path": "assets/covers/georg-wilhelm-friedrich-hegel-b94bca741aa1.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Lições sobre a Estética": {
+        "path": "assets/covers/georg-wilhelm-friedrich-hegel-48f53b7100f7.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Lições sobre a Filosofia da História": {
+        "path": "assets/covers/georg-wilhelm-friedrich-hegel-93b35b789382.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Princípios da Filosofia do Direito": {
+        "path": "assets/covers/georg-wilhelm-friedrich-hegel-645cffc31865.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
       }
     },
-    "heraclito": {},
-    "immanuel-kant": {
-      "À Paz Perpétua": {
-        "path": "assets/covers/immanuel-kant-61ea7cc9f409.jpg",
-        "provider": "Open Library",
-        "source_url": "https://covers.openlibrary.org/b/id/8704287-M.jpg?default=false",
-        "matched_title": "Para a paz perpetua",
-        "matched_authors": [
-          "Immanuel Kant"
-        ],
-        "match_score": 0.948
+    "heraclito": {
+      "Fragmentos de Heráclito (edições críticas)": {
+        "path": "assets/covers/heraclito-45d3f9d84227.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
       },
+      "Sobre a Natureza (fragmentos e testemunhos)": {
+        "path": "assets/covers/heraclito-c3297c70f09e.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      }
+    },
+    "immanuel-kant": {
       "Crítica da Razão Pura": {
         "path": "assets/covers/immanuel-kant-614664dee127.jpg",
         "provider": "Open Library",
@@ -381,25 +512,50 @@
         ],
         "match_score": 1.0
       },
+      "À Paz Perpétua": {
+        "path": "assets/covers/immanuel-kant-61ea7cc9f409.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Antropologia de um Ponto de Vista Pragmático": {
+        "path": "assets/covers/immanuel-kant-e894da61ad95.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Crítica da Faculdade do Juízo": {
+        "path": "assets/covers/immanuel-kant-106414205066.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Crítica da Razão Prática": {
+        "path": "assets/covers/immanuel-kant-13660ca5033b.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Fundamentação da Metafísica dos Costumes": {
+        "path": "assets/covers/immanuel-kant-638f82e6bd03.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Metafísica dos Costumes": {
+        "path": "assets/covers/immanuel-kant-38d9c2b7e877.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "O que é o Esclarecimento?": {
+        "path": "assets/covers/immanuel-kant-0b7380f7bcb3.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
       "Prolegômenos a Toda Metafísica Futura": {
-        "path": "assets/covers/immanuel-kant-38aaaf7340a1.jpg",
-        "provider": "Open Library",
-        "source_url": "https://covers.openlibrary.org/b/id/7909719-M.jpg?default=false",
-        "matched_title": "Prolegomenos a toda metafisica futura que haya de poder presentarse como ciencia",
-        "matched_authors": [
-          "Immanuel Kant"
-        ],
-        "match_score": 0.948
+        "path": "assets/covers/immanuel-kant-38aaaf7340a1.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
       },
       "Religião nos Limites da Simples Razão": {
-        "path": "assets/covers/immanuel-kant-e108c9dbed1b.jpg",
-        "provider": "Open Library",
-        "source_url": "https://covers.openlibrary.org/b/id/8714711-M.jpg?default=false",
-        "matched_title": "A religião nos limites da simples razão",
-        "matched_authors": [
-          "Immanuel Kant"
-        ],
-        "match_score": 0.948
+        "path": "assets/covers/immanuel-kant-e108c9dbed1b.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
       }
     },
     "jane-austen": {
@@ -444,17 +600,6 @@
         ],
         "match_score": 1.0
       },
-      "Persuasão": {
-        "path": "assets/covers/jane-austen-d8d31f8bb1a5.jpg",
-        "provider": "Open Library",
-        "source_url": "https://covers.openlibrary.org/b/id/12054378-M.jpg?default=false",
-        "matched_title": "Razão e Sensibilidade - Orgulho e Preconceito - Persuasão",
-        "matched_authors": [
-          "Jane Austen",
-          "Roberto Leal Ferreira"
-        ],
-        "match_score": 0.948
-      },
       "Razão e Sensibilidade": {
         "path": "assets/covers/jane-austen-231850ddb1f2.jpg",
         "provider": "Open Library",
@@ -474,6 +619,16 @@
           "Jane Austen"
         ],
         "match_score": 1.0
+      },
+      "A Abadia de Northanger": {
+        "path": "assets/covers/jane-austen-eaf2e1cd71bb.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Persuasão": {
+        "path": "assets/covers/jane-austen-d8d31f8bb1a5.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
       }
     },
     "john-locke": {
@@ -486,6 +641,26 @@
           "John Locke"
         ],
         "match_score": 1.0
+      },
+      "Alguns Pensamentos sobre a Educação": {
+        "path": "assets/covers/john-locke-331a75e24a7f.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Carta sobre a Tolerância": {
+        "path": "assets/covers/john-locke-27fa05b05934.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Ensaio sobre o Entendimento Humano": {
+        "path": "assets/covers/john-locke-c3a03d750b5a.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "A Razoabilidade do Cristianismo": {
+        "path": "assets/covers/john-locke-8c510b17527c.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
       }
     },
     "jorge-luis-borges": {
@@ -499,45 +674,60 @@
         ],
         "match_score": 1.0
       },
+      "A Biblioteca de Babel": {
+        "path": "assets/covers/jorge-luis-borges-061ec0f24d9c.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "A História da Eternidade": {
+        "path": "assets/covers/jorge-luis-borges-87964ca6a213.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "A Memória de Shakespeare": {
+        "path": "assets/covers/jorge-luis-borges-f9e525077ce3.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "A Morte e a Bússola": {
+        "path": "assets/covers/jorge-luis-borges-7d8acea04b1a.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
       "Ficções": {
-        "path": "assets/covers/jorge-luis-borges-fffa6efa8a81.jpg",
-        "provider": "Open Library",
-        "source_url": "https://covers.openlibrary.org/b/id/15088950-M.jpg?default=false",
-        "matched_title": "Fic§",
-        "matched_authors": [
-          "Jorge Luis Borges"
-        ],
-        "match_score": 0.948
+        "path": "assets/covers/jorge-luis-borges-fffa6efa8a81.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "História Universal da Infâmia": {
+        "path": "assets/covers/jorge-luis-borges-08821c2480ca.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
       },
       "O Aleph": {
-        "path": "assets/covers/jorge-luis-borges-8741e82fac8b.jpg",
-        "provider": "Open Library",
-        "source_url": "https://covers.openlibrary.org/b/id/14408958-M.jpg?default=false",
-        "matched_title": "El Aleph",
-        "matched_authors": [
-          "Jorge Luis Borges"
-        ],
-        "match_score": 0.87
+        "path": "assets/covers/jorge-luis-borges-8741e82fac8b.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "O Fazedor": {
+        "path": "assets/covers/jorge-luis-borges-60fcd20bf894.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "O Informe de Brodie": {
+        "path": "assets/covers/jorge-luis-borges-e5878367a222.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
       },
       "O Livro de Areia": {
-        "path": "assets/covers/jorge-luis-borges-422312b4dba1.jpg",
-        "provider": "Open Library",
-        "source_url": "https://covers.openlibrary.org/b/id/2271791-M.jpg?default=false",
-        "matched_title": "El Libro de Arena",
-        "matched_authors": [
-          "Jorge Luis Borges"
-        ],
-        "match_score": 0.862
+        "path": "assets/covers/jorge-luis-borges-422312b4dba1.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
       },
       "O Livro dos Seres Imaginários": {
-        "path": "assets/covers/jorge-luis-borges-d71fb791a034.jpg",
-        "provider": "Open Library",
-        "source_url": "https://covers.openlibrary.org/b/id/402622-M.jpg?default=false",
-        "matched_title": "Libro de los seres imaginarios",
-        "matched_authors": [
-          "Jorge Luis Borges"
-        ],
-        "match_score": 0.923
+        "path": "assets/covers/jorge-luis-borges-d71fb791a034.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
       }
     },
     "liev-tolstoi": {
@@ -551,15 +741,60 @@
         ],
         "match_score": 1.0
       },
+      "A Sonata a Kreutzer": {
+        "path": "assets/covers/liev-tolstoi-c3462a88a1d5.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Anna Kariênina": {
+        "path": "assets/covers/liev-tolstoi-e905229775e6.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Confissão": {
+        "path": "assets/covers/liev-tolstoi-1d4d159aabbd.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Felicidade Familiar": {
+        "path": "assets/covers/liev-tolstoi-5d9810617aaf.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Guerra e Paz": {
+        "path": "assets/covers/liev-tolstoi-4a8fd44d92bc.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
       "Hadji Murat": {
-        "path": "assets/covers/liev-tolstoi-7fdfa1dd2b6e.jpg",
-        "provider": "Open Library",
-        "source_url": "https://covers.openlibrary.org/b/id/605982-M.jpg?default=false",
-        "matched_title": "Hadji-Mourad",
-        "matched_authors": [
-          "Leo Tolstoy"
-        ],
-        "match_score": 0.839
+        "path": "assets/covers/liev-tolstoi-7fdfa1dd2b6e.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Infância, Adolescência e Juventude": {
+        "path": "assets/covers/liev-tolstoi-092a961a8590.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "O Reino de Deus Está em Vós": {
+        "path": "assets/covers/liev-tolstoi-7b5300d7cba3.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "O que é a Arte?": {
+        "path": "assets/covers/liev-tolstoi-94cda00ecf28.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Ressurreição": {
+        "path": "assets/covers/liev-tolstoi-a44ce3caebaf.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Senhor e Servo": {
+        "path": "assets/covers/liev-tolstoi-f1fc76744d69.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
       }
     },
     "machado-de-assis": {
@@ -626,16 +861,6 @@
         ],
         "match_score": 1.0
       },
-      "Iaiá Garcia": {
-        "path": "assets/covers/machado-de-assis-16bc0331d9dc.jpg",
-        "provider": "Open Library",
-        "source_url": "https://covers.openlibrary.org/b/id/2664648-M.jpg?default=false",
-        "matched_title": "Iaiá Garcia (Classicos Da Literatura Brasileira)",
-        "matched_authors": [
-          "Machado de Assis"
-        ],
-        "match_score": 0.948
-      },
       "Memorial de Aires": {
         "path": "assets/covers/machado-de-assis-236dac2174bf.jpg",
         "provider": "Open Library",
@@ -686,16 +911,6 @@
         ],
         "match_score": 1.0
       },
-      "Ressurreição": {
-        "path": "assets/covers/machado-de-assis-07b1aec4e145.jpg",
-        "provider": "Open Library",
-        "source_url": "https://covers.openlibrary.org/b/id/2664647-M.jpg?default=false",
-        "matched_title": "Ressurreição (Classicos Da Literatura Brasileira)",
-        "matched_authors": [
-          "Machado de Assis"
-        ],
-        "match_score": 0.948
-      },
       "Várias Histórias": {
         "path": "assets/covers/machado-de-assis-1b56ac7af36c.jpg",
         "provider": "Open Library",
@@ -705,19 +920,33 @@
           "Machado de Assis"
         ],
         "match_score": 1.0
+      },
+      "Iaiá Garcia": {
+        "path": "assets/covers/machado-de-assis-16bc0331d9dc.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Missa do Galo": {
+        "path": "assets/covers/machado-de-assis-a6d65f666803.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Ressurreição": {
+        "path": "assets/covers/machado-de-assis-07b1aec4e145.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
       }
     },
     "miguel-de-cervantes": {
       "A Galateia": {
-        "path": "assets/covers/miguel-de-cervantes-b41dcee04052.jpg",
-        "provider": "Open Library",
-        "source_url": "https://covers.openlibrary.org/b/id/4909450-M.jpg?default=false",
-        "matched_title": "La Galatea",
-        "matched_authors": [
-          "Miguel de Cervantes Saavedra",
-          "Roger Grass"
-        ],
-        "match_score": 0.868
+        "path": "assets/covers/miguel-de-cervantes-b41dcee04052.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "A Viagem ao Parnaso": {
+        "path": "assets/covers/miguel-de-cervantes-2f844d7e264b.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
       },
       "Dom Quixote": {
         "path": "assets/covers/miguel-de-cervantes-95bf58bf819a.jpg",
@@ -729,31 +958,57 @@
         ],
         "match_score": 0.933
       },
+      "Oito Comédias e Oito Entremezes": {
+        "path": "assets/covers/miguel-de-cervantes-5c4eda9497d7.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Os Trabalhos de Persiles e Sigismunda": {
+        "path": "assets/covers/miguel-de-cervantes-d4e1a8d971dc.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
       "Novelas Exemplares": {
-        "path": "assets/covers/miguel-de-cervantes-fb9669011dff.jpg",
-        "provider": "Open Library",
-        "source_url": "https://covers.openlibrary.org/b/id/8236467-M.jpg?default=false",
-        "matched_title": "Novelas ejemplares",
-        "matched_authors": [
-          "Miguel de Cervantes Saavedra"
-        ],
-        "match_score": 0.897
+        "path": "assets/covers/miguel-de-cervantes-fb9669011dff.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
       }
     },
-    "nicolau-maquiavel": {},
-    "parmenides": {},
-    "platao": {
-      "A República": {
-        "path": "assets/covers/platao-e8943425af6c.jpg",
-        "provider": "Open Library",
-        "source_url": "https://covers.openlibrary.org/b/id/13119966-M.jpg?default=false",
-        "matched_title": "Republica, A",
-        "matched_authors": [
-          "Platao",
-          "3"
-        ],
-        "match_score": 0.882
+    "nicolau-maquiavel": {
+      "A Arte da Guerra": {
+        "path": "assets/covers/nicolau-maquiavel-6b550f3bd431.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
       },
+      "A Mandrágora": {
+        "path": "assets/covers/nicolau-maquiavel-506d56dfb74c.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Discursos sobre a Primeira Década de Tito Lívio": {
+        "path": "assets/covers/nicolau-maquiavel-c131da3b79b1.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Histórias Florentinas": {
+        "path": "assets/covers/nicolau-maquiavel-37af25388272.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "O Príncipe": {
+        "path": "assets/covers/nicolau-maquiavel-7f389bbaa997.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      }
+    },
+    "parmenides": {
+      "Sobre a Natureza (poema e fragmentos)": {
+        "path": "assets/covers/parmenides-8266d9c02a1b.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      }
+    },
+    "platao": {
       "Apologia de Sócrates": {
         "path": "assets/covers/platao-0cf429091f3f.jpg",
         "provider": "Open Library",
@@ -763,16 +1018,6 @@
           "Platão"
         ],
         "match_score": 1.0
-      },
-      "Fedro": {
-        "path": "assets/covers/platao-7fc93e765ef4.jpg",
-        "provider": "Open Library",
-        "source_url": "https://covers.openlibrary.org/b/id/8648494-M.jpg?default=false",
-        "matched_title": "Fedro, ou, Da beleza",
-        "matched_authors": [
-          "Platão"
-        ],
-        "match_score": 0.948
       },
       "Górgias": {
         "path": "assets/covers/platao-83f27e4b183a.jpg",
@@ -784,16 +1029,85 @@
         ],
         "match_score": 1.0
       },
+      "A República": {
+        "path": "assets/covers/platao-e8943425af6c.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Cármides": {
+        "path": "assets/covers/platao-90dc7f6a5c96.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Críton": {
+        "path": "assets/covers/platao-0f31b106914c.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Eutífron": {
+        "path": "assets/covers/platao-69bbf3fb2dcb.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Fédon": {
+        "path": "assets/covers/platao-fdc075b13230.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Fedro": {
+        "path": "assets/covers/platao-7fc93e765ef4.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Filebo": {
+        "path": "assets/covers/platao-aba2707cb601.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Leis": {
+        "path": "assets/covers/platao-0fee6c612be7.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Mênon": {
+        "path": "assets/covers/platao-c7d0752eb889.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
       "O Banquete": {
-        "path": "assets/covers/platao-745fd27d43b7.jpg",
-        "provider": "Open Library",
-        "source_url": "https://covers.openlibrary.org/b/id/13519721-M.jpg?default=false",
-        "matched_title": "Apologia de Sócrates / o Banquete",
-        "matched_authors": [
-          "Maria Lacerda de Souza",
-          "Platão"
-        ],
-        "match_score": 0.948
+        "path": "assets/covers/platao-745fd27d43b7.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Parmênides": {
+        "path": "assets/covers/platao-22fad327fac3.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Político": {
+        "path": "assets/covers/platao-dd9c531dfed2.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Protágoras": {
+        "path": "assets/covers/platao-5c0633f7ec12.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Sofista": {
+        "path": "assets/covers/platao-3bfbcaf336f5.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Teeteto": {
+        "path": "assets/covers/platao-52830a666f47.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Timeu": {
+        "path": "assets/covers/platao-cdb3f79c7849.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
       }
     },
     "santo-agostinho": {
@@ -806,9 +1120,80 @@
           "Santo Agostinho."
         ],
         "match_score": 1.0
+      },
+      "A Cidade de Deus": {
+        "path": "assets/covers/santo-agostinho-5345807e34cf.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "A Doutrina Cristã": {
+        "path": "assets/covers/santo-agostinho-b2f001a8b514.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "A Trindade": {
+        "path": "assets/covers/santo-agostinho-dc5e8404fe2e.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "O Livre-Arbítrio": {
+        "path": "assets/covers/santo-agostinho-010cd1636002.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "O Mestre": {
+        "path": "assets/covers/santo-agostinho-7de63a58e96b.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "O Sermão da Montanha": {
+        "path": "assets/covers/santo-agostinho-d4683de6021d.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Solilóquios": {
+        "path": "assets/covers/santo-agostinho-8bf81d2cfc43.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Sobre a Verdadeira Religião": {
+        "path": "assets/covers/santo-agostinho-9b310d0c96e2.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
       }
     },
-    "sao-tomas-de-aquino": {},
+    "sao-tomas-de-aquino": {
+      "Do Governo dos Príncipes": {
+        "path": "assets/covers/sao-tomas-de-aquino-ee85b12bd3b3.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "O Ente e a Essência": {
+        "path": "assets/covers/sao-tomas-de-aquino-ac3dbf7f1e08.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Questões Disputadas sobre a Verdade": {
+        "path": "assets/covers/sao-tomas-de-aquino-127a6924bfa5.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Suma contra os Gentios": {
+        "path": "assets/covers/sao-tomas-de-aquino-7239ac7cfb88.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Suma Teológica": {
+        "path": "assets/covers/sao-tomas-de-aquino-5b7b470a4598.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Comentários à Ética a Nicômaco": {
+        "path": "assets/covers/sao-tomas-de-aquino-ca6f223197d5.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      }
+    },
     "simone-de-beauvoir": {
       "O Segundo Sexo": {
         "path": "assets/covers/simone-de-beauvoir-9113ea1d9d88.jpg",
@@ -819,19 +1204,59 @@
           "Simone de Beauvoir"
         ],
         "match_score": 1.0
+      },
+      "A Convidada": {
+        "path": "assets/covers/simone-de-beauvoir-9f44c9105b2e.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "A Força das Coisas": {
+        "path": "assets/covers/simone-de-beauvoir-31aaf3503af2.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "A Força da Idade": {
+        "path": "assets/covers/simone-de-beauvoir-198fe362de35.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "A Mulher Desiludida": {
+        "path": "assets/covers/simone-de-beauvoir-55447a2f3964.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "A Velhice": {
+        "path": "assets/covers/simone-de-beauvoir-c75451e0bf69.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "As Belas Imagens": {
+        "path": "assets/covers/simone-de-beauvoir-fa1a1e4f28b5.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "O Sangue dos Outros": {
+        "path": "assets/covers/simone-de-beauvoir-0e4ff07cc29d.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Os Mandarins": {
+        "path": "assets/covers/simone-de-beauvoir-3f1d253d7562.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Uma Morte Muito Suave": {
+        "path": "assets/covers/simone-de-beauvoir-08d2dec55906.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Todos os Homens São Mortais": {
+        "path": "assets/covers/simone-de-beauvoir-69654eee174d.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
       }
     },
     "virginia-woolf": {
-      "Ao Farol": {
-        "path": "assets/covers/virginia-woolf-6d6e1f47ee02.jpg",
-        "provider": "Open Library",
-        "source_url": "https://covers.openlibrary.org/b/id/14505065-M.jpg?default=false",
-        "matched_title": "Passeio Ao Farol (Virginia Woolf)",
-        "matched_authors": [
-          "Virginia Woolf"
-        ],
-        "match_score": 0.948
-      },
       "Flush": {
         "path": "assets/covers/virginia-woolf-6d358865dbdf.jpg",
         "provider": "Open Library",
@@ -861,19 +1286,69 @@
           "Virginia Woolf"
         ],
         "match_score": 1.0
+      },
+      "A Marca na Parede": {
+        "path": "assets/covers/virginia-woolf-44533e213e3e.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "A Senhora Dalloway": {
+        "path": "assets/covers/virginia-woolf-c6c3f8ddf361.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Ao Farol": {
+        "path": "assets/covers/virginia-woolf-6d6e1f47ee02.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "As Ondas": {
+        "path": "assets/covers/virginia-woolf-984d34c76b19.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Entre os Atos": {
+        "path": "assets/covers/virginia-woolf-609f1177fce6.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Noite e Dia": {
+        "path": "assets/covers/virginia-woolf-a0417262be8a.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Os Anos": {
+        "path": "assets/covers/virginia-woolf-1f58c2ec6f27.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Os Contos de Kew Gardens": {
+        "path": "assets/covers/virginia-woolf-8e1ddd48814c.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Um Teto Todo Seu": {
+        "path": "assets/covers/virginia-woolf-91dee431895d.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Um Quarto Só Seu": {
+        "path": "assets/covers/virginia-woolf-3dce1d692c4b.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Uma Viagem ao Farol": {
+        "path": "assets/covers/virginia-woolf-2bedb8c8fc1b.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "A Viagem": {
+        "path": "assets/covers/virginia-woolf-849fcaea9093.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
       }
     },
     "william-shakespeare": {
-      "A Megera Domada": {
-        "path": "assets/covers/william-shakespeare-81c3dc9f5370.jpg",
-        "provider": "Open Library",
-        "source_url": "https://covers.openlibrary.org/b/id/10701577-M.jpg?default=false",
-        "matched_title": "A Megera Domada - Coleção L&PM Pocket",
-        "matched_authors": [
-          "William Shakespeare"
-        ],
-        "match_score": 0.948
-      },
       "A Tempestade": {
         "path": "assets/covers/william-shakespeare-2753abbbc013.jpg",
         "provider": "Open Library",
@@ -966,15 +1441,35 @@
         ],
         "match_score": 1.0
       },
+      "A Comédia dos Erros": {
+        "path": "assets/covers/william-shakespeare-4672b0fcf67a.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "A Megera Domada": {
+        "path": "assets/covers/william-shakespeare-81c3dc9f5370.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Muito Barulho por Nada": {
+        "path": "assets/covers/william-shakespeare-03aaf8ff015b.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Rei Lear": {
+        "path": "assets/covers/william-shakespeare-09d23b9094d3.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
+      "Sonho de uma Noite de Verão": {
+        "path": "assets/covers/william-shakespeare-22d89824f897.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
+      },
       "Noite de Reis": {
-        "path": "assets/covers/william-shakespeare-0c3133a786fc.jpg",
-        "provider": "Open Library",
-        "source_url": "https://covers.openlibrary.org/b/id/13469782-M.jpg?default=false",
-        "matched_title": "Noite de reis - a tempestade",
-        "matched_authors": [
-          "William Shakespeare"
-        ],
-        "match_score": 0.948
+        "path": "assets/covers/william-shakespeare-0c3133a786fc.svg",
+        "provider": "IBGE Aprovação — miniatura tipográfica",
+        "generated": true
       }
     }
   },
@@ -1050,695 +1545,999 @@
       "provider": "Wikipedia",
       "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/George_Charles_Beresford_-_Virginia_Woolf_in_1902_-_Restoration.jpg/330px-George_Charles_Beresford_-_Virginia_Woolf_in_1902_-_Restoration.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "page": "Virginia_Woolf"
+    },
+    "jorge-luis-borges": {
+      "path": "assets/covers/jorge-luis-borges-890f14116e5e.jpg",
+      "provider": "Wikipedia",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Jorge_Luis_Borges_1951%2C_by_Grete_Stern_%28full%29.jpg/330px-Jorge_Luis_Borges_1951%2C_by_Grete_Stern_%28full%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "page": "Jorge_Luis_Borges"
+    },
+    "machado-de-assis": {
+      "path": "assets/covers/machado-de-assis-1224ac7854a0.jpg",
+      "provider": "Wikipedia",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Machado_de_Assis_by_Marc_Ferrez.jpg/330px-Machado_de_Assis_by_Marc_Ferrez.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "page": "Machado_de_Assis"
+    },
+    "miguel-de-cervantes": {
+      "path": "assets/covers/miguel-de-cervantes-b819b9b753e5.jpg",
+      "provider": "Wikipedia",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Cervantes_J%C3%A1uregui.jpg/330px-Cervantes_J%C3%A1uregui.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "page": "Miguel_de_Cervantes"
+    },
+    "nicolau-maquiavel": {
+      "path": "assets/covers/nicolau-maquiavel-08b96c027a46.jpg",
+      "provider": "Wikipedia",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Portrait_of_Niccol%C3%B2_Machiavelli_by_Santi_di_Tito.jpg/330px-Portrait_of_Niccol%C3%B2_Machiavelli_by_Santi_di_Tito.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "page": "Niccolo_Machiavelli"
+    },
+    "parmenides": {
+      "path": "assets/covers/parmenides-0d3de7d8907a.jpg",
+      "provider": "Wikipedia",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Busto_di_Parmenide_%28cropped%29.jpg/330px-Busto_di_Parmenide_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "page": "Parmenides"
+    },
+    "platao": {
+      "path": "assets/covers/platao-2c7fc1d1d9af.png",
+      "provider": "Wikipedia",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Plato_Silanion_Musei_Capitolini_MC1377.png/330px-Plato_Silanion_Musei_Capitolini_MC1377.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "page": "Plato"
+    },
+    "santo-agostinho": {
+      "path": "assets/covers/santo-agostinho-1b63b6d47361.jpg",
+      "provider": "Wikipedia",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Saint_Augustine_by_Philippe_de_Champaigne.jpg/330px-Saint_Augustine_by_Philippe_de_Champaigne.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "page": "Augustine_of_Hippo"
+    },
+    "sao-tomas-de-aquino": {
+      "path": "assets/covers/sao-tomas-de-aquino-3cab299be717.jpg",
+      "provider": "Wikipedia",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/St-thomas-aquinasFXD.jpg/330px-St-thomas-aquinasFXD.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "page": "Thomas_Aquinas"
+    },
+    "simone-de-beauvoir": {
+      "path": "assets/covers/simone-de-beauvoir-6029bca927a4.jpg",
+      "provider": "Wikipedia",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Simone_De_Beauvoir_%28cropped%29.jpg/330px-Simone_De_Beauvoir_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "page": "Simone_de_Beauvoir"
+    },
+    "william-shakespeare": {
+      "path": "assets/covers/william-shakespeare-e252c7a78e57.webp",
+      "provider": "Wikipedia",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/William_Shakespeare_by_John_Taylor%2C_edited.jpg/330px-William_Shakespeare_by_John_Taylor%2C_edited.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "page": "William_Shakespeare"
     }
   },
   "missing": [
     {
       "author": "Clarice Lispector",
       "slug": "clarice-lispector",
-      "title": "Aprendendo a Viver"
+      "title": "Aprendendo a Viver",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Clarice Lispector",
       "slug": "clarice-lispector",
-      "title": "Onde Estivestes de Noite"
+      "title": "A Legião Estrangeira",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Clarice Lispector",
+      "slug": "clarice-lispector",
+      "title": "Onde Estivestes de Noite",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Clarice Lispector",
+      "slug": "clarice-lispector",
+      "title": "Perto do Coração Selvagem",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Clarice Lispector",
+      "slug": "clarice-lispector",
+      "title": "Uma Aprendizagem ou o Livro dos Prazeres",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Dante Alighieri",
       "slug": "dante-alighieri",
-      "title": "A Vida Nova"
+      "title": "A Divina Comédia",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Dante Alighieri",
       "slug": "dante-alighieri",
-      "title": "As Rimas"
+      "title": "A Vida Nova",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Dante Alighieri",
       "slug": "dante-alighieri",
-      "title": "Éclogas"
+      "title": "As Rimas",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Dante Alighieri",
+      "slug": "dante-alighieri",
+      "title": "Éclogas",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Dante Alighieri",
+      "slug": "dante-alighieri",
+      "title": "Epístolas",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Fiódor Dostoiévski",
       "slug": "fiodor-dostoievski",
-      "title": "A Aldeia de Stepántchikovo"
+      "title": "A Aldeia de Stepántchikovo",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Fiódor Dostoiévski",
       "slug": "fiodor-dostoievski",
-      "title": "Crime e Castigo"
+      "title": "Crime e Castigo",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Fiódor Dostoiévski",
       "slug": "fiodor-dostoievski",
-      "title": "Memórias da Casa dos Mortos"
+      "title": "Memórias da Casa dos Mortos",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Fiódor Dostoiévski",
       "slug": "fiodor-dostoievski",
-      "title": "Memórias do Subsolo"
+      "title": "Memórias do Subsolo",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Fiódor Dostoiévski",
       "slug": "fiodor-dostoievski",
-      "title": "O Adolescente"
+      "title": "O Adolescente",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Fiódor Dostoiévski",
       "slug": "fiodor-dostoievski",
-      "title": "O Duplo"
+      "title": "O Duplo",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Fiódor Dostoiévski",
       "slug": "fiodor-dostoievski",
-      "title": "O Jogador"
+      "title": "O Jogador",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Fiódor Dostoiévski",
       "slug": "fiodor-dostoievski",
-      "title": "Os Demônios"
+      "title": "Os Demônios",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Fiódor Dostoiévski",
       "slug": "fiodor-dostoievski",
-      "title": "Os Irmãos Karamázov"
+      "title": "Os Irmãos Karamázov",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Fiódor Dostoiévski",
       "slug": "fiodor-dostoievski",
-      "title": "Gente Pobre"
+      "title": "Gente Pobre",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Fiódor Dostoiévski",
       "slug": "fiodor-dostoievski",
-      "title": "O Eterno Marido"
+      "title": "O Eterno Marido",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Fiódor Dostoiévski",
       "slug": "fiodor-dostoievski",
-      "title": "O Senhor Prokhartchin"
+      "title": "O Senhor Prokhartchin",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Fiódor Dostoiévski",
       "slug": "fiodor-dostoievski",
-      "title": "Uma Criatura Dócil"
+      "title": "Uma Criatura Dócil",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Franz Kafka",
       "slug": "franz-kafka",
-      "title": "A Colônia Penal"
+      "title": "A Colônia Penal",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Franz Kafka",
       "slug": "franz-kafka",
-      "title": "Diários"
+      "title": "Diários",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Franz Kafka",
       "slug": "franz-kafka",
-      "title": "Investigações de um Cão"
+      "title": "Investigações de um Cão",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Franz Kafka",
       "slug": "franz-kafka",
-      "title": "Na Construção da Muralha da China"
+      "title": "Na Construção da Muralha da China",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Franz Kafka",
       "slug": "franz-kafka",
-      "title": "O Castelo"
+      "title": "O Castelo",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Franz Kafka",
       "slug": "franz-kafka",
-      "title": "O Desaparecido (América)"
+      "title": "O Desaparecido (América)",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Franz Kafka",
+      "slug": "franz-kafka",
+      "title": "O Veredicto",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Franz Kafka",
+      "slug": "franz-kafka",
+      "title": "Um Artista da Fome",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Friedrich Nietzsche",
       "slug": "friedrich-nietzsche",
-      "title": "A Vontade de Poder (compilação póstuma)"
+      "title": "A Vontade de Poder (compilação póstuma)",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Friedrich Nietzsche",
       "slug": "friedrich-nietzsche",
-      "title": "Considerações Extemporâneas"
+      "title": "Considerações Extemporâneas",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Friedrich Nietzsche",
       "slug": "friedrich-nietzsche",
-      "title": "Crepúsculo dos Ídolos"
+      "title": "Crepúsculo dos Ídolos",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Friedrich Nietzsche",
       "slug": "friedrich-nietzsche",
-      "title": "O Caso Wagner"
+      "title": "Genealogia da Moral",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Friedrich Nietzsche",
+      "slug": "friedrich-nietzsche",
+      "title": "O Anticristo",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Friedrich Nietzsche",
+      "slug": "friedrich-nietzsche",
+      "title": "O Caso Wagner",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Georg Wilhelm Friedrich Hegel",
       "slug": "georg-wilhelm-friedrich-hegel",
-      "title": "Ciência da Lógica"
+      "title": "Ciência da Lógica",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Georg Wilhelm Friedrich Hegel",
       "slug": "georg-wilhelm-friedrich-hegel",
-      "title": "Enciclopédia das Ciências Filosóficas"
+      "title": "Enciclopédia das Ciências Filosóficas",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Georg Wilhelm Friedrich Hegel",
       "slug": "georg-wilhelm-friedrich-hegel",
-      "title": "Fé e Saber"
+      "title": "Fé e Saber",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Georg Wilhelm Friedrich Hegel",
       "slug": "georg-wilhelm-friedrich-hegel",
-      "title": "Filosofia da História"
+      "title": "Filosofia da História",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Georg Wilhelm Friedrich Hegel",
       "slug": "georg-wilhelm-friedrich-hegel",
-      "title": "Lições sobre a Estética"
+      "title": "Lições sobre a Estética",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Georg Wilhelm Friedrich Hegel",
       "slug": "georg-wilhelm-friedrich-hegel",
-      "title": "Lições sobre a Filosofia da História"
+      "title": "Lições sobre a Filosofia da História",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Georg Wilhelm Friedrich Hegel",
       "slug": "georg-wilhelm-friedrich-hegel",
-      "title": "Princípios da Filosofia do Direito"
+      "title": "Princípios da Filosofia do Direito",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Heráclito",
       "slug": "heraclito",
-      "title": "Fragmentos de Heráclito (edições críticas)"
+      "title": "Fragmentos de Heráclito (edições críticas)",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Heráclito",
       "slug": "heraclito",
-      "title": "Sobre a Natureza (fragmentos e testemunhos)"
+      "title": "Sobre a Natureza (fragmentos e testemunhos)",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Immanuel Kant",
       "slug": "immanuel-kant",
-      "title": "Antropologia de um Ponto de Vista Pragmático"
+      "title": "À Paz Perpétua",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Immanuel Kant",
       "slug": "immanuel-kant",
-      "title": "Crítica da Faculdade do Juízo"
+      "title": "Antropologia de um Ponto de Vista Pragmático",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Immanuel Kant",
       "slug": "immanuel-kant",
-      "title": "Crítica da Razão Prática"
+      "title": "Crítica da Faculdade do Juízo",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Immanuel Kant",
       "slug": "immanuel-kant",
-      "title": "Fundamentação da Metafísica dos Costumes"
+      "title": "Crítica da Razão Prática",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Immanuel Kant",
       "slug": "immanuel-kant",
-      "title": "Metafísica dos Costumes"
+      "title": "Fundamentação da Metafísica dos Costumes",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Immanuel Kant",
       "slug": "immanuel-kant",
-      "title": "O que é o Esclarecimento?"
+      "title": "Metafísica dos Costumes",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Immanuel Kant",
+      "slug": "immanuel-kant",
+      "title": "O que é o Esclarecimento?",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Immanuel Kant",
+      "slug": "immanuel-kant",
+      "title": "Prolegômenos a Toda Metafísica Futura",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Immanuel Kant",
+      "slug": "immanuel-kant",
+      "title": "Religião nos Limites da Simples Razão",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Jane Austen",
       "slug": "jane-austen",
-      "title": "A Abadia de Northanger"
+      "title": "A Abadia de Northanger",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Jane Austen",
+      "slug": "jane-austen",
+      "title": "Persuasão",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "John Locke",
       "slug": "john-locke",
-      "title": "Alguns Pensamentos sobre a Educação"
+      "title": "Alguns Pensamentos sobre a Educação",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "John Locke",
       "slug": "john-locke",
-      "title": "Carta sobre a Tolerância"
+      "title": "Carta sobre a Tolerância",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "John Locke",
       "slug": "john-locke",
-      "title": "Ensaio sobre o Entendimento Humano"
+      "title": "Ensaio sobre o Entendimento Humano",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "John Locke",
       "slug": "john-locke",
-      "title": "A Razoabilidade do Cristianismo"
+      "title": "A Razoabilidade do Cristianismo",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Jorge Luis Borges",
       "slug": "jorge-luis-borges",
-      "title": "A Biblioteca de Babel"
+      "title": "A Biblioteca de Babel",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Jorge Luis Borges",
       "slug": "jorge-luis-borges",
-      "title": "A História da Eternidade"
+      "title": "A História da Eternidade",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Jorge Luis Borges",
       "slug": "jorge-luis-borges",
-      "title": "A Memória de Shakespeare"
+      "title": "A Memória de Shakespeare",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Jorge Luis Borges",
       "slug": "jorge-luis-borges",
-      "title": "A Morte e a Bússola"
+      "title": "A Morte e a Bússola",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Jorge Luis Borges",
       "slug": "jorge-luis-borges",
-      "title": "História Universal da Infâmia"
+      "title": "Ficções",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Jorge Luis Borges",
       "slug": "jorge-luis-borges",
-      "title": "O Fazedor"
+      "title": "História Universal da Infâmia",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Jorge Luis Borges",
       "slug": "jorge-luis-borges",
-      "title": "O Informe de Brodie"
+      "title": "O Aleph",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Jorge Luis Borges",
+      "slug": "jorge-luis-borges",
+      "title": "O Fazedor",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Jorge Luis Borges",
+      "slug": "jorge-luis-borges",
+      "title": "O Informe de Brodie",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Jorge Luis Borges",
+      "slug": "jorge-luis-borges",
+      "title": "O Livro de Areia",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Jorge Luis Borges",
+      "slug": "jorge-luis-borges",
+      "title": "O Livro dos Seres Imaginários",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Liev Tolstói",
       "slug": "liev-tolstoi",
-      "title": "A Sonata a Kreutzer"
+      "title": "A Sonata a Kreutzer",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Liev Tolstói",
       "slug": "liev-tolstoi",
-      "title": "Anna Kariênina"
+      "title": "Anna Kariênina",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Liev Tolstói",
       "slug": "liev-tolstoi",
-      "title": "Confissão"
+      "title": "Confissão",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Liev Tolstói",
       "slug": "liev-tolstoi",
-      "title": "Felicidade Familiar"
+      "title": "Felicidade Familiar",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Liev Tolstói",
       "slug": "liev-tolstoi",
-      "title": "Guerra e Paz"
+      "title": "Guerra e Paz",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Liev Tolstói",
       "slug": "liev-tolstoi",
-      "title": "Infância, Adolescência e Juventude"
+      "title": "Hadji Murat",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Liev Tolstói",
       "slug": "liev-tolstoi",
-      "title": "O Reino de Deus Está em Vós"
+      "title": "Infância, Adolescência e Juventude",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Liev Tolstói",
       "slug": "liev-tolstoi",
-      "title": "O que é a Arte?"
+      "title": "O Reino de Deus Está em Vós",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Liev Tolstói",
       "slug": "liev-tolstoi",
-      "title": "Ressurreição"
+      "title": "O que é a Arte?",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Liev Tolstói",
       "slug": "liev-tolstoi",
-      "title": "Senhor e Servo"
+      "title": "Ressurreição",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Liev Tolstói",
+      "slug": "liev-tolstoi",
+      "title": "Senhor e Servo",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Machado de Assis",
       "slug": "machado-de-assis",
-      "title": "Missa do Galo"
+      "title": "Iaiá Garcia",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Machado de Assis",
+      "slug": "machado-de-assis",
+      "title": "Missa do Galo",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Machado de Assis",
+      "slug": "machado-de-assis",
+      "title": "Ressurreição",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Miguel de Cervantes",
       "slug": "miguel-de-cervantes",
-      "title": "A Viagem ao Parnaso"
+      "title": "A Galateia",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Miguel de Cervantes",
       "slug": "miguel-de-cervantes",
-      "title": "Oito Comédias e Oito Entremezes"
+      "title": "A Viagem ao Parnaso",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Miguel de Cervantes",
       "slug": "miguel-de-cervantes",
-      "title": "Os Trabalhos de Persiles e Sigismunda"
+      "title": "Oito Comédias e Oito Entremezes",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Miguel de Cervantes",
+      "slug": "miguel-de-cervantes",
+      "title": "Os Trabalhos de Persiles e Sigismunda",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Miguel de Cervantes",
+      "slug": "miguel-de-cervantes",
+      "title": "Novelas Exemplares",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Nicolau Maquiavel",
       "slug": "nicolau-maquiavel",
-      "title": "A Arte da Guerra"
+      "title": "A Arte da Guerra",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Nicolau Maquiavel",
       "slug": "nicolau-maquiavel",
-      "title": "A Mandrágora"
+      "title": "A Mandrágora",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Nicolau Maquiavel",
       "slug": "nicolau-maquiavel",
-      "title": "Discursos sobre a Primeira Década de Tito Lívio"
+      "title": "Discursos sobre a Primeira Década de Tito Lívio",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Nicolau Maquiavel",
       "slug": "nicolau-maquiavel",
-      "title": "Histórias Florentinas"
+      "title": "Histórias Florentinas",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Nicolau Maquiavel",
       "slug": "nicolau-maquiavel",
-      "title": "O Príncipe"
+      "title": "O Príncipe",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Parmênides",
       "slug": "parmenides",
-      "title": "Sobre a Natureza (poema e fragmentos)"
+      "title": "Sobre a Natureza (poema e fragmentos)",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Platão",
       "slug": "platao",
-      "title": "Cármides"
+      "title": "A República",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Platão",
       "slug": "platao",
-      "title": "Críton"
+      "title": "Cármides",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Platão",
       "slug": "platao",
-      "title": "Eutífron"
+      "title": "Críton",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Platão",
       "slug": "platao",
-      "title": "Fédon"
+      "title": "Eutífron",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Platão",
       "slug": "platao",
-      "title": "Filebo"
+      "title": "Fédon",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Platão",
       "slug": "platao",
-      "title": "Leis"
+      "title": "Fedro",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Platão",
       "slug": "platao",
-      "title": "Mênon"
+      "title": "Filebo",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Platão",
       "slug": "platao",
-      "title": "Parmênides"
+      "title": "Leis",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Platão",
       "slug": "platao",
-      "title": "Político"
+      "title": "Mênon",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Platão",
       "slug": "platao",
-      "title": "Protágoras"
+      "title": "O Banquete",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Platão",
       "slug": "platao",
-      "title": "Sofista"
+      "title": "Parmênides",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Platão",
       "slug": "platao",
-      "title": "Teeteto"
+      "title": "Político",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Platão",
       "slug": "platao",
-      "title": "Timeu"
+      "title": "Protágoras",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Platão",
+      "slug": "platao",
+      "title": "Sofista",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Platão",
+      "slug": "platao",
+      "title": "Teeteto",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Platão",
+      "slug": "platao",
+      "title": "Timeu",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Santo Agostinho",
       "slug": "santo-agostinho",
-      "title": "A Cidade de Deus"
+      "title": "A Cidade de Deus",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Santo Agostinho",
       "slug": "santo-agostinho",
-      "title": "A Doutrina Cristã"
+      "title": "A Doutrina Cristã",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Santo Agostinho",
       "slug": "santo-agostinho",
-      "title": "A Trindade"
+      "title": "A Trindade",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Santo Agostinho",
       "slug": "santo-agostinho",
-      "title": "O Livre-Arbítrio"
+      "title": "O Livre-Arbítrio",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Santo Agostinho",
       "slug": "santo-agostinho",
-      "title": "O Mestre"
+      "title": "O Mestre",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Santo Agostinho",
       "slug": "santo-agostinho",
-      "title": "O Sermão da Montanha"
+      "title": "O Sermão da Montanha",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Santo Agostinho",
       "slug": "santo-agostinho",
-      "title": "Solilóquios"
+      "title": "Solilóquios",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Santo Agostinho",
       "slug": "santo-agostinho",
-      "title": "Sobre a Verdadeira Religião"
+      "title": "Sobre a Verdadeira Religião",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "São Tomás de Aquino",
       "slug": "sao-tomas-de-aquino",
-      "title": "Do Governo dos Príncipes"
+      "title": "Do Governo dos Príncipes",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "São Tomás de Aquino",
       "slug": "sao-tomas-de-aquino",
-      "title": "O Ente e a Essência"
+      "title": "O Ente e a Essência",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "São Tomás de Aquino",
       "slug": "sao-tomas-de-aquino",
-      "title": "Questões Disputadas sobre a Verdade"
+      "title": "Questões Disputadas sobre a Verdade",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "São Tomás de Aquino",
       "slug": "sao-tomas-de-aquino",
-      "title": "Suma contra os Gentios"
+      "title": "Suma contra os Gentios",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "São Tomás de Aquino",
       "slug": "sao-tomas-de-aquino",
-      "title": "Suma Teológica"
+      "title": "Suma Teológica",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "São Tomás de Aquino",
       "slug": "sao-tomas-de-aquino",
-      "title": "Comentários à Ética a Nicômaco"
+      "title": "Comentários à Ética a Nicômaco",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Simone de Beauvoir",
       "slug": "simone-de-beauvoir",
-      "title": "A Convidada"
+      "title": "A Convidada",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Simone de Beauvoir",
       "slug": "simone-de-beauvoir",
-      "title": "A Força das Coisas"
+      "title": "A Força das Coisas",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Simone de Beauvoir",
       "slug": "simone-de-beauvoir",
-      "title": "A Força da Idade"
+      "title": "A Força da Idade",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Simone de Beauvoir",
       "slug": "simone-de-beauvoir",
-      "title": "A Mulher Desiludida"
+      "title": "A Mulher Desiludida",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Simone de Beauvoir",
       "slug": "simone-de-beauvoir",
-      "title": "A Velhice"
+      "title": "A Velhice",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Simone de Beauvoir",
       "slug": "simone-de-beauvoir",
-      "title": "As Belas Imagens"
+      "title": "As Belas Imagens",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Simone de Beauvoir",
       "slug": "simone-de-beauvoir",
-      "title": "O Sangue dos Outros"
+      "title": "O Sangue dos Outros",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Simone de Beauvoir",
       "slug": "simone-de-beauvoir",
-      "title": "Os Mandarins"
+      "title": "Os Mandarins",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Simone de Beauvoir",
       "slug": "simone-de-beauvoir",
-      "title": "Uma Morte Muito Suave"
+      "title": "Uma Morte Muito Suave",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Simone de Beauvoir",
       "slug": "simone-de-beauvoir",
-      "title": "Todos os Homens São Mortais"
+      "title": "Todos os Homens São Mortais",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Virginia Woolf",
       "slug": "virginia-woolf",
-      "title": "A Marca na Parede"
+      "title": "A Marca na Parede",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Virginia Woolf",
       "slug": "virginia-woolf",
-      "title": "A Senhora Dalloway"
+      "title": "A Senhora Dalloway",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Virginia Woolf",
       "slug": "virginia-woolf",
-      "title": "As Ondas"
+      "title": "Ao Farol",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Virginia Woolf",
       "slug": "virginia-woolf",
-      "title": "Entre os Atos"
+      "title": "As Ondas",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Virginia Woolf",
       "slug": "virginia-woolf",
-      "title": "Noite e Dia"
+      "title": "Entre os Atos",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Virginia Woolf",
       "slug": "virginia-woolf",
-      "title": "Os Anos"
+      "title": "Noite e Dia",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Virginia Woolf",
       "slug": "virginia-woolf",
-      "title": "Os Contos de Kew Gardens"
+      "title": "Os Anos",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Virginia Woolf",
       "slug": "virginia-woolf",
-      "title": "Um Teto Todo Seu"
+      "title": "Os Contos de Kew Gardens",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Virginia Woolf",
       "slug": "virginia-woolf",
-      "title": "Um Quarto Só Seu"
+      "title": "Um Teto Todo Seu",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Virginia Woolf",
       "slug": "virginia-woolf",
-      "title": "Uma Viagem ao Farol"
+      "title": "Um Quarto Só Seu",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "Virginia Woolf",
       "slug": "virginia-woolf",
-      "title": "A Viagem"
+      "title": "Uma Viagem ao Farol",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "Virginia Woolf",
+      "slug": "virginia-woolf",
+      "title": "A Viagem",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "William Shakespeare",
       "slug": "william-shakespeare",
-      "title": "A Comédia dos Erros"
+      "title": "A Comédia dos Erros",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "William Shakespeare",
       "slug": "william-shakespeare",
-      "title": "Muito Barulho por Nada"
+      "title": "A Megera Domada",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "William Shakespeare",
       "slug": "william-shakespeare",
-      "title": "Rei Lear"
+      "title": "Muito Barulho por Nada",
+      "fallback": "generated typographic thumbnail"
     },
     {
       "author": "William Shakespeare",
       "slug": "william-shakespeare",
-      "title": "Sonho de uma Noite de Verão"
+      "title": "Rei Lear",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "William Shakespeare",
+      "slug": "william-shakespeare",
+      "title": "Sonho de uma Noite de Verão",
+      "fallback": "generated typographic thumbnail"
+    },
+    {
+      "author": "William Shakespeare",
+      "slug": "william-shakespeare",
+      "title": "Noite de Reis",
+      "fallback": "generated typographic thumbnail"
     }
   ],
-  "missing_portraits": [
-    {
-      "author": "Jorge Luis Borges",
-      "slug": "jorge-luis-borges",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "author": "Machado de Assis",
-      "slug": "machado-de-assis",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "author": "Miguel de Cervantes",
-      "slug": "miguel-de-cervantes",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "author": "Nicolau Maquiavel",
-      "slug": "nicolau-maquiavel",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "author": "Parmênides",
-      "slug": "parmenides",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "author": "Platão",
-      "slug": "platao",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "author": "Santo Agostinho",
-      "slug": "santo-agostinho",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "author": "São Tomás de Aquino",
-      "slug": "sao-tomas-de-aquino",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "author": "Simone de Beauvoir",
-      "slug": "simone-de-beauvoir",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "author": "William Shakespeare",
-      "slug": "william-shakespeare",
-      "error": "HTTP Error 429: Too Many Requests"
-    }
-  ]
+  "missing_portraits": []
 }
