@@ -18,6 +18,10 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      - name: Download PDFs for validation
+        run: |
+          python3 -m py_compile scripts/download_books.py
+          python3 scripts/download_books.py
       - name: Validate JavaScript
         run: node --check assets/app.js
       - name: Validate question bank and exam scope
