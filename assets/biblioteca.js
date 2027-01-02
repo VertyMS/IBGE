@@ -26,6 +26,13 @@ window.IBGELibrary = {
  {slug:"william-shakespeare",name:"William Shakespeare",wiki:"William_Shakespeare",years:"1564–1616",description:"Peças históricas, tragédias, comédias e sonetos.",biography:"William Shakespeare (1564–1616) foi dramaturgo e poeta inglês, nascido em Stratford-upon-Avon e ativo no teatro londrino durante a era elisabetana e o início do período jacobino. É autor de tragédias, comédias, peças históricas e sonetos que exploram ambição, poder, ciúme, amor, identidade e conflito moral. Hamlet, Macbeth, Rei Lear, Otelo e Romeu e Julieta estão entre suas obras mais conhecidas. Shakespeare trabalhou como ator e dramaturgo e esteve ligado à companhia teatral que se tornou conhecida como King's Men. Sua habilidade para combinar poesia, humor e profundidade psicológica contribuiu para a permanência de suas peças nos palcos e na literatura mundial.",featured:["Hamlet","Macbeth","Romeu e Julieta","Rei Lear","Otelo"],books:["A Comédia dos Erros","A Megera Domada","A Tempestade","Hamlet","Júlio César","Macbeth","Muito Barulho por Nada","Otelo","Rei Lear","Ricardo III","Romeu e Julieta","Sonho de uma Noite de Verão","Sonetos","O Mercador de Veneza","Noite de Reis"]},
 ],
  pdfs: {
+  "fiodor-dostoievski|Crime e Castigo|pt":"https://archivepublicdomain.com/files/2026/08/crime-castigo.pdf",
+  "franz-kafka|A Metamorfose|pt":"https://archivepublicdomain.com/files/2026/09/a-metamorfose.pdf",
+  "franz-kafka|O Processo|pt":"https://archivepublicdomain.com/files/2026/08/o-processo.pdf",
+  "friedrich-nietzsche|Além do Bem e do Mal|pt":"https://archivepublicdomain.com/files/2026/10/alem-do-bem-e-do-mal.pdf",
+  "friedrich-nietzsche|Assim Falou Zaratustra|pt":"https://archivepublicdomain.com/files/2026/10/assim-falou-zaratustra.pdf",
+  "friedrich-nietzsche|A Gaia Ciência|pt":"https://archivepublicdomain.com/files/2026/12/a-gaia-ciencia.pdf",
+  "friedrich-nietzsche|Genealogia da Moral|pt":"https://archivepublicdomain.com/files/2026/10/a-genealogia-da-moral.pdf",
   "dante-alighieri|A Divina Comédia|pt":"https://rondonia.ro.gov.br/wp-content/uploads/2020/09/A-divina-com%C3%A9dia-de-Dante-Alighieri.pdf",
   "machado-de-assis|Dom Casmurro|pt":"https://commons.wikimedia.org/wiki/Special:Redirect/file/Dom_Casmurro-1899.pdf",
   "machado-de-assis|Quincas Borba|pt":"https://pt.wikisource.org/wiki/Special:Redirect/file/Quincas_Borba.pdf",
