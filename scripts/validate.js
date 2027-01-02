@@ -160,14 +160,15 @@ for (const author of library.authors) {
   }
   libraryBookCount += author.books.length;
 }
-for (const [kind, links] of [["PDF", library.pdfs || {}], ["edição", library.editions || {}]]) {
+for (const [kind, links] of [["PDF", library.pdfs || {}], ["edição", library.editions || {}], ["PDF em partes", library.pdfParts || {}]]) {
   for (const key of Object.keys(links)) {
     const [slug, title, language, ...extra] = key.split("|");
     const author = library.authors.find(item => item.slug === slug);
     if (!author || !author.books.includes(title) || !["pt", "en"].includes(language) || extra.length) {
       throw new Error("Link de " + kind + " sem obra/autoria/idioma válidos: " + key);
     }
-    if (!/^https:\/\//.test(links[key])) throw new Error("Link externo inválido: " + key);
+    const urls = Array.isArray(links[key]) ? links[key].map(part => part.url) : [links[key]];
+    if (!urls.length || urls.some(url => !/^https:\/\//.test(url))) throw new Error("Link externo inválido: " + key);
   }
 }
 const libraryPages = ["livros.html", "autor.html", "colecao.html"];
