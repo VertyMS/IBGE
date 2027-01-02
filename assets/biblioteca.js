@@ -26,6 +26,9 @@ window.IBGELibrary = {
  {slug:"william-shakespeare",name:"William Shakespeare",wiki:"William_Shakespeare",years:"1564–1616",description:"Peças históricas, tragédias, comédias e sonetos.",biography:"William Shakespeare (1564–1616) foi dramaturgo e poeta inglês, nascido em Stratford-upon-Avon e ativo no teatro londrino durante a era elisabetana e o início do período jacobino. É autor de tragédias, comédias, peças históricas e sonetos que exploram ambição, poder, ciúme, amor, identidade e conflito moral. Hamlet, Macbeth, Rei Lear, Otelo e Romeu e Julieta estão entre suas obras mais conhecidas. Shakespeare trabalhou como ator e dramaturgo e esteve ligado à companhia teatral que se tornou conhecida como King's Men. Sua habilidade para combinar poesia, humor e profundidade psicológica contribuiu para a permanência de suas peças nos palcos e na literatura mundial.",featured:["Hamlet","Macbeth","Romeu e Julieta","Rei Lear","Otelo"],books:["A Comédia dos Erros","A Megera Domada","A Tempestade","Hamlet","Júlio César","Macbeth","Muito Barulho por Nada","Otelo","Rei Lear","Ricardo III","Romeu e Julieta","Sonho de uma Noite de Verão","Sonetos","O Mercador de Veneza","Noite de Reis"]},
 ],
  pdfs: {
+  "santo-agostinho|A Doutrina Cristã|pt":"https://archivepublicdomain.com/files/2026/12/a-doutrina-crista.pdf",
+  "santo-agostinho|A Trindade|pt":"https://archivepublicdomain.com/files/2026/12/a-trindade.pdf",
+  "sao-tomas-de-aquino|Suma contra os Gentios|pt":"https://archivepublicdomain.com/files/2026/12/suma-contra-os-gentios.pdf",
   "machado-de-assis|A Mão e a Luva|pt":"https://domainpublic.files.wordpress.com/2022/01/amaoealuva.pdf",
   "machado-de-assis|Histórias da Meia-Noite|pt":"https://mec.usrfiles.com/ugd/5ca0e9_f2d8dded26d747a6a1a7e50f074cf6ce.pdf",
   "machado-de-assis|Iaiá Garcia|pt":"https://digital.bbm.usp.br/bitstream/bbm/4775/1/002147_COMPLETO.pdf",
