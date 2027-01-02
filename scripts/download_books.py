@@ -75,7 +75,7 @@ def sync_local_pdf_map():
     match = re.search(r"localPdfs:\s*(\{[\s\S]*?\})\s*,\s*authors:", js_text)
     if not match:
         raise RuntimeError("Não foi possível localizar o mapa localPdfs no catálogo.")
-    local_pdfs = json.loads(match.group(1))
+    local_pdfs = catalog_data().get("localPdfs", {})
     verified = {}
     removed = []
     for key, relative_path in local_pdfs.items():
