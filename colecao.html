@@ -82,7 +82,7 @@ body{background:#f1eee6;color:#34342f}
    const h=document.createElement("h3");
    const ptKey=author.slug+"|"+title+"|pt";
    const directPdf=pdfs[ptKey]||pdfParts[ptKey]?.[0]?.url;
-   if(directPdf){const bookLink=document.createElement("a");bookLink.href=directPdf;bookLink.target="_blank";bookLink.rel="noopener";bookLink.textContent=title;bookLink.title="Abrir PDF em português";h.append(bookLink);h.classList.add("book-title-link");}
+   if(directPdf){const bookLink=document.createElement("a");bookLink.href="leitor.html?src="+encodeURIComponent(directPdf)+"&title="+encodeURIComponent(title+" — "+author.name);bookLink.textContent=title;bookLink.title="Ler livro em português";h.append(bookLink);h.classList.add("book-title-link");}
    else h.textContent=title;
    const content=document.createElement("div");content.className="book-content";
    const note=document.createElement("div");note.className="author-note";note.textContent=pdfParts[author.slug+"|"+title+"|pt"]?.length?"Obra completa dividida em dois PDFs.":"Edições e formatos disponíveis nos catálogos indicados.";
