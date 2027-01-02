@@ -222,7 +222,7 @@ def download_public_domain_catalog():
     library = catalog_data()
     source = ROOT / "assets" / "biblioteca.js"
     js_text = source.read_text(encoding="utf-8")
-    match = re.search(r"pdfs:\\s*(\\{[\\s\\S]*?\\})\\s*,\\s*pdfParts:", js_text)
+    match = re.search(r"pdfs:\s*(\{[\s\S]*?\})\s*,\s*pdfParts:", js_text)
     if not match:
         raise RuntimeError("Não foi possível localizar o mapa de PDFs externos no catálogo.")
     pdf_links = library.get("pdfs", {})
