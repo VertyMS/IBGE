@@ -53,17 +53,42 @@ def download(name: str, url: str) -> None:
             data = response.read(MAX_BYTES + 1)
     except Exception as exc:
         print(f"PDF indisponível nesta fonte; seguindo para os demais: {name}: {exc}")
-        return
-    if len(data) > MAX_BYTES or not data.startswith(b"%PDF-") or b"%%EOF" not in data[-2048:]:
-        raise RuntimeError(f"Resposta não é um PDF íntegro para {name} (Content-Type: {content_type}; bytes: {len(data)})")
+        return False
+    if len(data) > MAX_BYTES or len(data) < 1024 or not data.startswith(b"%PDF-") or b"%%EOF" not in data[-2048:]:
+        print(f"Resposta inválida; PDF ignorado e demais fontes serão processadas: {name} (Content-Type: {content_type}; bytes: {len(data)})")
+        return False
     DEST.mkdir(parents=True, exist_ok=True)
     temporary = target.with_suffix(target.suffix + ".part")
     temporary.write_bytes(data)
     temporary.replace(target)
     if not valid_pdf(target):
         target.unlink(missing_ok=True)
-        raise RuntimeError(f"Falha na verificação final de {name}")
+        print(f"Falha na verificação final; arquivo descartado: {name}")
+        return False
     print(f"PDF instalado: {target.relative_to(ROOT)} ({len(data):,} bytes)")
+    return True
+
+
+def sync_local_pdf_map():
+    source = ROOT / "assets" / "biblioteca.js"
+    js_text = source.read_text(encoding="utf-8")
+    match = re.search(r"localPdfs:\s*(\{[\s\S]*?\})\s*,\s*authors:", js_text)
+    if not match:
+        raise RuntimeError("Não foi possível localizar o mapa localPdfs no catálogo.")
+    local_pdfs = json.loads(match.group(1))
+    verified = {}
+    removed = []
+    for key, relative_path in local_pdfs.items():
+        path = ROOT / relative_path
+        if valid_pdf(path):
+            verified[key] = relative_path
+        else:
+            removed.append(key)
+    if removed:
+        encoded = json.dumps(verified, ensure_ascii=False, indent=2)
+        source.write_text(js_text[:match.start(1)] + encoded + js_text[match.end(1):], encoding="utf-8")
+        print(f"Links de PDFs sem arquivo íntegro removidos do catálogo: {len(removed)}")
+    print(f"Links locais verificados: {len(verified)}")
 
 
 def catalog_data():
@@ -205,7 +230,9 @@ def download_public_domain_catalog():
     print(f"Sem PDF integral público encontrado nesta execução: {len(unavailable)} títulos.")
 
 if __name__ == "__main__":
+    DEST.mkdir(parents=True, exist_ok=True)
     for filename, source in SOURCES.items():
         download(filename, source)
     if os.environ.get("HARPE_SEARCH_CATALOG_PDFS") == "1":
         download_public_domain_catalog()
+    sync_local_pdf_map()
