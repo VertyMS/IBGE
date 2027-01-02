@@ -32,12 +32,9 @@ SOURCES = {
     "cervantes-dom-quixote-pt.pdf": "https://commons.wikimedia.org/wiki/Special:Redirect/file/O_engenhoso_fidalgo_dom_Quixote_de_la_Mancha.pdf",
     "shakespeare-hamlet-pt.pdf": "https://commons.wikimedia.org/wiki/Special:Redirect/file/William_Shakespeare_-_Hamlet_%28trad._Bulh%C3%A3o_Pato%2C_1879%29.pdf",
     "dostoevsky-crime-and-punishment-en.pdf": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Crime_and_punishment._Fyodor_Dostoyevsky._1917_%28IA_crimepunishment1917dost%29.pdf",
-    "nietzsche-thus-spoke-zarathustra-en.pdf": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Thus_spake_Zarathustra_-_a_book_for_all_and_none_%28IA_thusspakezara00nietiala%29.pdf",
     "kant-critique-of-pure-reason-en.pdf": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Critique_of_pure_reason_%28IA_critiqueofpurere00kan%29.pdf",
     "tolstoy-war-and-peace-en.pdf": "https://archive.org/download/ost-english-war-and-peace-by-leo-tolstoy/ost-english-war-and-peace-by-leo-tolstoy.pdf",
     "tolstoy-anna-karenina-en.pdf": "https://archive.org/download/anna-karenina-tolstoy-leo-graf-1828-1910/Anna%20Karenina%20-%20Tolstoy%2C%20Leo%2C%20graf%2C%201828-1910.pdf",
-    "machiavelli-the-prince-en.pdf": "https://commons.wikimedia.org/wiki/Special:Redirect/file/The_Prince_%281810%2C_Byerley%29.pdf",
-    "plato-republic-en.pdf": "https://archive.org/download/therepublicofpla00plat/therepublicofpla00plat.pdf",
     "augustine-confessions-en.pdf": "https://archive.org/download/cu31924029217309/cu31924029217309.pdf",
 
 }
