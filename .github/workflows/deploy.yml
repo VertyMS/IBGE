@@ -86,11 +86,6 @@ jobs:
           node --input-type=module --check < assets/leitor.js
       - name: Validate question bank and exam scope
         run: node scripts/validate.js
-      - name: Prepare high-resolution HARP emblem
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y python3-pil
-          python3 scripts/prepare_brand_assets.py
       - name: Configure and enable Pages
         uses: actions/configure-pages@v5
         with:
