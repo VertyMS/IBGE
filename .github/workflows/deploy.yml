@@ -23,7 +23,12 @@ jobs:
           python3 -m py_compile scripts/download_books.py
           python3 scripts/download_books.py
       - name: Validate JavaScript
-        run: node --check assets/app.js
+        run: |
+          node --check assets/app.js
+          node --check assets/biblioteca.js
+          node --check assets/theme.js
+          node --check assets/harpe.js
+          node --input-type=module --check < assets/leitor.js
       - name: Validate question bank and exam scope
         run: node scripts/validate.js
   deploy:
@@ -69,7 +74,12 @@ jobs:
             git push
           fi
       - name: Validate JavaScript
-        run: node --check assets/app.js
+        run: |
+          node --check assets/app.js
+          node --check assets/biblioteca.js
+          node --check assets/theme.js
+          node --check assets/harpe.js
+          node --input-type=module --check < assets/leitor.js
       - name: Validate question bank and exam scope
         run: node scripts/validate.js
       - name: Configure and enable Pages
