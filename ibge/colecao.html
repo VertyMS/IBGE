@@ -82,14 +82,15 @@ body{background:#f1eee6;color:#34342f}
    const enKey=author.slug+"|"+title+"|en";
    const directPdf=localPdfs[ptKey];
    const directEnPdf=localPdfs[enKey];
-   if(directPdf){const bookLink=document.createElement("a");bookLink.href=directPdf;bookLink.target="_blank";bookLink.rel="noopener";bookLink.textContent=title;bookLink.title="Abrir PDF hospedado nesta biblioteca";h.append(bookLink);h.classList.add("book-title-link");}
+   const pdfHref=path=>path?(path.startsWith('../')?path:'../'+path):'';
+   if(directPdf){const bookLink=document.createElement("a");bookLink.href=pdfHref(directPdf);bookLink.target="_blank";bookLink.rel="noopener";bookLink.textContent=title;bookLink.title="Abrir PDF hospedado nesta biblioteca";h.append(bookLink);h.classList.add("book-title-link");}
    else h.textContent=title;
    const content=document.createElement("div");content.className="book-content";
    const note=document.createElement("div");note.className="author-note";note.textContent=(directPdf||directEnPdf)?"Edição integral hospedada nesta biblioteca.":"PDF ainda não hospedado nesta biblioteca.";
    const actions=document.createElement("div");actions.className="book-actions";
-   if(directPdf){const a=document.createElement("a");a.href=directPdf;a.target="_blank";a.rel="noopener";a.textContent="Abrir PDF em português ↗";a.className="pdf";actions.append(a);}
+   if(directPdf){const a=document.createElement("a");a.href=pdfHref(directPdf);a.target="_blank";a.rel="noopener";a.textContent="Abrir PDF em português ↗";a.className="pdf";actions.append(a);}
    else {const unavailable=document.createElement("span");unavailable.className="edition-unavailable";unavailable.textContent="PDF em português ainda não disponível";unavailable.title="O livro só ficará clicável quando o arquivo PDF estiver hospedado no próprio site.";actions.append(unavailable);}
-   if(directEnPdf){const english=document.createElement("a");english.href=directEnPdf;english.target="_blank";english.rel="noopener";english.textContent="Abrir PDF em inglês ↗";english.className="pdf";actions.append(english);}
+   if(directEnPdf){const english=document.createElement("a");english.href=pdfHref(directEnPdf);english.target="_blank";english.rel="noopener";english.textContent="Abrir PDF em inglês ↗";english.className="pdf";actions.append(english);}
    else {const english=document.createElement("span");english.className="edition-unavailable";english.textContent="PDF em inglês ainda não disponível";actions.append(english);}
    content.append(h,note,actions);card.append(cover,content);loadCover(image,title,fallback,cover);return card;
   }
