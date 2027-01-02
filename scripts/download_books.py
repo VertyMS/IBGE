@@ -119,33 +119,7 @@ def wikisource_public_pdf(title, author):
         candidates.sort(key=lambda item: item[0])
         return ("file", candidates[0][1], candidates[0][2])
 
-    # Fallback: export a fully transcluded Wikisource work to PDF.
-    params = urlencode({
-        "action": "query", "generator": "search", "gsrsearch": title,
-        "gsrnamespace": 0, "gsrlimit": 8, "prop": "extracts",
-        "explaintext": 1, "exchars": 5000, "format": "json", "formatversion": 2
-    })
-    request = Request(api + "?" + params, headers={
-        "User-Agent": "HARPe-Library/1.0 (public-domain educational archive)",
-        "Accept": "application/json"
-    })
-    with urlopen(request, timeout=35) as response:
-        data = json.loads(response.read().decode("utf-8"))
-    pages = []
-    for page in data.get("query", {}).get("pages", []):
-        page_title = page.get("title", "")
-        extract = norm(page.get("extract", ""))
-        candidate_title = norm(page_title)
-        score = difflib.SequenceMatcher(None, target_title, candidate_title).ratio()
-        if score >= 0.88 and target_author in extract:
-            pages.append((score, page_title))
-    if not pages:
-        return None
-    pages.sort(reverse=True)
-    page_title = pages[0][1]
-    export_params = urlencode({"format": "pdf", "lang": "pt", "page": page_title.replace(" ", "_")})
-    return ("export", "https://ws-export.wmcloud.org/?" + export_params, page_title)
-
+    return None
 
 def download_public_domain_catalog():
     library = catalog_data()
