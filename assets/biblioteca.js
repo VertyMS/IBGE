@@ -112,6 +112,30 @@ window.IBGELibrary = {
  },
  editions: {
   "jane-austen|Orgulho e Preconceito|en":"https://www.gutenberg.org/ebooks/1342",
-  
+  "jane-austen|Razão e Sensibilidade|en":"https://www.gutenberg.org/ebooks/161",
+  "jane-austen|Emma|en":"https://www.gutenberg.org/ebooks/158",
+  "jane-austen|Persuasão|en":"https://www.gutenberg.org/ebooks/105",
+  "jane-austen|Mansfield Park|en":"https://www.gutenberg.org/ebooks/141",
+  "jane-austen|A Abadia de Northanger|en":"https://www.gutenberg.org/ebooks/121",
+  "jane-austen|Lady Susan|en":"https://www.gutenberg.org/ebooks/946",
+  "liev-tolstoi|Guerra e Paz|en":"https://www.gutenberg.org/ebooks/2600",
+  "liev-tolstoi|Anna Kariênina|en":"https://www.gutenberg.org/ebooks/1399",
+  "fiodor-dostoievski|Crime e Castigo|en":"https://www.gutenberg.org/ebooks/2554",
+  "fiodor-dostoievski|Os Irmãos Karamázov|en":"https://www.gutenberg.org/ebooks/28054",
+  "fiodor-dostoievski|Memórias do Subsolo|en":"https://www.gutenberg.org/ebooks/600",
+  "nicolau-maquiavel|O Príncipe|en":"https://www.gutenberg.org/ebooks/1232",
+  "platao|A República|en":"https://www.gutenberg.org/ebooks/1497",
+  "immanuel-kant|Crítica da Razão Pura|en":"https://www.gutenberg.org/ebooks/4280",
+  "william-shakespeare|Hamlet|en":"https://www.gutenberg.org/ebooks/1524",
+  "william-shakespeare|Macbeth|en":"https://www.gutenberg.org/ebooks/1533",
+  "william-shakespeare|Romeu e Julieta|en":"https://www.gutenberg.org/ebooks/1513",
+  "william-shakespeare|Júlio César|en":"https://www.gutenberg.org/ebooks/1522",
+  "william-shakespeare|Otelo|en":"https://www.gutenberg.org/ebooks/1531",
+  "william-shakespeare|Rei Lear|en":"https://www.gutenberg.org/ebooks/1532",
+  "william-shakespeare|A Megera Domada|en":"https://www.gutenberg.org/ebooks/1508",
+  "william-shakespeare|A Tempestade|en":"https://www.gutenberg.org/ebooks/1540",
+  "william-shakespeare|Sonho de uma Noite de Verão|en":"https://www.gutenberg.org/ebooks/1514",
+  "william-shakespeare|O Mercador de Veneza|en":"https://www.gutenberg.org/ebooks/1515",
+  "william-shakespeare|Noite de Reis|en":"https://www.gutenberg.org/ebooks/1526"
  }
 };
