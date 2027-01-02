@@ -1,0 +1,1744 @@
+{
+  "version": 2,
+  "generated_at": "2027-01-02T12:11:00.043893+00:00",
+  "covers": {
+    "clarice-lispector": {
+      "A Hora da Estrela": {
+        "path": "assets/covers/clarice-lispector-1fed71394e70.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/650866-M.jpg?default=false",
+        "matched_title": "A Hora da Estrela",
+        "matched_authors": [
+          "Clarice Lispector"
+        ],
+        "match_score": 1.0
+      },
+      "A Maçã no Escuro": {
+        "path": "assets/covers/clarice-lispector-348eedd51940.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/7943657-M.jpg?default=false",
+        "matched_title": "A maça no escuro",
+        "matched_authors": [
+          "Clarice Lispector",
+          "Benjamin Moser",
+          "Elena Losada"
+        ],
+        "match_score": 1.0
+      },
+      "A Paixão Segundo G.H.": {
+        "path": "assets/covers/clarice-lispector-a05961e44ebf.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/4141933-M.jpg?default=false",
+        "matched_title": "A paixão segundo G.H.",
+        "matched_authors": [
+          "Clarice Lispector"
+        ],
+        "match_score": 1.0
+      },
+      "Água Viva": {
+        "path": "assets/covers/clarice-lispector-220e5bc13e50.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/7433819-M.jpg?default=false",
+        "matched_title": "Água viva",
+        "matched_authors": [
+          "Clarice Lispector"
+        ],
+        "match_score": 1.0
+      },
+      "A Descoberta do Mundo": {
+        "path": "assets/covers/clarice-lispector-257b7c961b02.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/12369501-M.jpg?default=false",
+        "matched_title": "A descoberta do mundo",
+        "matched_authors": [
+          "Clarice Lispector"
+        ],
+        "match_score": 1.0
+      },
+      "A Legião Estrangeira": {
+        "path": "assets/covers/clarice-lispector-96b8039a1ac0.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/598136-M.jpg?default=false",
+        "matched_title": "Legião Estrangeira",
+        "matched_authors": [
+          "Clarice Lispector"
+        ],
+        "match_score": 0.948
+      },
+      "A Via Crucis do Corpo": {
+        "path": "assets/covers/clarice-lispector-a100f85b4c0b.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/12369502-M.jpg?default=false",
+        "matched_title": "A via crucis do corpo",
+        "matched_authors": [
+          "Clarice Lispector"
+        ],
+        "match_score": 1.0
+      },
+      "Felicidade Clandestina": {
+        "path": "assets/covers/clarice-lispector-b89e5b10236e.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/8604579-M.jpg?default=false",
+        "matched_title": "Felicidade clandestina",
+        "matched_authors": [
+          "Clarice Lispector"
+        ],
+        "match_score": 1.0
+      },
+      "Laços de Família": {
+        "path": "assets/covers/clarice-lispector-f3055d93b618.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/4493253-M.jpg?default=false",
+        "matched_title": "Laços de família",
+        "matched_authors": [
+          "Clarice Lispector"
+        ],
+        "match_score": 1.0
+      },
+      "Perto do Coração Selvagem": {
+        "path": "assets/covers/clarice-lispector-d9fcc59f2e97.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/13786858-M.jpg?default=false",
+        "matched_title": "PERTO DO CORAÇÃO SELVAGEM -(EURO 11.47)",
+        "matched_authors": [
+          "Clarice Lispector"
+        ],
+        "match_score": 0.948
+      },
+      "Um Sopro de Vida": {
+        "path": "assets/covers/clarice-lispector-2e921e8b42dc.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/12680231-M.jpg?default=false",
+        "matched_title": "Um sopro de vida",
+        "matched_authors": [
+          "Clarice Lispector",
+          "Johnny Lorenz"
+        ],
+        "match_score": 1.0
+      },
+      "Uma Aprendizagem ou o Livro dos Prazeres": {
+        "path": "assets/covers/clarice-lispector-03144a749c01.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/8005536-M.jpg?default=false",
+        "matched_title": "Uma aprendizagem",
+        "matched_authors": [
+          "Clarice Lispector"
+        ],
+        "match_score": 0.948
+      }
+    },
+    "dante-alighieri": {
+      "A Divina Comédia": {
+        "path": "assets/covers/dante-alighieri-eb14c76e7aaf.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/11621024-M.jpg?default=false",
+        "matched_title": "La Divina Commedia",
+        "matched_authors": [
+          "Dante Alighieri"
+        ],
+        "match_score": 0.962
+      },
+      "Convívio": {
+        "path": "assets/covers/dante-alighieri-fd8c288c4975.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/2239640-M.jpg?default=false",
+        "matched_title": "Convivio",
+        "matched_authors": [
+          "Dante Alighieri"
+        ],
+        "match_score": 1.0
+      },
+      "De Monarchia": {
+        "path": "assets/covers/dante-alighieri-d54885547562.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/5754801-M.jpg?default=false",
+        "matched_title": "De monarchia",
+        "matched_authors": [
+          "Dante Alighieri"
+        ],
+        "match_score": 1.0
+      },
+      "Epístolas": {
+        "path": "assets/covers/dante-alighieri-1d8ff504b43a.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/9618394-M.jpg?default=false",
+        "matched_title": "Epistola",
+        "matched_authors": [
+          "Dante Alighieri"
+        ],
+        "match_score": 0.948
+      }
+    },
+    "fiodor-dostoievski": {
+      "Humilhados e Ofendidos": {
+        "path": "assets/covers/fiodor-dostoievski-9fab6b32d66c.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/12373788-M.jpg?default=false",
+        "matched_title": "Humilhados e Ofendidos",
+        "matched_authors": [
+          "Fiódor Dostoievski"
+        ],
+        "match_score": 1.0
+      },
+      "Noites Brancas": {
+        "path": "assets/covers/fiodor-dostoievski-ad55d6a4508e.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/15771722-M.jpg?default=false",
+        "matched_title": "Noites Brancas",
+        "matched_authors": [
+          "Fiódor Dostoiévski"
+        ],
+        "match_score": 1.0
+      },
+      "O Idiota": {
+        "path": "assets/covers/fiodor-dostoievski-77fa6c5b6471.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/12370540-M.jpg?default=false",
+        "matched_title": "O Idiota",
+        "matched_authors": [
+          "Fiódor Dostoievski"
+        ],
+        "match_score": 1.0
+      }
+    },
+    "franz-kafka": {
+      "A Metamorfose": {
+        "path": "assets/covers/franz-kafka-1c58b7cbc543.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/9646280-M.jpg?default=false",
+        "matched_title": "A metamorfose",
+        "matched_authors": [
+          "Franz Kafka"
+        ],
+        "match_score": 1.0
+      },
+      "Carta ao Pai": {
+        "path": "assets/covers/franz-kafka-5fd76051068e.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/15183085-M.jpg?default=false",
+        "matched_title": "Carta ao Pai",
+        "matched_authors": [
+          "Franz Kafka"
+        ],
+        "match_score": 1.0
+      },
+      "O Processo": {
+        "path": "assets/covers/franz-kafka-3fff1020377d.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/15111337-M.jpg?default=false",
+        "matched_title": "O Processo",
+        "matched_authors": [
+          "Franz Kafka"
+        ],
+        "match_score": 1.0
+      },
+      "O Veredicto": {
+        "path": "assets/covers/franz-kafka-de5c5f65acac.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/15249974-M.jpg?default=false",
+        "matched_title": "O Veredicto / Na Colônia Penal",
+        "matched_authors": [
+          "Franz Kafka"
+        ],
+        "match_score": 0.948
+      },
+      "Um Artista da Fome": {
+        "path": "assets/covers/franz-kafka-a4844c2d35b5.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/15249984-M.jpg?default=false",
+        "matched_title": "Um Artista da Fome / A Construção",
+        "matched_authors": [
+          "Franz Kafka"
+        ],
+        "match_score": 0.948
+      }
+    },
+    "friedrich-nietzsche": {
+      "A Gaia Ciência": {
+        "path": "assets/covers/friedrich-nietzsche-d9125ba3dcc7.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/15117297-M.jpg?default=false",
+        "matched_title": "A Gaia Ciência",
+        "matched_authors": [
+          "Friedrich Nietzsche"
+        ],
+        "match_score": 1.0
+      },
+      "Além do Bem e do Mal": {
+        "path": "assets/covers/friedrich-nietzsche-2f63caee3b1f.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/15230651-M.jpg?default=false",
+        "matched_title": "Além Do Bem e Do Mal",
+        "matched_authors": [
+          "Friedrich Nietzsche"
+        ],
+        "match_score": 1.0
+      },
+      "Assim Falou Zaratustra": {
+        "path": "assets/covers/friedrich-nietzsche-9979e02620c0.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/14560209-M.jpg?default=false",
+        "matched_title": "Assim falou Zaratustra",
+        "matched_authors": [
+          "Friedrich Nietzsche"
+        ],
+        "match_score": 1.0
+      },
+      "Aurora": {
+        "path": "assets/covers/friedrich-nietzsche-0c331755c67c.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/7375843-M.jpg?default=false",
+        "matched_title": "Aurora",
+        "matched_authors": [
+          "Friedrich Nietzsche"
+        ],
+        "match_score": 1.0
+      },
+      "Ecce Homo": {
+        "path": "assets/covers/friedrich-nietzsche-347dd364ed4b.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/14164500-M.jpg?default=false",
+        "matched_title": "Ecce Homo",
+        "matched_authors": [
+          "Friedrich Nietzsche",
+          "Archivo Anaya",
+          "Manuel Barrios Casares"
+        ],
+        "match_score": 1.0
+      },
+      "Genealogia da Moral": {
+        "path": "assets/covers/friedrich-nietzsche-0aaaf2fb44f0.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/13345772-M.jpg?default=false",
+        "matched_title": "Genealogia Da Moral, Uma Polêmica",
+        "matched_authors": [
+          "Friedrich Nietzsche"
+        ],
+        "match_score": 0.948
+      },
+      "Humano, Demasiado Humano": {
+        "path": "assets/covers/friedrich-nietzsche-ecef3f2b11f1.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/3329142-M.jpg?default=false",
+        "matched_title": "Humano demásiado humano",
+        "matched_authors": [
+          "Friedrich Nietzsche"
+        ],
+        "match_score": 1.0
+      },
+      "O Anticristo": {
+        "path": "assets/covers/friedrich-nietzsche-bbefa309ef0c.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/14925340-M.jpg?default=false",
+        "matched_title": "O Anticristo E Ditirambos De Dionísio",
+        "matched_authors": [
+          "Friedrich Nietzsche"
+        ],
+        "match_score": 0.948
+      },
+      "O Nascimento da Tragédia": {
+        "path": "assets/covers/friedrich-nietzsche-3dc8909f3500.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/15166245-M.jpg?default=false",
+        "matched_title": "O Nascimento da Tragédia",
+        "matched_authors": [
+          "Friedrich Nietzsche"
+        ],
+        "match_score": 1.0
+      }
+    },
+    "georg-wilhelm-friedrich-hegel": {
+      "Fenomenologia do Espírito": {
+        "path": "assets/covers/georg-wilhelm-friedrich-hegel-709fd5163dc4.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/8648625-M.jpg?default=false",
+        "matched_title": "Fenomenologia do espirito",
+        "matched_authors": [
+          "Georg Wilhelm Friedrich Hegel"
+        ],
+        "match_score": 1.0
+      }
+    },
+    "heraclito": {},
+    "immanuel-kant": {
+      "À Paz Perpétua": {
+        "path": "assets/covers/immanuel-kant-61ea7cc9f409.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/8704287-M.jpg?default=false",
+        "matched_title": "Para a paz perpetua",
+        "matched_authors": [
+          "Immanuel Kant"
+        ],
+        "match_score": 0.948
+      },
+      "Crítica da Razão Pura": {
+        "path": "assets/covers/immanuel-kant-614664dee127.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/9849652-M.jpg?default=false",
+        "matched_title": "Critica da razao pura",
+        "matched_authors": [
+          "Immanuel Kant"
+        ],
+        "match_score": 1.0
+      },
+      "Prolegômenos a Toda Metafísica Futura": {
+        "path": "assets/covers/immanuel-kant-38aaaf7340a1.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/7909719-M.jpg?default=false",
+        "matched_title": "Prolegomenos a toda metafisica futura que haya de poder presentarse como ciencia",
+        "matched_authors": [
+          "Immanuel Kant"
+        ],
+        "match_score": 0.948
+      },
+      "Religião nos Limites da Simples Razão": {
+        "path": "assets/covers/immanuel-kant-e108c9dbed1b.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/8714711-M.jpg?default=false",
+        "matched_title": "A religião nos limites da simples razão",
+        "matched_authors": [
+          "Immanuel Kant"
+        ],
+        "match_score": 0.948
+      }
+    },
+    "jane-austen": {
+      "Emma": {
+        "path": "assets/covers/jane-austen-574c3f14e362.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/9278312-M.jpg?default=false",
+        "matched_title": "Emma",
+        "matched_authors": [
+          "Jane Austen"
+        ],
+        "match_score": 1.0
+      },
+      "Lady Susan": {
+        "path": "assets/covers/jane-austen-9e8659e36b14.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/12641526-M.jpg?default=false",
+        "matched_title": "Lady Susan",
+        "matched_authors": [
+          "Jane Austen"
+        ],
+        "match_score": 1.0
+      },
+      "Mansfield Park": {
+        "path": "assets/covers/jane-austen-9cacf99266ca.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/14618737-M.jpg?default=false",
+        "matched_title": "Mansfield Park",
+        "matched_authors": [
+          "Jane Austen"
+        ],
+        "match_score": 1.0
+      },
+      "Orgulho e Preconceito": {
+        "path": "assets/covers/jane-austen-dcfb77dfc2f3.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/14844177-M.jpg?default=false",
+        "matched_title": "Orgulho E Preconceito",
+        "matched_authors": [
+          "Jane Austen",
+          "Maria Francisca Ferreira de Lima"
+        ],
+        "match_score": 1.0
+      },
+      "Persuasão": {
+        "path": "assets/covers/jane-austen-d8d31f8bb1a5.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/12054378-M.jpg?default=false",
+        "matched_title": "Razão e Sensibilidade - Orgulho e Preconceito - Persuasão",
+        "matched_authors": [
+          "Jane Austen",
+          "Roberto Leal Ferreira"
+        ],
+        "match_score": 0.948
+      },
+      "Razão e Sensibilidade": {
+        "path": "assets/covers/jane-austen-231850ddb1f2.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/12372639-M.jpg?default=false",
+        "matched_title": "Razao e Sensibilidade",
+        "matched_authors": [
+          "Jane Austen"
+        ],
+        "match_score": 1.0
+      },
+      "Sanditon": {
+        "path": "assets/covers/jane-austen-5f3fcb039dc4.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/14620845-M.jpg?default=false",
+        "matched_title": "Sanditon",
+        "matched_authors": [
+          "Jane Austen"
+        ],
+        "match_score": 1.0
+      }
+    },
+    "john-locke": {
+      "Dois Tratados sobre o Governo": {
+        "path": "assets/covers/john-locke-606cde7344bf.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/15200506-M.jpg?default=false",
+        "matched_title": "Dois Tratados sobre o Governo",
+        "matched_authors": [
+          "John Locke"
+        ],
+        "match_score": 1.0
+      }
+    },
+    "jorge-luis-borges": {
+      "Atlas": {
+        "path": "assets/covers/jorge-luis-borges-f215d4f4934c.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/11877035-M.jpg?default=false",
+        "matched_title": "Atlas",
+        "matched_authors": [
+          "Jorge Luis Borges"
+        ],
+        "match_score": 1.0
+      },
+      "Ficções": {
+        "path": "assets/covers/jorge-luis-borges-fffa6efa8a81.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/15088950-M.jpg?default=false",
+        "matched_title": "Fic§",
+        "matched_authors": [
+          "Jorge Luis Borges"
+        ],
+        "match_score": 0.948
+      },
+      "O Aleph": {
+        "path": "assets/covers/jorge-luis-borges-8741e82fac8b.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/14408958-M.jpg?default=false",
+        "matched_title": "El Aleph",
+        "matched_authors": [
+          "Jorge Luis Borges"
+        ],
+        "match_score": 0.87
+      },
+      "O Livro de Areia": {
+        "path": "assets/covers/jorge-luis-borges-422312b4dba1.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/2271791-M.jpg?default=false",
+        "matched_title": "El Libro de Arena",
+        "matched_authors": [
+          "Jorge Luis Borges"
+        ],
+        "match_score": 0.862
+      },
+      "O Livro dos Seres Imaginários": {
+        "path": "assets/covers/jorge-luis-borges-d71fb791a034.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/402622-M.jpg?default=false",
+        "matched_title": "Libro de los seres imaginarios",
+        "matched_authors": [
+          "Jorge Luis Borges"
+        ],
+        "match_score": 0.923
+      }
+    },
+    "liev-tolstoi": {
+      "A Morte de Ivan Ilitch": {
+        "path": "assets/covers/liev-tolstoi-c7114934d18c.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/15771720-M.jpg?default=false",
+        "matched_title": "A Morte de Ivan Ilitch",
+        "matched_authors": [
+          "Liev Tolstói"
+        ],
+        "match_score": 1.0
+      },
+      "Hadji Murat": {
+        "path": "assets/covers/liev-tolstoi-7fdfa1dd2b6e.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/605982-M.jpg?default=false",
+        "matched_title": "Hadji-Mourad",
+        "matched_authors": [
+          "Leo Tolstoy"
+        ],
+        "match_score": 0.839
+      }
+    },
+    "machado-de-assis": {
+      "A Mão e a Luva": {
+        "path": "assets/covers/machado-de-assis-091d479a6eae.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/7956170-M.jpg?default=false",
+        "matched_title": "A mão e a luva",
+        "matched_authors": [
+          "Machado de Assis"
+        ],
+        "match_score": 1.0
+      },
+      "Dom Casmurro": {
+        "path": "assets/covers/machado-de-assis-a9416e239d42.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/647501-M.jpg?default=false",
+        "matched_title": "Dom Casmurro",
+        "matched_authors": [
+          "Machado de Assis"
+        ],
+        "match_score": 1.0
+      },
+      "Esaú e Jacó": {
+        "path": "assets/covers/machado-de-assis-f1b9dda413a1.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/1600274-M.jpg?default=false",
+        "matched_title": "Esau e Jacó",
+        "matched_authors": [
+          "Machado de Assis",
+          "Helen Caldwell",
+          "John Temple Graves"
+        ],
+        "match_score": 1.0
+      },
+      "Helena": {
+        "path": "assets/covers/machado-de-assis-8fb31bea1f74.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/6948484-M.jpg?default=false",
+        "matched_title": "Helena",
+        "matched_authors": [
+          "Machado de Assis",
+          "Helen Caldwell"
+        ],
+        "match_score": 1.0
+      },
+      "Histórias da Meia-Noite": {
+        "path": "assets/covers/machado-de-assis-9f9bc43a4113.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/15444391-M.jpg?default=false",
+        "matched_title": "historias da meia noite",
+        "matched_authors": [
+          "Machado de Assis"
+        ],
+        "match_score": 1.0
+      },
+      "Histórias sem Data": {
+        "path": "assets/covers/machado-de-assis-c564a8166d8f.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/5623339-M.jpg?default=false",
+        "matched_title": "Historias sem data",
+        "matched_authors": [
+          "Machado de Assis"
+        ],
+        "match_score": 1.0
+      },
+      "Iaiá Garcia": {
+        "path": "assets/covers/machado-de-assis-16bc0331d9dc.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/2664648-M.jpg?default=false",
+        "matched_title": "Iaiá Garcia (Classicos Da Literatura Brasileira)",
+        "matched_authors": [
+          "Machado de Assis"
+        ],
+        "match_score": 0.948
+      },
+      "Memorial de Aires": {
+        "path": "assets/covers/machado-de-assis-236dac2174bf.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/15184296-M.jpg?default=false",
+        "matched_title": "Memorial de aires",
+        "matched_authors": [
+          "Machado de Assis"
+        ],
+        "match_score": 1.0
+      },
+      "Memórias Póstumas de Brás Cubas": {
+        "path": "assets/covers/machado-de-assis-c3f23994a9d1.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/123152-M.jpg?default=false",
+        "matched_title": "Memórias póstumas de Brás Cubas",
+        "matched_authors": [
+          "Machado de Assis"
+        ],
+        "match_score": 1.0
+      },
+      "O Alienista": {
+        "path": "assets/covers/machado-de-assis-4d2de85ae873.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/647504-M.jpg?default=false",
+        "matched_title": "O Alienista",
+        "matched_authors": [
+          "Machado de Assis"
+        ],
+        "match_score": 1.0
+      },
+      "Papéis Avulsos": {
+        "path": "assets/covers/machado-de-assis-90df990f8564.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/15714060-M.jpg?default=false",
+        "matched_title": "Papeis Avulsos",
+        "matched_authors": [
+          "Machado de Assis"
+        ],
+        "match_score": 1.0
+      },
+      "Quincas Borba": {
+        "path": "assets/covers/machado-de-assis-db91858fa1c4.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/15713926-M.jpg?default=false",
+        "matched_title": "Quincas Borba",
+        "matched_authors": [
+          "Machado de Assis"
+        ],
+        "match_score": 1.0
+      },
+      "Ressurreição": {
+        "path": "assets/covers/machado-de-assis-07b1aec4e145.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/2664647-M.jpg?default=false",
+        "matched_title": "Ressurreição (Classicos Da Literatura Brasileira)",
+        "matched_authors": [
+          "Machado de Assis"
+        ],
+        "match_score": 0.948
+      },
+      "Várias Histórias": {
+        "path": "assets/covers/machado-de-assis-1b56ac7af36c.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/13766608-M.jpg?default=false",
+        "matched_title": "Várias histórias.",
+        "matched_authors": [
+          "Machado de Assis"
+        ],
+        "match_score": 1.0
+      }
+    },
+    "miguel-de-cervantes": {
+      "A Galateia": {
+        "path": "assets/covers/miguel-de-cervantes-b41dcee04052.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/4909450-M.jpg?default=false",
+        "matched_title": "La Galatea",
+        "matched_authors": [
+          "Miguel de Cervantes Saavedra",
+          "Roger Grass"
+        ],
+        "match_score": 0.868
+      },
+      "Dom Quixote": {
+        "path": "assets/covers/miguel-de-cervantes-95bf58bf819a.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/4918434-M.jpg?default=false",
+        "matched_title": "Dom Quixote",
+        "matched_authors": [
+          "Miguel de Cervantes Saavedra"
+        ],
+        "match_score": 0.933
+      },
+      "Novelas Exemplares": {
+        "path": "assets/covers/miguel-de-cervantes-fb9669011dff.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/8236467-M.jpg?default=false",
+        "matched_title": "Novelas ejemplares",
+        "matched_authors": [
+          "Miguel de Cervantes Saavedra"
+        ],
+        "match_score": 0.897
+      }
+    },
+    "nicolau-maquiavel": {},
+    "parmenides": {},
+    "platao": {
+      "A República": {
+        "path": "assets/covers/platao-e8943425af6c.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/13119966-M.jpg?default=false",
+        "matched_title": "Republica, A",
+        "matched_authors": [
+          "Platao",
+          "3"
+        ],
+        "match_score": 0.882
+      },
+      "Apologia de Sócrates": {
+        "path": "assets/covers/platao-0cf429091f3f.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/15111082-M.jpg?default=false",
+        "matched_title": "Apologia de Sócrates",
+        "matched_authors": [
+          "Platão"
+        ],
+        "match_score": 1.0
+      },
+      "Fedro": {
+        "path": "assets/covers/platao-7fc93e765ef4.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/8648494-M.jpg?default=false",
+        "matched_title": "Fedro, ou, Da beleza",
+        "matched_authors": [
+          "Platão"
+        ],
+        "match_score": 0.948
+      },
+      "Górgias": {
+        "path": "assets/covers/platao-83f27e4b183a.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/10129709-M.jpg?default=false",
+        "matched_title": "Górgias",
+        "matched_authors": [
+          "Platão"
+        ],
+        "match_score": 1.0
+      },
+      "O Banquete": {
+        "path": "assets/covers/platao-745fd27d43b7.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/13519721-M.jpg?default=false",
+        "matched_title": "Apologia de Sócrates / o Banquete",
+        "matched_authors": [
+          "Maria Lacerda de Souza",
+          "Platão"
+        ],
+        "match_score": 0.948
+      }
+    },
+    "santo-agostinho": {
+      "Confissões": {
+        "path": "assets/covers/santo-agostinho-0cbcaf94a248.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/14595615-M.jpg?default=false",
+        "matched_title": "Confissões",
+        "matched_authors": [
+          "Santo Agostinho."
+        ],
+        "match_score": 1.0
+      }
+    },
+    "sao-tomas-de-aquino": {},
+    "simone-de-beauvoir": {
+      "O Segundo Sexo": {
+        "path": "assets/covers/simone-de-beauvoir-9113ea1d9d88.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/15200479-M.jpg?default=false",
+        "matched_title": "O Segundo Sexo",
+        "matched_authors": [
+          "Simone de Beauvoir"
+        ],
+        "match_score": 1.0
+      }
+    },
+    "virginia-woolf": {
+      "Ao Farol": {
+        "path": "assets/covers/virginia-woolf-6d6e1f47ee02.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/14505065-M.jpg?default=false",
+        "matched_title": "Passeio Ao Farol (Virginia Woolf)",
+        "matched_authors": [
+          "Virginia Woolf"
+        ],
+        "match_score": 0.948
+      },
+      "Flush": {
+        "path": "assets/covers/virginia-woolf-6d358865dbdf.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/12374750-M.jpg?default=false",
+        "matched_title": "Flush",
+        "matched_authors": [
+          "Virginia Woolf"
+        ],
+        "match_score": 1.0
+      },
+      "Jacob's Room": {
+        "path": "assets/covers/virginia-woolf-bdd03cd34ee9.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/2894970-M.jpg?default=false",
+        "matched_title": "Jacob's Room",
+        "matched_authors": [
+          "Virginia Woolf"
+        ],
+        "match_score": 1.0
+      },
+      "Orlando": {
+        "path": "assets/covers/virginia-woolf-99e8806e61ca.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/3240273-M.jpg?default=false",
+        "matched_title": "Orlando",
+        "matched_authors": [
+          "Virginia Woolf"
+        ],
+        "match_score": 1.0
+      }
+    },
+    "william-shakespeare": {
+      "A Megera Domada": {
+        "path": "assets/covers/william-shakespeare-81c3dc9f5370.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/10701577-M.jpg?default=false",
+        "matched_title": "A Megera Domada - Coleção L&PM Pocket",
+        "matched_authors": [
+          "William Shakespeare"
+        ],
+        "match_score": 0.948
+      },
+      "A Tempestade": {
+        "path": "assets/covers/william-shakespeare-2753abbbc013.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/15200651-M.jpg?default=false",
+        "matched_title": "A Tempestade",
+        "matched_authors": [
+          "William Shakespeare"
+        ],
+        "match_score": 1.0
+      },
+      "Hamlet": {
+        "path": "assets/covers/william-shakespeare-7a0c4989ff51.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/8281954-M.jpg?default=false",
+        "matched_title": "Hamlet",
+        "matched_authors": [
+          "William Shakespeare"
+        ],
+        "match_score": 1.0
+      },
+      "Júlio César": {
+        "path": "assets/covers/william-shakespeare-8254663c7d6f.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/14041834-M.jpg?default=false",
+        "matched_title": "Julio César",
+        "matched_authors": [
+          "William Shakespeare"
+        ],
+        "match_score": 1.0
+      },
+      "Macbeth": {
+        "path": "assets/covers/william-shakespeare-8e6ac52ce4cf.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/9146929-M.jpg?default=false",
+        "matched_title": "Macbeth",
+        "matched_authors": [
+          "William Shakespeare"
+        ],
+        "match_score": 1.0
+      },
+      "Otelo": {
+        "path": "assets/covers/william-shakespeare-d7fe17fc9ca0.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/12335258-M.jpg?default=false",
+        "matched_title": "Otelo",
+        "matched_authors": [
+          "William Shakespeare",
+          "Marcelino Menéndez Pelayo"
+        ],
+        "match_score": 1.0
+      },
+      "Ricardo III": {
+        "path": "assets/covers/william-shakespeare-289c89c762fe.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/14041815-M.jpg?default=false",
+        "matched_title": "Ricardo III",
+        "matched_authors": [
+          "William Shakespeare"
+        ],
+        "match_score": 1.0
+      },
+      "Romeu e Julieta": {
+        "path": "assets/covers/william-shakespeare-9ab7ed3a423c.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/12370915-M.jpg?default=false",
+        "matched_title": "Romeu e Julieta",
+        "matched_authors": [
+          "William Shakespeare"
+        ],
+        "match_score": 1.0
+      },
+      "Sonetos": {
+        "path": "assets/covers/william-shakespeare-0173989c9fbb.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/13484192-M.jpg?default=false",
+        "matched_title": "Sonetos",
+        "matched_authors": [
+          "William Shakespeare",
+          "Héctor Fernández Suárez"
+        ],
+        "match_score": 1.0
+      },
+      "O Mercador de Veneza": {
+        "path": "assets/covers/william-shakespeare-47504f66e324.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/14938529-M.jpg?default=false",
+        "matched_title": "O Mercador de Veneza",
+        "matched_authors": [
+          "William Shakespeare"
+        ],
+        "match_score": 1.0
+      },
+      "Noite de Reis": {
+        "path": "assets/covers/william-shakespeare-0c3133a786fc.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/13469782-M.jpg?default=false",
+        "matched_title": "Noite de reis - a tempestade",
+        "matched_authors": [
+          "William Shakespeare"
+        ],
+        "match_score": 0.948
+      }
+    }
+  },
+  "portraits": {
+    "clarice-lispector": {
+      "path": "assets/covers/clarice-lispector-9b190dc46e7b.jpg",
+      "provider": "Wikipedia",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Clarice_Lispector_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "page": "Clarice_Lispector"
+    },
+    "dante-alighieri": {
+      "path": "assets/covers/dante-alighieri-843866a5fb34.jpg",
+      "provider": "Wikipedia",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Bargello_-_Kapelle_Fresko_2a.jpg/330px-Bargello_-_Kapelle_Fresko_2a.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "page": "Dante_Alighieri"
+    },
+    "fiodor-dostoievski": {
+      "path": "assets/covers/fiodor-dostoievski-99cd3c1dc1ce.jpg",
+      "provider": "Wikipedia",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Vasily_Perov_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%A4.%D0%9C.%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_-_Google_Art_Project.jpg/330px-Vasily_Perov_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%A4.%D0%9C.%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "page": "Fyodor_Dostoevsky"
+    },
+    "franz-kafka": {
+      "path": "assets/covers/franz-kafka-b67d7f9eb920.jpg",
+      "provider": "Wikipedia",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Franz_Kafka%2C_1923.jpg/330px-Franz_Kafka%2C_1923.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "page": "Franz_Kafka"
+    },
+    "friedrich-nietzsche": {
+      "path": "assets/covers/friedrich-nietzsche-c547635e50ee.jpg",
+      "provider": "Wikipedia",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Nietzsche187a.jpg/330px-Nietzsche187a.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "page": "Friedrich_Nietzsche"
+    },
+    "georg-wilhelm-friedrich-hegel": {
+      "path": "assets/covers/georg-wilhelm-friedrich-hegel-24ac65b88527.jpg",
+      "provider": "Wikipedia",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Jakob_Schlesinger_-_Hegel_1831.jpg/330px-Jakob_Schlesinger_-_Hegel_1831.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "page": "Georg_Wilhelm_Friedrich_Hegel"
+    },
+    "heraclito": {
+      "path": "assets/covers/heraclito-2c0db2dc17de.jpg",
+      "provider": "Wikipedia",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Heraclitus_b_4_compressed.jpg/330px-Heraclitus_b_4_compressed.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "page": "Heraclitus"
+    },
+    "immanuel-kant": {
+      "path": "assets/covers/immanuel-kant-b1e8617cb054.jpg",
+      "provider": "Wikipedia",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Immanuel_Kant_-_Gemaelde_1.jpg/330px-Immanuel_Kant_-_Gemaelde_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "page": "Immanuel_Kant"
+    },
+    "jane-austen": {
+      "path": "assets/covers/jane-austen-995d1c11a0e7.jpg",
+      "provider": "Wikipedia",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/CassandraAusten-JaneAusten%28c.1810%29_hires.jpg/330px-CassandraAusten-JaneAusten%28c.1810%29_hires.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "page": "Jane_Austen"
+    },
+    "john-locke": {
+      "path": "assets/covers/john-locke-9a092636e1ef.jpg",
+      "provider": "Wikipedia",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Godfrey_Kneller_-_Portrait_of_John_Locke_%28Hermitage%29.jpg/330px-Godfrey_Kneller_-_Portrait_of_John_Locke_%28Hermitage%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "page": "John_Locke"
+    },
+    "liev-tolstoi": {
+      "path": "assets/covers/liev-tolstoi-b22ea5540c3e.jpg",
+      "provider": "Wikipedia",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Leo_Tolstoy_1908_Portrait_%283x4_cropped%29.jpg/330px-Leo_Tolstoy_1908_Portrait_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "page": "Leo_Tolstoy"
+    },
+    "virginia-woolf": {
+      "path": "assets/covers/virginia-woolf-615e5f488f2e.jpg",
+      "provider": "Wikipedia",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/George_Charles_Beresford_-_Virginia_Woolf_in_1902_-_Restoration.jpg/330px-George_Charles_Beresford_-_Virginia_Woolf_in_1902_-_Restoration.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "page": "Virginia_Woolf"
+    }
+  },
+  "missing": [
+    {
+      "author": "Clarice Lispector",
+      "slug": "clarice-lispector",
+      "title": "Aprendendo a Viver"
+    },
+    {
+      "author": "Clarice Lispector",
+      "slug": "clarice-lispector",
+      "title": "Onde Estivestes de Noite"
+    },
+    {
+      "author": "Dante Alighieri",
+      "slug": "dante-alighieri",
+      "title": "A Vida Nova"
+    },
+    {
+      "author": "Dante Alighieri",
+      "slug": "dante-alighieri",
+      "title": "As Rimas"
+    },
+    {
+      "author": "Dante Alighieri",
+      "slug": "dante-alighieri",
+      "title": "Éclogas"
+    },
+    {
+      "author": "Fiódor Dostoiévski",
+      "slug": "fiodor-dostoievski",
+      "title": "A Aldeia de Stepántchikovo"
+    },
+    {
+      "author": "Fiódor Dostoiévski",
+      "slug": "fiodor-dostoievski",
+      "title": "Crime e Castigo"
+    },
+    {
+      "author": "Fiódor Dostoiévski",
+      "slug": "fiodor-dostoievski",
+      "title": "Memórias da Casa dos Mortos"
+    },
+    {
+      "author": "Fiódor Dostoiévski",
+      "slug": "fiodor-dostoievski",
+      "title": "Memórias do Subsolo"
+    },
+    {
+      "author": "Fiódor Dostoiévski",
+      "slug": "fiodor-dostoievski",
+      "title": "O Adolescente"
+    },
+    {
+      "author": "Fiódor Dostoiévski",
+      "slug": "fiodor-dostoievski",
+      "title": "O Duplo"
+    },
+    {
+      "author": "Fiódor Dostoiévski",
+      "slug": "fiodor-dostoievski",
+      "title": "O Jogador"
+    },
+    {
+      "author": "Fiódor Dostoiévski",
+      "slug": "fiodor-dostoievski",
+      "title": "Os Demônios"
+    },
+    {
+      "author": "Fiódor Dostoiévski",
+      "slug": "fiodor-dostoievski",
+      "title": "Os Irmãos Karamázov"
+    },
+    {
+      "author": "Fiódor Dostoiévski",
+      "slug": "fiodor-dostoievski",
+      "title": "Gente Pobre"
+    },
+    {
+      "author": "Fiódor Dostoiévski",
+      "slug": "fiodor-dostoievski",
+      "title": "O Eterno Marido"
+    },
+    {
+      "author": "Fiódor Dostoiévski",
+      "slug": "fiodor-dostoievski",
+      "title": "O Senhor Prokhartchin"
+    },
+    {
+      "author": "Fiódor Dostoiévski",
+      "slug": "fiodor-dostoievski",
+      "title": "Uma Criatura Dócil"
+    },
+    {
+      "author": "Franz Kafka",
+      "slug": "franz-kafka",
+      "title": "A Colônia Penal"
+    },
+    {
+      "author": "Franz Kafka",
+      "slug": "franz-kafka",
+      "title": "Diários"
+    },
+    {
+      "author": "Franz Kafka",
+      "slug": "franz-kafka",
+      "title": "Investigações de um Cão"
+    },
+    {
+      "author": "Franz Kafka",
+      "slug": "franz-kafka",
+      "title": "Na Construção da Muralha da China"
+    },
+    {
+      "author": "Franz Kafka",
+      "slug": "franz-kafka",
+      "title": "O Castelo"
+    },
+    {
+      "author": "Franz Kafka",
+      "slug": "franz-kafka",
+      "title": "O Desaparecido (América)"
+    },
+    {
+      "author": "Friedrich Nietzsche",
+      "slug": "friedrich-nietzsche",
+      "title": "A Vontade de Poder (compilação póstuma)"
+    },
+    {
+      "author": "Friedrich Nietzsche",
+      "slug": "friedrich-nietzsche",
+      "title": "Considerações Extemporâneas"
+    },
+    {
+      "author": "Friedrich Nietzsche",
+      "slug": "friedrich-nietzsche",
+      "title": "Crepúsculo dos Ídolos"
+    },
+    {
+      "author": "Friedrich Nietzsche",
+      "slug": "friedrich-nietzsche",
+      "title": "O Caso Wagner"
+    },
+    {
+      "author": "Georg Wilhelm Friedrich Hegel",
+      "slug": "georg-wilhelm-friedrich-hegel",
+      "title": "Ciência da Lógica"
+    },
+    {
+      "author": "Georg Wilhelm Friedrich Hegel",
+      "slug": "georg-wilhelm-friedrich-hegel",
+      "title": "Enciclopédia das Ciências Filosóficas"
+    },
+    {
+      "author": "Georg Wilhelm Friedrich Hegel",
+      "slug": "georg-wilhelm-friedrich-hegel",
+      "title": "Fé e Saber"
+    },
+    {
+      "author": "Georg Wilhelm Friedrich Hegel",
+      "slug": "georg-wilhelm-friedrich-hegel",
+      "title": "Filosofia da História"
+    },
+    {
+      "author": "Georg Wilhelm Friedrich Hegel",
+      "slug": "georg-wilhelm-friedrich-hegel",
+      "title": "Lições sobre a Estética"
+    },
+    {
+      "author": "Georg Wilhelm Friedrich Hegel",
+      "slug": "georg-wilhelm-friedrich-hegel",
+      "title": "Lições sobre a Filosofia da História"
+    },
+    {
+      "author": "Georg Wilhelm Friedrich Hegel",
+      "slug": "georg-wilhelm-friedrich-hegel",
+      "title": "Princípios da Filosofia do Direito"
+    },
+    {
+      "author": "Heráclito",
+      "slug": "heraclito",
+      "title": "Fragmentos de Heráclito (edições críticas)"
+    },
+    {
+      "author": "Heráclito",
+      "slug": "heraclito",
+      "title": "Sobre a Natureza (fragmentos e testemunhos)"
+    },
+    {
+      "author": "Immanuel Kant",
+      "slug": "immanuel-kant",
+      "title": "Antropologia de um Ponto de Vista Pragmático"
+    },
+    {
+      "author": "Immanuel Kant",
+      "slug": "immanuel-kant",
+      "title": "Crítica da Faculdade do Juízo"
+    },
+    {
+      "author": "Immanuel Kant",
+      "slug": "immanuel-kant",
+      "title": "Crítica da Razão Prática"
+    },
+    {
+      "author": "Immanuel Kant",
+      "slug": "immanuel-kant",
+      "title": "Fundamentação da Metafísica dos Costumes"
+    },
+    {
+      "author": "Immanuel Kant",
+      "slug": "immanuel-kant",
+      "title": "Metafísica dos Costumes"
+    },
+    {
+      "author": "Immanuel Kant",
+      "slug": "immanuel-kant",
+      "title": "O que é o Esclarecimento?"
+    },
+    {
+      "author": "Jane Austen",
+      "slug": "jane-austen",
+      "title": "A Abadia de Northanger"
+    },
+    {
+      "author": "John Locke",
+      "slug": "john-locke",
+      "title": "Alguns Pensamentos sobre a Educação"
+    },
+    {
+      "author": "John Locke",
+      "slug": "john-locke",
+      "title": "Carta sobre a Tolerância"
+    },
+    {
+      "author": "John Locke",
+      "slug": "john-locke",
+      "title": "Ensaio sobre o Entendimento Humano"
+    },
+    {
+      "author": "John Locke",
+      "slug": "john-locke",
+      "title": "A Razoabilidade do Cristianismo"
+    },
+    {
+      "author": "Jorge Luis Borges",
+      "slug": "jorge-luis-borges",
+      "title": "A Biblioteca de Babel"
+    },
+    {
+      "author": "Jorge Luis Borges",
+      "slug": "jorge-luis-borges",
+      "title": "A História da Eternidade"
+    },
+    {
+      "author": "Jorge Luis Borges",
+      "slug": "jorge-luis-borges",
+      "title": "A Memória de Shakespeare"
+    },
+    {
+      "author": "Jorge Luis Borges",
+      "slug": "jorge-luis-borges",
+      "title": "A Morte e a Bússola"
+    },
+    {
+      "author": "Jorge Luis Borges",
+      "slug": "jorge-luis-borges",
+      "title": "História Universal da Infâmia"
+    },
+    {
+      "author": "Jorge Luis Borges",
+      "slug": "jorge-luis-borges",
+      "title": "O Fazedor"
+    },
+    {
+      "author": "Jorge Luis Borges",
+      "slug": "jorge-luis-borges",
+      "title": "O Informe de Brodie"
+    },
+    {
+      "author": "Liev Tolstói",
+      "slug": "liev-tolstoi",
+      "title": "A Sonata a Kreutzer"
+    },
+    {
+      "author": "Liev Tolstói",
+      "slug": "liev-tolstoi",
+      "title": "Anna Kariênina"
+    },
+    {
+      "author": "Liev Tolstói",
+      "slug": "liev-tolstoi",
+      "title": "Confissão"
+    },
+    {
+      "author": "Liev Tolstói",
+      "slug": "liev-tolstoi",
+      "title": "Felicidade Familiar"
+    },
+    {
+      "author": "Liev Tolstói",
+      "slug": "liev-tolstoi",
+      "title": "Guerra e Paz"
+    },
+    {
+      "author": "Liev Tolstói",
+      "slug": "liev-tolstoi",
+      "title": "Infância, Adolescência e Juventude"
+    },
+    {
+      "author": "Liev Tolstói",
+      "slug": "liev-tolstoi",
+      "title": "O Reino de Deus Está em Vós"
+    },
+    {
+      "author": "Liev Tolstói",
+      "slug": "liev-tolstoi",
+      "title": "O que é a Arte?"
+    },
+    {
+      "author": "Liev Tolstói",
+      "slug": "liev-tolstoi",
+      "title": "Ressurreição"
+    },
+    {
+      "author": "Liev Tolstói",
+      "slug": "liev-tolstoi",
+      "title": "Senhor e Servo"
+    },
+    {
+      "author": "Machado de Assis",
+      "slug": "machado-de-assis",
+      "title": "Missa do Galo"
+    },
+    {
+      "author": "Miguel de Cervantes",
+      "slug": "miguel-de-cervantes",
+      "title": "A Viagem ao Parnaso"
+    },
+    {
+      "author": "Miguel de Cervantes",
+      "slug": "miguel-de-cervantes",
+      "title": "Oito Comédias e Oito Entremezes"
+    },
+    {
+      "author": "Miguel de Cervantes",
+      "slug": "miguel-de-cervantes",
+      "title": "Os Trabalhos de Persiles e Sigismunda"
+    },
+    {
+      "author": "Nicolau Maquiavel",
+      "slug": "nicolau-maquiavel",
+      "title": "A Arte da Guerra"
+    },
+    {
+      "author": "Nicolau Maquiavel",
+      "slug": "nicolau-maquiavel",
+      "title": "A Mandrágora"
+    },
+    {
+      "author": "Nicolau Maquiavel",
+      "slug": "nicolau-maquiavel",
+      "title": "Discursos sobre a Primeira Década de Tito Lívio"
+    },
+    {
+      "author": "Nicolau Maquiavel",
+      "slug": "nicolau-maquiavel",
+      "title": "Histórias Florentinas"
+    },
+    {
+      "author": "Nicolau Maquiavel",
+      "slug": "nicolau-maquiavel",
+      "title": "O Príncipe"
+    },
+    {
+      "author": "Parmênides",
+      "slug": "parmenides",
+      "title": "Sobre a Natureza (poema e fragmentos)"
+    },
+    {
+      "author": "Platão",
+      "slug": "platao",
+      "title": "Cármides"
+    },
+    {
+      "author": "Platão",
+      "slug": "platao",
+      "title": "Críton"
+    },
+    {
+      "author": "Platão",
+      "slug": "platao",
+      "title": "Eutífron"
+    },
+    {
+      "author": "Platão",
+      "slug": "platao",
+      "title": "Fédon"
+    },
+    {
+      "author": "Platão",
+      "slug": "platao",
+      "title": "Filebo"
+    },
+    {
+      "author": "Platão",
+      "slug": "platao",
+      "title": "Leis"
+    },
+    {
+      "author": "Platão",
+      "slug": "platao",
+      "title": "Mênon"
+    },
+    {
+      "author": "Platão",
+      "slug": "platao",
+      "title": "Parmênides"
+    },
+    {
+      "author": "Platão",
+      "slug": "platao",
+      "title": "Político"
+    },
+    {
+      "author": "Platão",
+      "slug": "platao",
+      "title": "Protágoras"
+    },
+    {
+      "author": "Platão",
+      "slug": "platao",
+      "title": "Sofista"
+    },
+    {
+      "author": "Platão",
+      "slug": "platao",
+      "title": "Teeteto"
+    },
+    {
+      "author": "Platão",
+      "slug": "platao",
+      "title": "Timeu"
+    },
+    {
+      "author": "Santo Agostinho",
+      "slug": "santo-agostinho",
+      "title": "A Cidade de Deus"
+    },
+    {
+      "author": "Santo Agostinho",
+      "slug": "santo-agostinho",
+      "title": "A Doutrina Cristã"
+    },
+    {
+      "author": "Santo Agostinho",
+      "slug": "santo-agostinho",
+      "title": "A Trindade"
+    },
+    {
+      "author": "Santo Agostinho",
+      "slug": "santo-agostinho",
+      "title": "O Livre-Arbítrio"
+    },
+    {
+      "author": "Santo Agostinho",
+      "slug": "santo-agostinho",
+      "title": "O Mestre"
+    },
+    {
+      "author": "Santo Agostinho",
+      "slug": "santo-agostinho",
+      "title": "O Sermão da Montanha"
+    },
+    {
+      "author": "Santo Agostinho",
+      "slug": "santo-agostinho",
+      "title": "Solilóquios"
+    },
+    {
+      "author": "Santo Agostinho",
+      "slug": "santo-agostinho",
+      "title": "Sobre a Verdadeira Religião"
+    },
+    {
+      "author": "São Tomás de Aquino",
+      "slug": "sao-tomas-de-aquino",
+      "title": "Do Governo dos Príncipes"
+    },
+    {
+      "author": "São Tomás de Aquino",
+      "slug": "sao-tomas-de-aquino",
+      "title": "O Ente e a Essência"
+    },
+    {
+      "author": "São Tomás de Aquino",
+      "slug": "sao-tomas-de-aquino",
+      "title": "Questões Disputadas sobre a Verdade"
+    },
+    {
+      "author": "São Tomás de Aquino",
+      "slug": "sao-tomas-de-aquino",
+      "title": "Suma contra os Gentios"
+    },
+    {
+      "author": "São Tomás de Aquino",
+      "slug": "sao-tomas-de-aquino",
+      "title": "Suma Teológica"
+    },
+    {
+      "author": "São Tomás de Aquino",
+      "slug": "sao-tomas-de-aquino",
+      "title": "Comentários à Ética a Nicômaco"
+    },
+    {
+      "author": "Simone de Beauvoir",
+      "slug": "simone-de-beauvoir",
+      "title": "A Convidada"
+    },
+    {
+      "author": "Simone de Beauvoir",
+      "slug": "simone-de-beauvoir",
+      "title": "A Força das Coisas"
+    },
+    {
+      "author": "Simone de Beauvoir",
+      "slug": "simone-de-beauvoir",
+      "title": "A Força da Idade"
+    },
+    {
+      "author": "Simone de Beauvoir",
+      "slug": "simone-de-beauvoir",
+      "title": "A Mulher Desiludida"
+    },
+    {
+      "author": "Simone de Beauvoir",
+      "slug": "simone-de-beauvoir",
+      "title": "A Velhice"
+    },
+    {
+      "author": "Simone de Beauvoir",
+      "slug": "simone-de-beauvoir",
+      "title": "As Belas Imagens"
+    },
+    {
+      "author": "Simone de Beauvoir",
+      "slug": "simone-de-beauvoir",
+      "title": "O Sangue dos Outros"
+    },
+    {
+      "author": "Simone de Beauvoir",
+      "slug": "simone-de-beauvoir",
+      "title": "Os Mandarins"
+    },
+    {
+      "author": "Simone de Beauvoir",
+      "slug": "simone-de-beauvoir",
+      "title": "Uma Morte Muito Suave"
+    },
+    {
+      "author": "Simone de Beauvoir",
+      "slug": "simone-de-beauvoir",
+      "title": "Todos os Homens São Mortais"
+    },
+    {
+      "author": "Virginia Woolf",
+      "slug": "virginia-woolf",
+      "title": "A Marca na Parede"
+    },
+    {
+      "author": "Virginia Woolf",
+      "slug": "virginia-woolf",
+      "title": "A Senhora Dalloway"
+    },
+    {
+      "author": "Virginia Woolf",
+      "slug": "virginia-woolf",
+      "title": "As Ondas"
+    },
+    {
+      "author": "Virginia Woolf",
+      "slug": "virginia-woolf",
+      "title": "Entre os Atos"
+    },
+    {
+      "author": "Virginia Woolf",
+      "slug": "virginia-woolf",
+      "title": "Noite e Dia"
+    },
+    {
+      "author": "Virginia Woolf",
+      "slug": "virginia-woolf",
+      "title": "Os Anos"
+    },
+    {
+      "author": "Virginia Woolf",
+      "slug": "virginia-woolf",
+      "title": "Os Contos de Kew Gardens"
+    },
+    {
+      "author": "Virginia Woolf",
+      "slug": "virginia-woolf",
+      "title": "Um Teto Todo Seu"
+    },
+    {
+      "author": "Virginia Woolf",
+      "slug": "virginia-woolf",
+      "title": "Um Quarto Só Seu"
+    },
+    {
+      "author": "Virginia Woolf",
+      "slug": "virginia-woolf",
+      "title": "Uma Viagem ao Farol"
+    },
+    {
+      "author": "Virginia Woolf",
+      "slug": "virginia-woolf",
+      "title": "A Viagem"
+    },
+    {
+      "author": "William Shakespeare",
+      "slug": "william-shakespeare",
+      "title": "A Comédia dos Erros"
+    },
+    {
+      "author": "William Shakespeare",
+      "slug": "william-shakespeare",
+      "title": "Muito Barulho por Nada"
+    },
+    {
+      "author": "William Shakespeare",
+      "slug": "william-shakespeare",
+      "title": "Rei Lear"
+    },
+    {
+      "author": "William Shakespeare",
+      "slug": "william-shakespeare",
+      "title": "Sonho de uma Noite de Verão"
+    }
+  ],
+  "missing_portraits": [
+    {
+      "author": "Jorge Luis Borges",
+      "slug": "jorge-luis-borges",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "author": "Machado de Assis",
+      "slug": "machado-de-assis",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "author": "Miguel de Cervantes",
+      "slug": "miguel-de-cervantes",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "author": "Nicolau Maquiavel",
+      "slug": "nicolau-maquiavel",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "author": "Parmênides",
+      "slug": "parmenides",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "author": "Platão",
+      "slug": "platao",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "author": "Santo Agostinho",
+      "slug": "santo-agostinho",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "author": "São Tomás de Aquino",
+      "slug": "sao-tomas-de-aquino",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "author": "Simone de Beauvoir",
+      "slug": "simone-de-beauvoir",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "author": "William Shakespeare",
+      "slug": "william-shakespeare",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ]
+}
