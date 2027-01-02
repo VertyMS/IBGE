@@ -47,7 +47,7 @@ jobs:
             exit 0
           fi
           python3 -m py_compile scripts/download_covers.py
-          python3 scripts/download_covers.py
+          python3 scripts/download_covers.py --fast
           if [[ -n "$(git status --short assets/covers)" ]]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
