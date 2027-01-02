@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Download verified book-cover thumbnails for the IBGE study library.
+"""Download verified book-cover thumbnails for the HARP library.
 
 Google Books is tried first; Open Library is a fallback. Each downloaded
 thumbnail is stored locally under assets/covers and indexed in manifest.json.
