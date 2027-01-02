@@ -81,7 +81,7 @@ body:before{
 .card:after{border-color:#7845b433!important;box-shadow:0 0 0 24px #7845b40d,0 0 0 48px #087b6108!important}
 .profile .portrait{border:1px solid var(--ui-line);box-shadow:0 8px 24px #0002}
 .reader-top{gap:14px}
-.theme-toggle{background:var(--ui-surface)!important;color:var(--ui-text)!important;border-color:var(--ui-line)!important}
+.theme-toggle{flex:0 0 auto;display:inline-flex;align-items:center;gap:8px;border:1px solid var(--ui-line)!important;border-radius:999px;padding:9px 12px;background:var(--ui-surface)!important;color:var(--ui-text)!important;font:inherit;font-size:12px;font-weight:750;cursor:pointer}
 a:hover{text-decoration-color:var(--harp-gold)}
 :focus-visible{outline:3px solid var(--harp-gold)!important;outline-offset:3px}
 @keyframes harp-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
