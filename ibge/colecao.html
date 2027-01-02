@@ -60,7 +60,7 @@ body{background:#f1eee6;color:#34342f}
   byId("authorBio").textContent=author.biography||author.description||"Obras selecionadas deste autor.";
   byId("featuredCount").textContent=featured.length+" obras famosas";
   byId("allCount").textContent=author.books.length+" obras no catálogo";
-  const localPdfs=catalog.localPdfs||{};
+  const localPdfs=Object.fromEntries(Object.entries(catalog.localPdfs||{}).map(([key,path])=>[key,"../"+path]));
   let coverManifest={covers:{}};
   function loadCover(img,title,fallback){
    const item=coverManifest.covers?.[author.slug]?.[title];
