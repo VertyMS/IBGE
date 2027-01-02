@@ -33,10 +33,8 @@ body{font-family:Inter,Manrope,system-ui,sans-serif}
 .library-tab[aria-selected="true"]{background:linear-gradient(110deg,#6840a4,#087b61)!important;color:#fff!important}
 .footer,footer{background:var(--ui-header)!important;color:#bcb5c7!important;border-color:#393342!important}
 .footer span,footer span:first-child{color:#e4c76f!important}
-.core{background:transparent!important;border:0!important;box-shadow:none!important;transform:none!important}
-.core .hero-emblem{width:min(100%,310px);height:auto;object-fit:contain;filter:drop-shadow(0 16px 35px #000b);animation:harpe-float 6s ease-in-out infinite}
 .orbit{border-color:#9870bb44!important}.orbit:before{background:var(--harpe-gold)!important;box-shadow:0 0 22px var(--harpe-gold)!important}.orbit:after{background:var(--harpe-green)!important;box-shadow:0 0 22px var(--harpe-green)!important}
-.logo-mark{display:none}
+
 .profile .portrait{border:1px solid var(--ui-line);box-shadow:0 8px 24px #0002}
 a:hover{ text-decoration-color:var(--harpe-gold)}
 :focus-visible{outline:3px solid var(--harpe-gold)!important;outline-offset:3px}
