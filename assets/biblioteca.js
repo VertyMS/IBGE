@@ -26,6 +26,9 @@ window.IBGELibrary = {
  {slug:"william-shakespeare",name:"William Shakespeare",wiki:"William_Shakespeare",years:"1564–1616",description:"Peças históricas, tragédias, comédias e sonetos.",biography:"William Shakespeare (1564–1616) foi dramaturgo e poeta inglês, nascido em Stratford-upon-Avon e ativo no teatro londrino durante a era elisabetana e o início do período jacobino. É autor de tragédias, comédias, peças históricas e sonetos que exploram ambição, poder, ciúme, amor, identidade e conflito moral. Hamlet, Macbeth, Rei Lear, Otelo e Romeu e Julieta estão entre suas obras mais conhecidas. Shakespeare trabalhou como ator e dramaturgo e esteve ligado à companhia teatral que se tornou conhecida como King's Men. Sua habilidade para combinar poesia, humor e profundidade psicológica contribuiu para a permanência de suas peças nos palcos e na literatura mundial.",featured:["Hamlet","Macbeth","Romeu e Julieta","Rei Lear","Otelo"],books:["A Comédia dos Erros","A Megera Domada","A Tempestade","Hamlet","Júlio César","Macbeth","Muito Barulho por Nada","Otelo","Rei Lear","Ricardo III","Romeu e Julieta","Sonho de uma Noite de Verão","Sonetos","O Mercador de Veneza","Noite de Reis"]},
 ],
  pdfs: {
+  "machado-de-assis|Helena|pt":"https://5ca0e999-de9a-47e0-9b77-7e3eeab0592c.usrfiles.com/ugd/5ca0e9_cd94893554864514a4d847fc0981d55b.pdf",
+  "machado-de-assis|Esaú e Jacó|pt":"https://5ca0e999-de9a-47e0-9b77-7e3eeab0592c.usrfiles.com/ugd/5ca0e9_f63ab1b6890d4abfa586e40c09e32747.pdf",
+  "machado-de-assis|O Alienista|pt":"https://archivepublicdomain.com/files/2026/08/O-Alienista.pdf",
   "liev-tolstoi|Anna Kariênina|pt":"https://archivepublicdomain.com/files/2026/12/anna-karienina.pdf",
   "liev-tolstoi|A Sonata a Kreutzer|pt":"https://archivepublicdomain.com/files/2026/07/a-sonata-a-kreutzer.pdf",
   "liev-tolstoi|Guerra e Paz|pt":"https://archivepublicdomain.com/files/2026/09/guerra-e-paz.pdf",
@@ -58,6 +61,6 @@ window.IBGELibrary = {
  },
  editions: {
   "jane-austen|Orgulho e Preconceito|en":"https://www.gutenberg.org/ebooks/1342",
-  "machado-de-assis|Memórias Póstumas de Brás Cubas|pt":"https://pt.wikisource.org/wiki/Mem%C3%B3rias_P%C3%B3stumas_de_Br%C3%A1s_Cubas"
+  "machado-de-assis|Memórias Póstumas de Brás Cubas|pt":"https://archivepublicdomain.com/files/2026/11/memorias-postumas-de-bras-cubas.pdf",
  }
 };
