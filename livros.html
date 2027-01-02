@@ -108,6 +108,7 @@ const tabs=[document.getElementById("tabBooks"),document.getElementById("tabStud
 function showPanel(i){tabs.forEach((t,n)=>t.setAttribute("aria-selected",String(n===i)));panels.forEach((p,n)=>p.hidden=n!==i)}
 tabs.forEach((t,i)=>t.addEventListener("click",()=>showPanel(i)));
 const authorGrid=document.getElementById("authorGrid");
+let localMedia={portraits:{}};
 const fallbackPortrait='data:image/svg+xml;charset=UTF-8,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 96"><rect width="80" height="96" rx="8" fill="#e4e9df"/><circle cx="40" cy="31" r="16" fill="#9aa99b"/><path d="M12 88c2-20 13-31 28-31s26 11 28 31" fill="#9aa99b"/></svg>');
 function renderAuthors(){
  if(!window.IBGELibrary||!Array.isArray(window.IBGELibrary.authors)){document.getElementById("authorCount").textContent="Catálogo indisponível";return;}
@@ -116,7 +117,7 @@ function renderAuthors(){
  authors.forEach(author=>{
   const card=document.createElement("article");card.className="author-card";card.dataset.search=(author.name+" "+author.description+" "+author.books.join(" ")).toLocaleLowerCase("pt-BR");
   const holder=document.createElement("div");holder.className="author-initial";
-  const img=document.createElement("img");img.src=fallbackPortrait;img.alt="Retrato de "+author.name;img.loading="lazy";img.decoding="async";holder.append(img);
+  const img=document.createElement("img");img.src=localMedia.portraits?.[author.slug]?.path||fallbackPortrait;img.alt="Retrato de "+author.name;img.loading="lazy";img.decoding="async";img.onerror=()=>{img.onerror=null;img.src=fallbackPortrait};holder.append(img);
   const info=document.createElement("div");info.className="author-info";
   const h=document.createElement("h3"),link=document.createElement("a");link.className="author-open";link.href="autor.html?autor="+encodeURIComponent(author.slug);link.textContent=author.name;h.append(link);
   const years=document.createElement("span");years.className="author-years";years.textContent=author.years;
@@ -124,10 +125,7 @@ function renderAuthors(){
   const links=document.createElement("div");links.className="book-links";
   const collection=document.createElement("a");collection.href="colecao.html?autor="+encodeURIComponent(author.slug);collection.textContent="Ver coleção de livros →";links.append(collection);
   info.append(h,years,desc,links);card.append(holder,info);authorGrid.append(card);
-  const wikiUrl="https://en.wikipedia.org/api/rest_v1/page/summary/"+encodeURIComponent(author.wiki);
-  fetch(wikiUrl,{headers:{accept:"application/json"}}).then(r=>{if(!r.ok)throw Error("portrait unavailable");return r.json()}).then(data=>{
-   if(data.thumbnail?.source){const photo=new Image();photo.alt="Retrato de "+author.name;photo.loading="lazy";photo.decoding="async";photo.src=data.thumbnail.source;photo.onerror=()=>{photo.src=fallbackPortrait};holder.replaceChildren(photo)}
-  }).catch(()=>{});
+
  });
  document.getElementById("authorCount").textContent=authors.length+" autores";
 }
@@ -136,8 +134,10 @@ function bindSearch(inputId,gridId,countId,emptyId,unit){
  function filter(){const q=input.value.trim().toLocaleLowerCase("pt-BR");const items=[...grid.children];let shown=0;items.forEach(item=>{const ok=(item.dataset.search+" "+item.innerText).toLocaleLowerCase("pt-BR").includes(q);item.hidden=!ok;if(ok)shown++});count.textContent=shown+" "+(shown===1?unit:(unit==="autor"?"autores":"materiais"));empty.style.display=shown?"none":"block"}
  input.addEventListener("input",filter);return filter;
 }
-renderAuthors();
-const filterAuthors=bindSearch("authorSearch","authorGrid","authorCount","authorEmpty","autor");
+fetch("assets/covers/manifest.json?v=20270102-localmedia2").then(response=>{if(!response.ok)throw new Error("Manifesto de mídia local indisponível");return response.json()}).then(data=>{localMedia=data||localMedia}).catch(error=>console.warn("Retratos locais indisponíveis:",error)).finally(()=>{
+ renderAuthors();
+ bindSearch("authorSearch","authorGrid","authorCount","authorEmpty","autor");
+});
 bindSearch("materialSearch","materialGrid","materialCount","materialEmpty","material");
 document.getElementById("menuBtn").addEventListener("click",()=>document.querySelector(".topbar nav").classList.toggle("open"));
 </script>
