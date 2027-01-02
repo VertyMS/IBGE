@@ -56,7 +56,7 @@ SOURCES = {
     "aluisio-azevedo-o-mulato-pt.pdf": "https://digital.bbm.usp.br/bitstream/bbm/4812/1/002298_COMPLETO.pdf",
     "castro-alves-espumas-flutuantes-pt.pdf": "https://digital.bbm.usp.br/bitstream/bbm/4996/1/000438-1_COMPLETO.pdf",
     "castro-alves-os-escravos-pt.pdf": "https://digital.bbm.usp.br/bitstream/bbm/4952/1/000428_COMPLETO.pdf",
-    "alvares-de-azevedo-lira-dos-vinte-anos-pt.pdf": "https://digital.bbm.usp.br/bitstream/bbm/5063/1/002384-1_COMPLETO.pdf",
+    "alvares-de-azevedo-lira-dos-vinte-anos-pt.pdf": "https://objdigital.bn.br/objdigital2/Acervo_Digital/Livros_eletronicos/Lira%20dos%20Vinte%20Anos.pdf",
     "alvares-de-azevedo-noite-na-taverna-pt.pdf": "https://digital.bbm.usp.br/bitstream/bbm/5107/1/002303_COMPLETO.pdf",
     "monteiro-lobato-urupes-pt.pdf": "https://digital.bbm.usp.br/bitstream/bbm/8849/1/45000046307_Output.o.pdf",
     "raul-pompeia-o-ateneu-pt.pdf": "https://digital.bbm.usp.br/bitstream/bbm/5000/1/015056_COMPLETO.pdf",
