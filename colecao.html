@@ -39,9 +39,9 @@ body{background:#f1eee6;color:#34342f}
 <section id="featuredSection"><div class="section-heading"><h2>Obras famosas</h2><p>As cinco obras mais conhecidas deste autor, quando há cinco títulos catalogados.</p></div><div class="books" id="featuredBooks"></div></section>
 <section id="otherSection"><div class="section-heading"><h2>Outras obras do autor</h2><p>Lista complementar em ordem alfabética.</p></div><div class="books" id="otherBooks"></div></section>
 <p id="empty" class="empty">Nenhuma obra corresponde à busca.</p>
-<div class="note"><b>Sobre os arquivos:</b> cada obra oferece acesso a catálogos de edições em português e inglês. Quando um PDF público específico foi confirmado, o botão informa isso; nos demais casos, o link abre um catálogo para localizar uma edição legal. A disponibilidade depende dos direitos autorais e do acervo.</div>
+<div class="note"><b>Sobre os arquivos:</b> o botão em português abre diretamente um PDF integral quando há uma edição legal identificada. Obras sem PDF confirmado ficam sinalizadas, sem redirecionamento para buscas ou catálogos. A equipe está ampliando o acervo.</div>
 </main>
-<script src="assets/biblioteca.js?v=20270102-localcovers1"></script>
+<script src="assets/biblioteca.js?v=20270102-pdfpt1"></script>
 <script>
 (function(){
  const byId=id=>document.getElementById(id);
@@ -82,7 +82,7 @@ body{background:#f1eee6;color:#34342f}
    const content=document.createElement("div");content.className="book-content";
    const note=document.createElement("div");note.className="author-note";note.textContent="Edições e formatos disponíveis nos catálogos indicados.";
    const actions=document.createElement("div");actions.className="book-actions";
-   [["Português","pt"],["English","en"]].forEach(([label,lang])=>{const a=document.createElement("a");const key=author.slug+"|"+title+"|"+lang;a.href=url(title,lang);a.target="_blank";a.rel="noopener";a.textContent=(pdfs[key]?"PDF ":"Edição ")+label+" ↗";if(pdfs[key])a.className="pdf";actions.append(a)});
+   [["Português","pt"],["English","en"]].forEach(([label,lang])=>{const key=author.slug+"|"+title+"|"+lang;if(lang==="pt"&&!pdfs[key]){const unavailable=document.createElement("span");unavailable.className="edition-unavailable";unavailable.textContent="PDF em português não localizado";unavailable.title="Este livro ainda não tem um PDF legal confirmado no acervo.";actions.append(unavailable);return;}const a=document.createElement("a");a.href=lang==="pt"?pdfs[key]:url(title,lang);a.target="_blank";a.rel="noopener";a.textContent=(lang==="pt"?"PDF Português":"Edição English")+" ↗";if(lang==="pt")a.className="pdf";actions.append(a)});
    content.append(h,note,actions);card.append(cover,content);loadCover(image,title,fallback,cover);return card;
   }
   function render(){
