@@ -10,6 +10,9 @@ SOURCES = {
     "machado-de-assis-esau-e-jaco.pdf": "https://digital.bbm.usp.br/bitstream/bbm/4763/4/45000017798_Output.o.pdf",
     "machado-de-assis-papeis-avulsos.pdf": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Papeis_avulsos_1920.pdf",
     "machado-de-assis-quincas-borba.pdf": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Quincas_Borba.pdf",
+    "machado-de-assis-memorias-postumas.pdf": "https://digital.bbm.usp.br/bitstream/bbm/4826/1/002078_COMPLETO.pdf",
+    "machado-de-assis-helena.pdf": "https://digital.bbm.usp.br/bitstream/bbm/4827/1/002049_COMPLETO.pdf",
+    "machado-de-assis-iaia-garcia.pdf": "https://digital.bbm.usp.br/bitstream/bbm/4775/1/002147_COMPLETO.pdf",
 
 }
 MAX_BYTES = 30 * 1024 * 1024
