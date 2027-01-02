@@ -170,7 +170,7 @@ if (!localPdfEntries.length) throw new Error("Nenhum PDF local foi cadastrado na
 for (const [key, relativePath] of localPdfEntries) {
   const [slug, title, language, ...extra] = key.split("|");
   const author = library.authors.find(item => item.slug === slug);
-  if (!author || !author.books.includes(title) || language !== "pt" || extra.length) {
+  if (!author || !author.books.includes(title) || !["pt", "en"].includes(language) || extra.length) {
     throw new Error("PDF local sem obra/autoria/idioma válidos: " + key);
   }
   if (typeof relativePath !== "string" || !relativePath.startsWith("assets/books/") || relativePath.includes("..")) {
