@@ -1,5 +1,5 @@
-import * as pdfjsLib from "https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/build/pdf.min.mjs";
-pdfjsLib.GlobalWorkerOptions.workerSrc="https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/build/pdf.worker.min.mjs";
+import * as pdfjsLib from "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.10.38/pdf.min.mjs";
+pdfjsLib.GlobalWorkerOptions.workerSrc="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.10.38/pdf.worker.min.mjs";
 const $=id=>document.getElementById(id),params=new URLSearchParams(location.search),src=params.get("src"),title=params.get("title")||"Leitura do livro";
 $("bookTitle").textContent=title;document.title=title+" | Biblioteca IBGE Aprovação";
 const canvas=$("pdfCanvas"),ctx=canvas.getContext("2d");let pdf=null,page=1,scale=1,renderTask=null,searchHits=[],hitIndex=-1;
