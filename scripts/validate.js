@@ -176,6 +176,8 @@ for (const page of libraryPages) {
   const ids = [...source.matchAll(/\bid="([^"]+)"/g)].map(match => match[1]);
   if (ids.some((id, index) => ids.indexOf(id) !== index)) throw new Error("IDs HTML duplicados em " + page);
   if (!source.includes("assets/biblioteca.js")) throw new Error("Catálogo não incluído em " + page);
+  const inlineScripts = [...source.matchAll(/<script\\b[^>]*>([\\s\\S]*?)<\\/script>/gi)].map(match => match[1]).filter(script => script.trim());
+  for (const script of inlineScripts) new Function(script);
 }
 const booksPage = fs.readFileSync("livros.html", "utf8");
 if (!booksPage.includes('author.books.join(" ")')) throw new Error("A busca da biblioteca não indexa os títulos das obras.");
