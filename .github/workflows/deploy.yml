@@ -18,21 +18,6 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-      - name: Download and store book covers
-        run: |
-          git fetch origin main
-          if [[ "$(git rev-parse origin/main)" != "$GITHUB_SHA" ]]; then
-            echo "A newer commit superseded this run; the latest deployment will handle the covers."
-            exit 0
-          fi
-          python3 scripts/download_covers.py
-          if [[ -n "$(git status --short assets/covers)" ]]; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add assets/covers
-            git commit -m "Add locally stored book cover thumbnails"
-            git push
-          fi
       - name: Validate JavaScript
         run: node --check assets/app.js
       - name: Validate question bank and exam scope
@@ -50,6 +35,21 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      - name: Download and store book covers
+        run: |
+          git fetch origin main
+          if [[ "$(git rev-parse origin/main)" != "$GITHUB_SHA" ]]; then
+            echo "A newer commit superseded this run; the latest deployment will handle the covers."
+            exit 0
+          fi
+          python3 scripts/download_covers.py
+          if [[ -n "$(git status --short assets/covers)" ]]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add assets/covers
+            git commit -m "Add locally stored book cover thumbnails"
+            git push
+          fi
       - name: Validate JavaScript
         run: node --check assets/app.js
       - name: Validate question bank and exam scope
