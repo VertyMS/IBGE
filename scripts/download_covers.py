@@ -29,6 +29,7 @@ MANIFEST = COVER_DIR / "manifest.json"
 UA = "IBGE-Aprovacao-Library-CoverBot/1.0 (educational catalog)"
 MAX_BYTES = 3_000_000
 RETRY_GENERATED = '--retry-generated' in sys.argv
+FAST_MODE = '--fast' in sys.argv
 
 
 def catalog_data():
@@ -71,7 +72,7 @@ def author_score(expected, candidates):
 
 def request_bytes(url, accept="*/*"):
     req = Request(url, headers={"User-Agent": UA, "Accept": accept})
-    with urlopen(req, timeout=25) as response:
+    with urlopen(req, timeout=5) as response:
         content_type = response.headers.get_content_type()
         data = response.read(MAX_BYTES + 1)
     if len(data) > MAX_BYTES:
@@ -232,7 +233,7 @@ def main():
                 author_covers.pop(title, None)
             print(f"[{downloaded + skipped + len(missing) + 1}/{total}] {author_name} — {title}")
             success = False
-            for provider_search in (google_candidates, openlibrary_candidates):
+            for provider_search in ((google_candidates,) if FAST_MODE else (google_candidates, openlibrary_candidates)):
                 candidates = provider_search(title, author_name)
                 for score, image_url, found_title, found_authors, provider in candidates:
                     try:
