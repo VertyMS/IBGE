@@ -1,11 +1,9 @@
 /* HARPe — identidade visual oficial inspirada no emblema da águia, onça e serpente. */
 :root{
- --ui-bg:#f3f0e9;--ui-surface:#fffdf8;--ui-surface-2:#e9e5dc;--ui-text:#24242b;--ui-muted:#686873;--ui-line:#d6d0c5;--ui-accent:#6840a4;--ui-accent-soft:#eee7f7;--ui-header:#17151d;
+ --ui-bg:#f0eee9;--ui-surface:#faf9f6;--ui-surface-2:#e8e4dc;--ui-text:#24232a;--ui-muted:#686570;--ui-line:#d5d0c8;--ui-accent:#7040a4;--ui-accent-soft:#eee7f5;--ui-header:#111116;
  --harpe-purple:#713ca8;--harpe-green:#087b61;--harpe-gold:#c39a35;--harpe-silver:#aeb4c0;--harpe-black:#111116;
 }
-:root[data-theme="dark"]{
- color-scheme:dark;--ui-bg:#101015;--ui-surface:#1b1a22;--ui-surface-2:#25232d;--ui-text:#eeedf2;--ui-muted:#b5b1bf;--ui-line:#393542;--ui-accent:#b18be7;--ui-accent-soft:#332744;--ui-header:#121117;
-}
+:root[data-theme="dark"]{color-scheme:dark;--ui-bg:#111116;--ui-surface:#1b1a21;--ui-surface-2:#25232c;--ui-text:#f0edf3;--ui-muted:#b7b2c0;--ui-line:#393541;--ui-accent:#b58be8;--ui-accent-soft:#332640;--ui-header:#0b0b0f;}
 html,body{background:var(--ui-bg)!important;color:var(--ui-text)}
 body{font-family:Inter,Manrope,system-ui,sans-serif}
 .topbar,.nav{background:var(--ui-header)!important;border-color:#393342!important;color:#f4f1f7!important}
@@ -41,3 +39,34 @@ a:hover{ text-decoration-color:var(--harpe-gold)}
 @keyframes harpe-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
 @media(max-width:800px){.brand-emblem{width:46px;height:46px}.logo .brand-emblem{width:52px;height:52px}.nav{padding-inline:18px}.topbar{padding-inline:16px}}
 @media(prefers-reduced-motion:reduce){.core .hero-emblem{animation:none}}
+
+/* Identidade HARPe: prata, roxo, esmeralda e ouro. */
+:root{--harpe-purple:#7845b4;--harpe-green:#087b61;--harpe-gold:#c6a04a;--harpe-silver:#b9bec8;--harpe-black:#111116}
+:root[data-theme="dark"]{--harpe-purple:#b58be8;--harpe-green:#39b99a;--harpe-gold:#e0bd62;--harpe-silver:#d2d5dd}
+body{background:var(--ui-bg)!important;color:var(--ui-text)!important}
+.topbar,.nav,.reader-top{background:var(--ui-header)!important;color:#f3f0f6!important;border-color:#393342!important}
+.brand,.logo,.reader-brand{color:#f3f0f6!important;text-decoration:none!important}
+.brand-emblem{width:58px;height:58px;object-fit:contain;display:block;flex:0 0 auto;filter:drop-shadow(0 3px 10px #0009)}
+.logo .brand-emblem{width:68px;height:68px}
+.brand-mark,.logo-mark{display:none!important}
+.brand small,.logo small{color:#c9bfd4!important}
+.topbar nav a,.nav-links a{color:#d7d0e0!important}
+.topbar nav a:hover,.nav-links a:hover{color:var(--harpe-gold)!important}
+.harpe-home-link,.nav-cta{color:#e3c875!important;border-color:#947443!important}
+.eyebrow,.kicker,.back,.author-open{color:var(--harpe-purple)!important}
+.primary,.actions a,.book-actions a.pdf{background:linear-gradient(110deg,#7040a4,#087b61)!important;color:#fff!important;border:0!important}
+.secondary,.library-tab,.book-links a{background:var(--ui-accent-soft)!important;color:var(--ui-accent)!important;border-color:var(--ui-line)!important}
+.hero-card,.library-hero,.collection-wrap .hero{background:linear-gradient(125deg,#17151d 0%,#342047 55%,#123d35 100%)!important;color:#f5f1f8!important;border:1px solid #76569b!important}
+.hero-card p,.library-hero p,.collection-wrap .hero p{color:#d8cfdf!important}
+.subject-card,.exam-card,.book-card,.author-card,.book,.profile,.weekly-report,.quiz-section,.history-row,.infinite-note,.empty-state,.stats,.source-links a{background:var(--ui-surface)!important;color:var(--ui-text)!important;border-color:var(--ui-line)!important}
+.section-head h2,.subject-card h3,.exam-card h3,.book-card h3,.author-info h3,.book h3,.profile h1,.section-heading h2,.library-section-title{color:var(--ui-text)!important}
+.subject-card p,.exam-card p,.author-info p,.author-years,.book .author-note,.book-card p,.section-head>p,.section-heading p,.trust-note{color:var(--ui-muted)!important}
+.exam-section,.disclaimer,.plan-note,.library-footnote,.note,.facts{background:var(--ui-surface-2)!important;color:var(--ui-muted)!important}
+.search,.library-search,.collection-wrap .search{background:var(--ui-surface)!important;color:var(--ui-text)!important;border-color:var(--ui-line)!important}
+.library-tab[aria-selected="true"]{background:linear-gradient(110deg,#7040a4,#087b61)!important;color:#fff!important}
+.footer,footer{background:var(--ui-header)!important;color:#bcb5c7!important;border-color:#393342!important}
+.footer span,footer span:first-child{color:var(--harpe-gold)!important}
+.reader-top{gap:14px}.reader-brand{display:flex;align-items:center;gap:8px;font-weight:850}.reader-brand img{width:48px;height:48px;object-fit:contain}.reader-brand small{display:block;color:#c9bfd4;font-size:9px;letter-spacing:1px}
+.theme-toggle{background:var(--ui-surface)!important;color:var(--ui-text)!important;border-color:var(--ui-line)!important}
+:focus-visible{outline:3px solid var(--harpe-gold)!important;outline-offset:3px}
+@media(max-width:800px){.brand-emblem{width:46px;height:46px}.logo .brand-emblem{width:52px;height:52px}.topbar{padding-inline:14px}.reader-top{flex-wrap:wrap}}
