@@ -137,5 +137,17 @@ window.IBGELibrary = {
   "william-shakespeare|Sonho de uma Noite de Verão|en":"https://www.gutenberg.org/cache/epub/1514/pg1514-images.html",
   "william-shakespeare|O Mercador de Veneza|en":"https://www.gutenberg.org/cache/epub/1515/pg1515-images.html",
   "william-shakespeare|Noite de Reis|en":"https://www.gutenberg.org/cache/epub/1526/pg1526-images.html"
+  "fiodor-dostoievski|O Jogador|en":"https://www.gutenberg.org/cache/epub/2197/pg2197-images.html",
+  "liev-tolstoi|Ressurreição|en":"https://www.gutenberg.org/cache/epub/1938/pg1938-images.html",
+  "platao|Fédon|en":"https://www.gutenberg.org/cache/epub/1658/pg1658-images.html",
+  "platao|Fedro|en":"https://www.gutenberg.org/cache/epub/1636/pg1636-images.html",
+  "platao|Górgias|en":"https://www.gutenberg.org/cache/epub/1672/pg1672-images.html",
+  "platao|Mênon|en":"https://www.gutenberg.org/cache/epub/1643/pg1643-images.html",
+  "platao|Críton|en":"https://www.gutenberg.org/cache/epub/1657/pg1657-images.html",
+  "platao|Eutífron|en":"https://www.gutenberg.org/cache/epub/1642/pg1642-images.html",
+  "platao|Timeu|en":"https://www.gutenberg.org/cache/epub/1572/pg1572-images.html",
+  "platao|Leis|en":"https://www.gutenberg.org/cache/epub/1750/pg1750-images.html",
+  "platao|Protágoras|en":"https://www.gutenberg.org/cache/epub/1591/pg1591-images.html",
+  "platao|Cármides|en":"https://www.gutenberg.org/cache/epub/1580/pg1580-images.html"
  }
 };
