@@ -42,7 +42,7 @@ body{background:#f1eee6;color:#34342f}
 <p id="empty" class="empty">Nenhuma obra corresponde à busca.</p>
 <div class="note"><b>Sobre os arquivos:</b> o botão em português abre diretamente um PDF integral quando há uma edição legal identificada. Obras sem PDF confirmado ficam sinalizadas, sem redirecionamento para buscas ou catálogos. A equipe está ampliando o acervo.</div>
 </main>
-<script src="../assets/biblioteca.js?v=20270102-localpdf1"></script>
+<script src="../assets/biblioteca.js?v=20270102-biblioteca-expansao1"></script>
 <script>
 (function(){
  const byId=id=>document.getElementById(id);
@@ -83,7 +83,7 @@ body{background:#f1eee6;color:#34342f}
    const directPdf=localPdfs[ptKey];
    const directEnPdf=localPdfs[enKey];
    const pdfHref=path=>path?(path.startsWith('../')?path:'../'+path):'';
-   if(directPdf){const bookLink=document.createElement("a");bookLink.href=pdfHref(directPdf);bookLink.target="_blank";bookLink.rel="noopener";bookLink.textContent=title;bookLink.title="Abrir PDF hospedado nesta biblioteca";h.append(bookLink);h.classList.add("book-title-link");}
+   if(directPdf||directEnPdf){const bookLink=document.createElement("a");bookLink.href=pdfHref(directPdf||directEnPdf);bookLink.target="_blank";bookLink.rel="noopener";bookLink.textContent=title;bookLink.title=directPdf?"Abrir PDF em português hospedado nesta biblioteca":"Abrir PDF em inglês hospedado nesta biblioteca";h.append(bookLink);h.classList.add("book-title-link");}
    else h.textContent=title;
    const content=document.createElement("div");content.className="book-content";
    const note=document.createElement("div");note.className="author-note";note.textContent=(directPdf||directEnPdf)?"Edição integral hospedada nesta biblioteca.":"PDF ainda não hospedado nesta biblioteca.";
