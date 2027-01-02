@@ -41,7 +41,7 @@ body{background:#f1eee6;color:#34342f}
 <p id="empty" class="empty">Nenhuma obra corresponde à busca.</p>
 <div class="note"><b>Sobre os arquivos:</b> cada obra oferece acesso a catálogos de edições em português e inglês. Quando um PDF público específico foi confirmado, o botão informa isso; nos demais casos, o link abre um catálogo para localizar uma edição legal. A disponibilidade depende dos direitos autorais e do acervo.</div>
 </main>
-<script src="assets/biblioteca.js?v=20270102-famosas1"></script>
+<script src="assets/biblioteca.js?v=20270102-biblioteca3"></script>
 <script>
 (function(){
  const byId=id=>document.getElementById(id);
@@ -63,7 +63,7 @@ body{background:#f1eee6;color:#34342f}
   const google=(title,lang)=>"https://books.google.com/books?lr="+(lang==="pt"?"lang_pt":"lang_en")+"&q="+encodeURIComponent(title+" "+author.name);
   const url=(title,lang)=>pdfs[author.slug+"|"+title+"|"+lang]||editions[author.slug+"|"+title+"|"+lang]||google(title,lang);
   const coverCache=new Map(),coverQueue=[];let activeCoverLookups=0;
-  const normalizeCoverText=value=>String(value||"").normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").toLocaleLowerCase("pt-BR").replace(/[^a-z0-9]+/g," ").trim();
+  const normalizeCoverText=value=>String(value||"").normalize("NFD").replace(/\p{Diacritic}/gu,"").toLocaleLowerCase("pt-BR").replace(/[^a-z0-9]+/g," ").trim();
   function testCover(url){
    return new Promise(resolve=>{const probe=new Image();probe.onload=()=>resolve(true);probe.onerror=()=>resolve(false);probe.referrerPolicy="no-referrer";probe.src=url;});
   }
