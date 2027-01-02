@@ -173,7 +173,7 @@ for (const [kind, links] of [["PDF", library.pdfs || {}], ["edição", library.e
 const libraryPages = ["livros.html", "autor.html", "colecao.html"];
 for (const page of libraryPages) {
   const source = fs.readFileSync(page, "utf8");
-  const ids = [...source.matchAll(/\\bid="([^"]+)"/g)].map(match => match[1]);
+  const ids = [...source.matchAll(/\bid="([^"]+)"/g)].map(match => match[1]);
   if (ids.some((id, index) => ids.indexOf(id) !== index)) throw new Error("IDs HTML duplicados em " + page);
   if (!source.includes("assets/biblioteca.js")) throw new Error("Catálogo não incluído em " + page);
 }
