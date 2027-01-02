@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated_at": "2027-01-02T13:06:42.537813+00:00",
+  "generated_at": "2027-01-02T13:09:46.154190+00:00",
   "covers": {
     "clarice-lispector": {
       "A Hora da Estrela": {
@@ -1478,6 +1478,16 @@
         "provider": "IBGE Aprovação — miniatura tipográfica",
         "generated": true
       },
+      "O Crime do Padre Amaro": {
+        "path": "assets/covers/eca-de-queiros-4de326cae5b4.jpg",
+        "provider": "Open Library",
+        "source_url": "https://covers.openlibrary.org/b/id/15622331-M.jpg?default=false",
+        "matched_title": "O Crime do Padre Amaro",
+        "matched_authors": [
+          "Eça de Queirós"
+        ],
+        "match_score": 1.0
+      },
       "A Correspondência de Fradique Mendes": {
         "path": "assets/covers/eca-de-queiros-7256e8c847cb.jpg",
         "provider": "Open Library",
@@ -1527,16 +1537,6 @@
           "Eça de Queiroz"
         ],
         "match_score": 0.975
-      },
-      "O Crime do Padre Amaro": {
-        "path": "assets/covers/eca-de-queiros-4de326cae5b4.jpg",
-        "provider": "Open Library",
-        "source_url": "https://covers.openlibrary.org/b/id/15622331-M.jpg?default=false",
-        "matched_title": "O Crime do Padre Amaro",
-        "matched_authors": [
-          "Eça de Queirós"
-        ],
-        "match_score": 1.0
       },
       "O Mandarim": {
         "path": "assets/covers/eca-de-queiros-229a5ac40fa8.jpg",
@@ -1758,25 +1758,6 @@
       "page": "Camilo_Castelo_Branco"
     }
   },
-  "missing": [
-    {
-      "author": "Eça de Queirós",
-      "slug": "eca-de-queiros",
-      "title": "A Cidade e as Serras",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Camilo Castelo Branco",
-      "slug": "camilo-castelo-branco",
-      "title": "A Brasileira de Prazins",
-      "fallback": "generated typographic thumbnail"
-    },
-    {
-      "author": "Camilo Castelo Branco",
-      "slug": "camilo-castelo-branco",
-      "title": "A Queda de um Anjo",
-      "fallback": "generated typographic thumbnail"
-    }
-  ],
+  "missing": [],
   "missing_portraits": []
 }
